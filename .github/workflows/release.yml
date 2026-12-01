@@ -21,9 +21,9 @@ jobs:
         with:
           fetch-depth: 0     # full tag history for the monotonic check
 
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version-file: .nvmrc
           cache: yarn
 
       - name: Verify the release tag matches package.json

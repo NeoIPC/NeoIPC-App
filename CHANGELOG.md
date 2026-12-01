@@ -10,6 +10,12 @@ Unreleased until it is versioned.
 
 ## [Unreleased]
 
+### Changed
+
+- The pull-request checks and the release build run on Node.js 26, supported until 30 April 2029,
+  instead of Node.js 20, which reached its end of life on 30 April 2026 and on which current versions
+  of the build tools' dependencies no longer install. `.nvmrc` holds the version for both workflows.
+
 ### Fixed
 
 - The end-to-end suite's render tests wait for a render as long as their render helpers do: the suite's
