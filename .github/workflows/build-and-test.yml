@@ -164,10 +164,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v7
         # The version read below runs on the pinned Node, as the release workflow's does.
         with:
-          node-version: 20
+          node-version-file: .nvmrc
       - name: CHANGELOG.md describes package.json's version
         shell: bash
         run: |
@@ -272,9 +272,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version-file: .nvmrc
           cache: yarn
       - run: yarn install --frozen-lockfile
       - name: Validate (typecheck + schema drift + tests)
