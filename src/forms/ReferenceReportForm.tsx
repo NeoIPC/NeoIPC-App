@@ -249,9 +249,7 @@ const ReferenceReportForm: FC<ReferenceReportFormProps> = ({
                     helpText={
                         isAdmin
                             ? i18n.t(
-                                  'Pick a pre-computed dataset, or leave empty ' +
-                                      'to compute reference data live from the ' +
-                                      'admin filters below.'
+                                  'Pick a pre-computed dataset, or leave empty to compute reference data live from the admin filters below.'
                               )
                             : i18n.t(
                                   'Pick a pre-computed reference dataset to render.'

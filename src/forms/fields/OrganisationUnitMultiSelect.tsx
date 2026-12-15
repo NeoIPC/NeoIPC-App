@@ -237,8 +237,8 @@ const OrganisationUnitMultiSelect: FC<OrganisationUnitMultiSelectProps> = ({
                     <NoticeBox
                         warning
                         title={i18n.t(
-                            '{{count}} organisation unit(s) missing a code and not selectable',
-                            { count: rowsWithoutCode.length }
+                            '{{number}} organisation unit(s) missing a code and not selectable',
+                            { number: rowsWithoutCode.length }
                         )}
                     >
                         {i18n.t(
@@ -275,8 +275,8 @@ const OrganisationUnitMultiSelect: FC<OrganisationUnitMultiSelectProps> = ({
                 <NoticeBox
                     warning
                     title={i18n.t(
-                        '{{count}} organisation unit(s) missing a code and not selectable',
-                        { count: rowsWithoutCode.length }
+                        '{{number}} organisation unit(s) missing a code and not selectable',
+                        { number: rowsWithoutCode.length }
                     )}
                 >
                     {i18n.t(

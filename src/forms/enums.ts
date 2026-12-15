@@ -31,8 +31,8 @@ export type ConfidenceIntervalMode = (typeof ConfidenceIntervalModeValues)[numbe
 
 /**
  * Localized display label for a {@link ConfidenceIntervalMode}. Uses a
- * switch with literal `i18n.t('...')` calls so the d2-i18n extractor
- * picks the strings up into `i18n/en.pot`; passing `mode` directly to
+ * switch whose `i18n.t` calls take string literals, so the d2-i18n
+ * extractor picks the strings up into `i18n/en.pot`; passing `mode` directly to
  * `i18n.t` would be a dynamic argument that the extractor skips.
  */
 export const confidenceIntervalModeLabel = (
@@ -80,7 +80,7 @@ export type IncludeElementKey = (typeof includeElementKeys)[number]
 /**
  * Localized display label for an {@link IncludeElementKey}. Mapped per
  * key (rather than computed by splitting the identifier) so each label
- * is a literal `i18n.t('...')` call the d2-i18n extractor picks up, and
+ * is an `i18n.t` call with a string literal the d2-i18n extractor picks up, and
  * so individual labels can be copyedited independently (e.g.
  * capitalizing acronyms like `BSI`).
  */

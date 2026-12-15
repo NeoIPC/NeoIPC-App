@@ -38,9 +38,7 @@ const AppShell: FC = () => {
             <div className={styles.noAccess}>
                 <NoticeBox title={i18n.t('No NeoIPC access')} warning>
                     {i18n.t(
-                        'Your DHIS2 account does not hold any NeoIPC authority. ' +
-                            'Ask a NeoIPC administrator to assign you the ' +
-                            'NeoIPC Reporter or NeoIPC Administrator role.'
+                        'Your DHIS2 account does not hold any NeoIPC authority. Ask a NeoIPC user manager to give you the role “NeoIPC reports”.'
                     )}
                 </NoticeBox>
             </div>

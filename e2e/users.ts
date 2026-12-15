@@ -26,9 +26,9 @@ export interface E2EUser {
 /**
  * The three e2e personas, disjoint by authority and org-unit scope:
  *  - `superadmin` — `play.admin` (Superuser / `ALL`): every nav item, admin CRUD.
- *  - `atReport`   — `play.at.report1` (ReportViewer, scoped to `AT_TEST_TEST`):
+ *  - `atReport`   — `play.at.report1` (NEOIPC_REPORTS, scoped to `AT_TEST_TEST`):
  *    report-only nav, sees only the AT department in the picker.
- *  - `chReport`   — `play.ch.report1` (ReportViewer, scoped to `CH_TEST_TEST`):
+ *  - `chReport`   — `play.ch.report1` (NEOIPC_REPORTS, scoped to `CH_TEST_TEST`):
  *    the disjoint counterpart that proves per-user picker scoping.
  */
 export const USERS: E2EUser[] = [
