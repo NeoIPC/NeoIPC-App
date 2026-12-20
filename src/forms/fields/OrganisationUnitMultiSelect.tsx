@@ -230,22 +230,34 @@ const OrganisationUnitMultiSelect: FC<OrganisationUnitMultiSelectProps> = ({
     const onlyOption =
         collapseWhenSingle && !loading && options.length === 1 ? options[0] : null
 
+    // The template repeats a plural key as its `msgid_plural` (i18next-conv
+    // writes both from the key), so translators read the key for every form,
+    // and it is worded for any number; English takes its two forms from the
+    // defaults, which the extraction writes into the template's `msgstr`.
+    const missingCodeNotice = rowsWithoutCode.length > 0 && (
+        <NoticeBox
+            warning
+            title={i18n.t(
+                '{{count}} organisation unit(s) missing a code and not selectable',
+                {
+                    count: rowsWithoutCode.length,
+                    defaultValue:
+                        '{{count}} organisation unit missing a code and not selectable',
+                    defaultValue_plural:
+                        '{{count}} organisation units missing a code and not selectable',
+                }
+            )}
+        >
+            {i18n.t(
+                'These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports.'
+            )}
+        </NoticeBox>
+    )
+
     if (onlyOption) {
         return (
             <>
-                {rowsWithoutCode.length > 0 && (
-                    <NoticeBox
-                        warning
-                        title={i18n.t(
-                            '{{count}} organisation unit(s) missing a code and not selectable',
-                            { count: rowsWithoutCode.length }
-                        )}
-                    >
-                        {i18n.t(
-                            'These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports.'
-                        )}
-                    </NoticeBox>
-                )}
+                {missingCodeNotice}
                 {/* A description list, not a labelled paragraph: this is a
                     term and its value, and the pairing is then native rather
                     than asserted. `aria-labelledby` is a prohibited attribute
@@ -271,19 +283,7 @@ const OrganisationUnitMultiSelect: FC<OrganisationUnitMultiSelectProps> = ({
 
     return (
         <>
-            {rowsWithoutCode.length > 0 && (
-                <NoticeBox
-                    warning
-                    title={i18n.t(
-                        '{{count}} organisation unit(s) missing a code and not selectable',
-                        { count: rowsWithoutCode.length }
-                    )}
-                >
-                    {i18n.t(
-                        'These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports.'
-                    )}
-                </NoticeBox>
-            )}
+            {missingCodeNotice}
             <MultiSelectField
             dataTest={name}
             label={label}

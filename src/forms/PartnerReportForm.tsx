@@ -320,9 +320,7 @@ const PartnerReportForm: FC<PartnerReportFormProps> = ({
                     name="includeNonCorePatients"
                     label={i18n.t('Include non-core patients')}
                     helpText={i18n.t(
-                        'A selected department enrols all neonates, not ' +
-                            'just the core cohort. Include those non-core ' +
-                            'patients in the report.'
+                        'A selected department enrols all neonates, not just the core cohort. Include those non-core patients in the report.'
                     )}
                     checked={values.includeNonCorePatients}
                     onChange={({ checked }) =>
@@ -354,8 +352,7 @@ const PartnerReportForm: FC<PartnerReportFormProps> = ({
                 countryNames={countryNames}
                 label={i18n.t('Benchmark dataset')}
                 helpText={i18n.t(
-                    'Optional. Pick a saved reference dataset to ' +
-                        'compare the partner units against.'
+                    'Optional. Pick a saved reference dataset to compare the partner units against.'
                 )}
             />
         ) : (
@@ -394,8 +391,7 @@ const PartnerReportForm: FC<PartnerReportFormProps> = ({
                 {benchmarkMode === 'none' ? (
                     <NoticeBox title={i18n.t('No benchmark')}>
                         {i18n.t(
-                            'The report shows only your data, without a ' +
-                                'reference comparison.'
+                            'The report shows only your data, without a reference comparison.'
                         )}
                     </NoticeBox>
                 ) : benchmarkMode === 'auto' ? (
@@ -408,9 +404,7 @@ const PartnerReportForm: FC<PartnerReportFormProps> = ({
                     ) : (
                         <NoticeBox title={i18n.t('No benchmark selected')}>
                             {i18n.t(
-                                'No saved reference dataset is available to ' +
-                                    'benchmark against. The report renders ' +
-                                    'without a comparison.'
+                                'No saved reference dataset is available to benchmark against. The report renders without a comparison.'
                             )}
                         </NoticeBox>
                     )
@@ -422,8 +416,7 @@ const PartnerReportForm: FC<PartnerReportFormProps> = ({
                         countryNames={countryNames}
                         label={i18n.t('Benchmark dataset')}
                         helpText={i18n.t(
-                            'Optional. Pick a saved reference dataset to ' +
-                                'compare the partner units against.'
+                            'Optional. Pick a saved reference dataset to compare the partner units against.'
                         )}
                     />
                 )}
@@ -643,8 +636,7 @@ const PartnerReportForm: FC<PartnerReportFormProps> = ({
                         name="unitCodes"
                         label={i18n.t('Departments')}
                         helpText={i18n.t(
-                            'Pick one or more departments. The report ' +
-                                'aggregates across the selected set.'
+                            'Pick one or more departments. The report aggregates across the selected set.'
                         )}
                         // The departments ARE the report's subject, so one
                         // selectable department is an answer rather than a

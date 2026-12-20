@@ -5,8 +5,8 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
-"POT-Creation-Date: 2026-10-08T18:05:07.236Z\n"
-"PO-Revision-Date: 2026-10-08T18:05:07.236Z\n"
+"POT-Creation-Date: 2026-12-20T09:56:11.281Z\n"
+"PO-Revision-Date: 2026-12-20T09:56:11.282Z\n"
 
 msgid "Upload"
 msgstr "Upload"
@@ -43,9 +43,6 @@ msgstr "Actions"
 
 msgid "Delete"
 msgstr "Delete"
-
-msgid "..."
-msgstr "..."
 
 msgid "Current file"
 msgstr "Current file"
@@ -250,6 +247,11 @@ msgstr "To"
 msgid "Failed to load organisation units —"
 msgstr "Failed to load organisation units —"
 
+msgid "{{count}} organisation unit(s) missing a code and not selectable"
+msgid_plural "{{count}} organisation unit(s) missing a code and not selectable"
+msgstr[0] "{{count}} organisation unit missing a code and not selectable"
+msgstr[1] "{{count}} organisation units missing a code and not selectable"
+
 msgid ""
 "These org units cannot be picked because they have no `code` set in DHIS2 "
 "metadata. Ask the NeoIPC metadata maintainers to add a code so they can be "
@@ -280,8 +282,22 @@ msgstr "Gestational age (weeks)"
 msgid "Include non-core patients"
 msgstr "Include non-core patients"
 
+msgid ""
+"A selected department enrols all neonates, not just the core cohort. "
+"Include those non-core patients in the report."
+msgstr ""
+"A selected department enrols all neonates, not just the core cohort. "
+"Include those non-core patients in the report."
+
 msgid "Benchmark dataset"
 msgstr "Benchmark dataset"
+
+msgid ""
+"Optional. Pick a saved reference dataset to compare the partner units "
+"against."
+msgstr ""
+"Optional. Pick a saved reference dataset to compare the partner units "
+"against."
 
 msgid "Reference dataset to compare against"
 msgstr "Reference dataset to compare against"
@@ -298,8 +314,18 @@ msgstr "None — show only your data"
 msgid "No benchmark"
 msgstr "No benchmark"
 
+msgid "The report shows only your data, without a reference comparison."
+msgstr "The report shows only your data, without a reference comparison."
+
 msgid "No benchmark selected"
 msgstr "No benchmark selected"
+
+msgid ""
+"No saved reference dataset is available to benchmark against. The report "
+"renders without a comparison."
+msgstr ""
+"No saved reference dataset is available to benchmark against. The report "
+"renders without a comparison."
 
 msgid "Confidence intervals"
 msgstr "Confidence intervals"
@@ -372,6 +398,9 @@ msgid ""
 msgstr ""
 "All departments in your scope are test units, which are excluded from "
 "reports. Ask an administrator to include test data."
+
+msgid "Pick one or more departments. The report aggregates across the selected set."
+msgstr "Pick one or more departments. The report aggregates across the selected set."
 
 msgid "Department"
 msgstr "Department"
@@ -511,6 +540,13 @@ msgstr "Reference dataset"
 msgid "(none)"
 msgstr "(none)"
 
+msgid ""
+"Pick a pre-computed dataset, or leave empty to compute reference data live "
+"from the admin filters below."
+msgstr ""
+"Pick a pre-computed dataset, or leave empty to compute reference data live "
+"from the admin filters below."
+
 msgid "Pick a pre-computed reference dataset to render."
 msgstr "Pick a pre-computed reference dataset to render."
 
@@ -605,6 +641,13 @@ msgstr "Report rendering failed"
 
 msgid "No NeoIPC access"
 msgstr "No NeoIPC access"
+
+msgid ""
+"Your DHIS2 account does not hold any NeoIPC authority. Ask a NeoIPC user "
+"manager to give you the role “NeoIPC reports”."
+msgstr ""
+"Your DHIS2 account does not hold any NeoIPC authority. Ask a NeoIPC user "
+"manager to give you the role “NeoIPC reports”."
 
 msgid "Open navigation menu"
 msgstr "Open navigation menu"

@@ -15,9 +15,15 @@ Unreleased until it is versioned.
 - The pull-request checks and the release build run on Node.js 26, supported until 30 April 2029,
   instead of Node.js 20, which reached its end of life on 30 April 2026 and on which current versions
   of the build tools' dependencies no longer install. `.nvmrc` holds the version for both workflows.
+- The notice for an account without NeoIPC access asks a NeoIPC user manager for the role "NeoIPC
+  reports" of the redesigned NeoIPC user roles, where it named roles that no longer exist.
 
 ### Fixed
 
+- Eight texts reach translators that the app showed only in English: the notice for an account without
+  NeoIPC access, six help texts and notices of the Partner and Reference Report forms, and the warning
+  about organisation units without a code, which now takes each language's plural forms. A text that
+  no code shows has left the translation template.
 - The end-to-end suite's render tests wait for a render as long as their render helpers do: the suite's
   90-second test timeout cut that wait short, and a Partner Report PDF, which the reporting service takes
   over a minute to render in CI, failed its test while it was still rendering. The rest of a test keeps

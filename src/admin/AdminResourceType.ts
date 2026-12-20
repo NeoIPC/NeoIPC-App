@@ -10,9 +10,9 @@ import type { AdminResourceMetadata } from '../api/admin'
  *
  * User-facing strings (`title`, `singular`, `plural`, `displayNameHelp`,
  * `extraColumns[].label`) are declared as `() => string` thunks rather
- * than plain strings so each call site can use a literal
- * `i18n.t('...')` invocation that the `@dhis2/d2-i18n` extractor
- * picks up into `i18n/en.pot`. Passing the strings as variables to
+ * than plain strings so each call site can call `i18n.t` with a
+ * string literal, which the `@dhis2/d2-i18n` extractor picks up into
+ * `i18n/en.pot`. Passing the strings as variables to
  * `i18n.t` at render time would defeat the extractor.
  */
 export interface AdminResourceType<

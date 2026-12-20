@@ -41,5 +41,8 @@
     "@types/react-dom": "^19.2.3",
     "styled-jsx": "^4",
     "typescript": "5"
+  },
+  "resolutions": {
+    "**/i18next-scanner/i18next": "23.16.8"
   }
 }
