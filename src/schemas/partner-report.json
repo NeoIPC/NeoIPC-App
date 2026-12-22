@@ -155,6 +155,18 @@
       "description": "Include the surgical-procedure rate table."
     },
     {
+      "name": "includeSsiRateTable",
+      "type": "logical",
+      "default": "true",
+      "description": "Include the surgical-site-infection rate table."
+    },
+    {
+      "name": "includeSsiRateGroupsAndStrata",
+      "type": "logical",
+      "default": "false",
+      "description": "Add the procedure groups, their infection-risk strata, and their\nremainders to the surgical-site-infection rate table, which otherwise shows the\noverall row and its three infection-type depths."
+    },
+    {
       "name": "includeResistantPathogenInfectionRateTable",
       "type": "logical",
       "default": "false",

@@ -39,6 +39,8 @@ export const partnerReportWireFields = [
     'includeRiskDensityRateTable',
     'includeAntibioticUtilisationTable',
     'includeSurgicalProcedureRateTable',
+    'includeSsiRateTable',
+    'includeSsiRateGroupsAndStrata',
     'includeResistantPathogenInfectionRateTable',
     'includeOrganismResistanceRateTable',
     'includeAntibioticResistanceTestRateTable',

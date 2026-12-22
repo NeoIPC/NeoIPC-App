@@ -39,6 +39,8 @@ export const referenceReportWireFields = [
     'includeRiskDensityRateTable',
     'includeAntibioticUtilisationTable',
     'includeSurgicalProcedureRateTable',
+    'includeSsiRateTable',
+    'includeSsiRateGroupsAndStrata',
     'includeResistantPathogenInfectionRateTable',
     'includeOrganismResistanceRateTable',
     'includeAntibioticResistanceTestRateTable',

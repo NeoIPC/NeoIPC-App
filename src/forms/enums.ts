@@ -69,6 +69,8 @@ export const includeElementKeys = [
     'includeRiskDensityRateTable',
     'includeAntibioticUtilisationTable',
     'includeSurgicalProcedureRateTable',
+    'includeSsiRateTable',
+    'includeSsiRateGroupsAndStrata',
     'includeResistantPathogenInfectionRateTable',
     'includeOrganismResistanceRateTable',
     'includeAntibioticResistanceTestRateTable',
@@ -106,6 +108,10 @@ export const includeElementLabel = (key: IncludeElementKey): string => {
             return i18n.t('Antibiotic utilization table')
         case 'includeSurgicalProcedureRateTable':
             return i18n.t('Surgical procedure rate table')
+        case 'includeSsiRateTable':
+            return i18n.t('Surgical site infection rate table')
+        case 'includeSsiRateGroupsAndStrata':
+            return i18n.t('Surgical site infection rate groups and strata')
         case 'includeResistantPathogenInfectionRateTable':
             return i18n.t('Resistant pathogen infection rate table')
         case 'includeOrganismResistanceRateTable':

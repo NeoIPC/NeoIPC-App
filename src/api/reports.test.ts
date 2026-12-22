@@ -40,6 +40,8 @@ const partnerValues = (
     includeRiskDensityRateTable: false,
     includeAntibioticUtilisationTable: false,
     includeSurgicalProcedureRateTable: false,
+    includeSsiRateTable: false,
+    includeSsiRateGroupsAndStrata: false,
     includeResistantPathogenInfectionRateTable: false,
     includeOrganismResistanceRateTable: false,
     includeAntibioticResistanceTestRateTable: false,
@@ -77,6 +79,8 @@ const referenceValues = (
     includeRiskDensityRateTable: false,
     includeAntibioticUtilisationTable: false,
     includeSurgicalProcedureRateTable: false,
+    includeSsiRateTable: false,
+    includeSsiRateGroupsAndStrata: false,
     includeResistantPathogenInfectionRateTable: false,
     includeOrganismResistanceRateTable: false,
     includeAntibioticResistanceTestRateTable: false,
@@ -151,6 +155,18 @@ describe('buildPartnerReportQuery', () => {
         // The report shows its validation summary when the flag is absent, so
         // an unchecked box has to go out as `false` to take the table away.
         expect(qs.get('includeValidationSummaryTable')).toBe('false')
+    })
+
+    it('emits the surgical-site-infection table, groups, and strata flags', () => {
+        const qs = buildPartnerReportQuery(
+            partnerValues({
+                includeSsiRateTable: true,
+                includeSsiRateGroupsAndStrata: true,
+            }),
+            'pdf'
+        )
+        expect(qs.get('includeSsiRateTable')).toBe('true')
+        expect(qs.get('includeSsiRateGroupsAndStrata')).toBe('true')
     })
 
     it('drops confidenceIntervals when unset, includes it when chosen', () => {
@@ -270,6 +286,18 @@ describe('buildReferenceReportQuery', () => {
         expect(qs.get('includeBirthWeightFigure')).toBe('true')
         expect(qs.get('includeSecondaryBsiRateTable')).toBe('false')
         expect(qs.get('fragmentMode')).toBe('true')
+    })
+
+    it('emits the surgical-site-infection table, groups, and strata flags', () => {
+        const qs = buildReferenceReportQuery(
+            referenceValues({
+                includeSsiRateTable: true,
+                includeSsiRateGroupsAndStrata: true,
+            }),
+            'html'
+        )
+        expect(qs.get('includeSsiRateTable')).toBe('true')
+        expect(qs.get('includeSsiRateGroupsAndStrata')).toBe('true')
     })
 })
 

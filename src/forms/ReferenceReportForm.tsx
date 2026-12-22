@@ -74,6 +74,8 @@ export interface ReferenceReportFormValues {
     includeRiskDensityRateTable: boolean
     includeAntibioticUtilisationTable: boolean
     includeSurgicalProcedureRateTable: boolean
+    includeSsiRateTable: boolean
+    includeSsiRateGroupsAndStrata: boolean
     includeResistantPathogenInfectionRateTable: boolean
     includeOrganismResistanceRateTable: boolean
     includeAntibioticResistanceTestRateTable: boolean
@@ -116,6 +118,8 @@ export const defaultValues: ReferenceReportFormValues = {
     includeRiskDensityRateTable: true,
     includeAntibioticUtilisationTable: false,
     includeSurgicalProcedureRateTable: true,
+    includeSsiRateTable: true,
+    includeSsiRateGroupsAndStrata: false,
     includeResistantPathogenInfectionRateTable: false,
     includeOrganismResistanceRateTable: false,
     includeAntibioticResistanceTestRateTable: false,

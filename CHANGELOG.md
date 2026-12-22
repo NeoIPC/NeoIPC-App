@@ -10,6 +10,16 @@ Unreleased until it is versioned.
 
 ## [Unreleased]
 
+### Added
+
+- A "Surgical site infection rate table" and a "Surgical site infection rate groups and strata"
+  content checkbox on the Partner and the Reference Report: the first includes the
+  surgical-site-infection rate's table, on by default and printed in the edition, the second adds the
+  procedure groups, their infection-risk strata, and their remainders to it, off by default. The table
+  follows the content presets like the other tables. They need a NeoIPC-Reporting release that accepts
+  `includeSsiRateTable` and `includeSsiRateGroupsAndStrata`; an older service takes neither and prints
+  the table without the groups.
+
 ### Changed
 
 - The pull-request checks and the release build run on Node.js 26, supported until 30 April 2029,
