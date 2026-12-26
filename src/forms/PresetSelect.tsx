@@ -1,7 +1,8 @@
 import i18n from '@dhis2/d2-i18n'
-import { SingleSelectField, SingleSelectOption } from '@dhis2/ui'
+import { Help, SingleSelectField, SingleSelectOption } from '@dhis2/ui'
 import React, { FC } from 'react'
 import { PresetMap } from '../api/reportConfig'
+import LiveRegion from '../components/LiveRegion'
 
 /**
  * The client-only pseudo-preset that unlocks the individual content
@@ -40,6 +41,9 @@ interface PresetSelectProps {
  * the governed content controls. The always-present "Custom" entry
  * unlocks them for individual editing. When the presets failed to load,
  * the selector stops loading and says so, and Custom is all it offers.
+ * The failure is announced through a status region under the field rather
+ * than as the field's `validationText`, which would stand inside the
+ * field and repeat the whole combobox on every change of the notice.
  */
 const PresetSelect: FC<PresetSelectProps> = ({
     presets,
@@ -55,35 +59,39 @@ const PresetSelect: FC<PresetSelectProps> = ({
     // selection during loading shows the spinner rather than crashing.
     const optionValues = new Set([...names, CUSTOM_PRESET])
     return (
-        <SingleSelectField
-            label={i18n.t('Content preset')}
-            helpText={i18n.t(
-                'A preset fills the content options below. Choose "Custom" to edit each one yourself.'
-            )}
-            selected={optionValues.has(value) ? value : undefined}
-            loading={presets === null && !failed}
-            warning={failed}
-            validationText={
-                failed
-                    ? i18n.t(
-                          'The content presets could not be loaded; each content option below can be set by hand.'
-                      )
-                    : undefined
-            }
-            onChange={({ selected }) => onChange(selected)}
-        >
-            {names.map((name) => (
+        <>
+            <SingleSelectField
+                label={i18n.t('Content preset')}
+                helpText={i18n.t(
+                    'A preset fills the content options below. Choose "Custom" to edit each one yourself.'
+                )}
+                selected={optionValues.has(value) ? value : undefined}
+                loading={presets === null && !failed}
+                warning={failed}
+                onChange={({ selected }) => onChange(selected)}
+            >
+                {names.map((name) => (
+                    <SingleSelectOption
+                        key={name}
+                        value={name}
+                        label={presetLabel(name)}
+                    />
+                ))}
                 <SingleSelectOption
-                    key={name}
-                    value={name}
-                    label={presetLabel(name)}
+                    value={CUSTOM_PRESET}
+                    label={presetLabel(CUSTOM_PRESET)}
                 />
-            ))}
-            <SingleSelectOption
-                value={CUSTOM_PRESET}
-                label={presetLabel(CUSTOM_PRESET)}
-            />
-        </SingleSelectField>
+            </SingleSelectField>
+            <LiveRegion role="status">
+                {failed && (
+                    <Help warning>
+                        {i18n.t(
+                            'The content presets could not be loaded; each content option below can be set by hand.'
+                        )}
+                    </Help>
+                )}
+            </LiveRegion>
+        </>
     )
 }
 

@@ -186,4 +186,108 @@ describe('PartnerReportForm', () => {
         expect(governedCheckbox().disabled).toBe(true)
         expect(host.textContent).not.toContain('The content presets could not be loaded')
     })
+
+    const statusRegionWith = (text: string): HTMLElement | undefined =>
+        Array.from(host.querySelectorAll<HTMLElement>('[role="status"]')).find(
+            (region) => region.textContent?.includes(text)
+        )
+
+    const alertRegion = (): HTMLElement => {
+        const found = host.querySelector<HTMLElement>('[role="alert"]')
+        if (!found) throw new Error('no alert region on the page')
+        return found
+    }
+
+    it('keeps an alert region standing empty before a refused generate, and tells the list through it', () => {
+        act(() => root.render(<PartnerReportForm onSubmit={onSubmit} />))
+
+        const region = alertRegion()
+        expect(region.textContent).toBe('')
+
+        submit()
+
+        expect(alertRegion()).toBe(region)
+        expect(region.getAttribute('aria-atomic')).toBe('false')
+        expect(region.textContent).toContain(
+            'Please correct the highlighted fields'
+        )
+    })
+
+    it('re-inserts the refused-generate notice so a second press is announced', () => {
+        act(() => root.render(<PartnerReportForm onSubmit={onSubmit} />))
+        submit()
+
+        const firstNotice = alertRegion().firstElementChild
+        expect(firstNotice).not.toBeNull()
+
+        submit()
+
+        expect(alertRegion().firstElementChild).not.toBe(firstNotice)
+    })
+
+    it('keeps one status region through the benchmark choices', () => {
+        renderWithDepartment()
+        openMoreOptions()
+
+        // No reference datasets exist, so Auto-match has found none.
+        const region = statusRegionWith('No benchmark selected')
+        expect(region).toBeDefined()
+
+        act(() =>
+            host
+                .querySelector<HTMLInputElement>(
+                    'input[name="benchmarkMode"][value="none"]'
+                )
+                ?.click()
+        )
+
+        const after = statusRegionWith('No benchmark')
+        expect(after).toBe(region)
+    })
+
+    it('announces an approximate Auto-match through the benchmark region', () => {
+        // A dataset whose birth-weight bound differs from the form's open
+        // cohort matches only approximately.
+        mockedUseAppContext.mockReturnValue({
+            me: { id: 'u1', authorities: ['F_NEOIPC_REPORT'] },
+            referenceDataSets: [
+                {
+                    id: 'ds1',
+                    displayName: 'Narrow cohort',
+                    reportingPeriodFrom: '2025-01-01',
+                    reportingPeriodTo: '2025-06-30',
+                    birthWeightFrom: 800,
+                    birthWeightTo: null,
+                    gestationalAgeFrom: null,
+                    gestationalAgeTo: null,
+                    countries: [],
+                    includeTestUnits: false,
+                    includeNonCorePatients: false,
+                    createdAt: '2025-07-01T00:00:00Z',
+                },
+            ],
+            reloadReferenceDataSets: jest.fn().mockResolvedValue(undefined),
+        })
+        renderWithDepartment()
+        openMoreOptions()
+
+        expect(statusRegionWith('Approximate match')).toBeDefined()
+    })
+
+    it('says the preset failure under the field, not around the whole field', () => {
+        withPresets(new Error('502 Bad Gateway'))
+        renderWithDepartment()
+        openMoreOptions()
+
+        expect(
+            statusRegionWith('The content presets could not be loaded')
+        ).toBeDefined()
+        // The field itself stands outside the region: a region around the
+        // whole field would repeat the control with every notice change.
+        const presetLabel = Array.from(host.querySelectorAll('label')).find(
+            (label) => label.textContent?.includes('Content preset')
+        )
+        expect(presetLabel).toBeDefined()
+        expect(presetLabel?.closest('[role="status"]')).toBeNull()
+    })
 })

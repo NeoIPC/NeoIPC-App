@@ -13,6 +13,7 @@ import {
 } from '@dhis2/ui'
 import React, { FC, useId, useMemo, useState } from 'react'
 import { useAuthorities } from '../authority/useAuthorities'
+import LiveRegion from '../components/LiveRegion'
 import { DEPARTMENT_GROUP_CODE, TEST_UNITS_GROUP_CODE } from '../config/dhis2Constants'
 import CollapsibleSection from './CollapsibleSection'
 import OrganisationUnitMultiSelect from './fields/OrganisationUnitMultiSelect'
@@ -82,8 +83,11 @@ const ValidationReportForm: FC<ValidationReportFormProps> = ({
     const [values, setValues] = useState<ValidationReportFormValues>(defaultValues)
     const [deptRows, setDeptRows] = useState<OrgUnitRow[]>([])
     // Client-side preconditions are only surfaced after the first Generate
-    // attempt, then re-evaluated live as the user fixes each field.
-    const [submitAttempted, setSubmitAttempted] = useState(false)
+    // attempt, then re-evaluated live as the user fixes each field. The
+    // count, not a flag, lets a repeated press re-insert the notice as new
+    // content: an unchanged node inside the alert region announces nothing.
+    const [submitAttempts, setSubmitAttempts] = useState(0)
+    const submitAttempted = submitAttempts > 0
 
     const hasLanguageChoice = (locales?.length ?? 0) > 1
     // A blank report language is resolved against the locale list, so
@@ -140,7 +144,7 @@ const ValidationReportForm: FC<ValidationReportFormProps> = ({
         <form
             onSubmit={(event) => {
                 event.preventDefault()
-                setSubmitAttempted(true)
+                setSubmitAttempts((n) => n + 1)
                 if (hasErrors(validateValidationReport(effectiveValues))) return
                 onSubmit?.(withReportLocale(effectiveValues, i18n.language, locales))
             }}
@@ -167,17 +171,22 @@ const ValidationReportForm: FC<ValidationReportFormProps> = ({
 
             <Card>
                 <h2>{i18n.t('Departments')}</h2>
-                {noSelectableDepartments && (
-                    <NoticeBox warning title={i18n.t('No selectable departments')}>
-                        {isAdmin
-                            ? i18n.t(
-                                  'All departments in your scope are test units. Turn on "Include test data" under More options to select them.'
-                              )
-                            : i18n.t(
-                                  'All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data.'
-                              )}
-                    </NoticeBox>
-                )}
+                <LiveRegion role="status">
+                    {noSelectableDepartments && (
+                        <NoticeBox
+                            warning
+                            title={i18n.t('No selectable departments')}
+                        >
+                            {isAdmin
+                                ? i18n.t(
+                                      'All departments in your scope are test units. Turn on "Include test data" under More options to select them.'
+                                  )
+                                : i18n.t(
+                                      'All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data.'
+                                  )}
+                        </NoticeBox>
+                    )}
+                </LiveRegion>
                 <OrganisationUnitMultiSelect
                     name="departmentFilter"
                     label={i18n.t('Departments')}
@@ -204,11 +213,16 @@ const ValidationReportForm: FC<ValidationReportFormProps> = ({
                             <Help error>{errors.rules}</Help>
                         </div>
                     )}
-                    {catalogueUnavailable && (
-                        <NoticeBox warning title={i18n.t('The rule list could not be loaded')}>
-                            {i18n.t('The report applies every rule.')}
-                        </NoticeBox>
-                    )}
+                    <LiveRegion role="status">
+                        {catalogueUnavailable && (
+                            <NoticeBox
+                                warning
+                                title={i18n.t('The rule list could not be loaded')}
+                            >
+                                {i18n.t('The report applies every rule.')}
+                            </NoticeBox>
+                        )}
+                    </LiveRegion>
                     {catalogue === null && !catalogueError && (
                         <CircularLoader
                             small
@@ -296,7 +310,9 @@ const ValidationReportForm: FC<ValidationReportFormProps> = ({
                                 setField('includeUnusedValidationExceptions')(checked)
                             }
                         />
-                        <Dhis2PublicBaseUrlNote state={publicBaseUrl} />
+                        <LiveRegion role="status">
+                            <Dhis2PublicBaseUrlNote state={publicBaseUrl} />
+                        </LiveRegion>
                     </>
                 )}
 
@@ -333,15 +349,21 @@ const ValidationReportForm: FC<ValidationReportFormProps> = ({
                 )}
             </CollapsibleSection>
 
-            {submitAttempted && hasErrors(errors) && (
-                <NoticeBox error title={i18n.t('Please correct the highlighted fields')}>
-                    <ul>
-                        {Object.entries(errors).map(([field, message]) => (
-                            <li key={field}>{message}</li>
-                        ))}
-                    </ul>
-                </NoticeBox>
-            )}
+            <LiveRegion role="alert" atomic={false}>
+                {submitAttempted && hasErrors(errors) && (
+                    <NoticeBox
+                        key={submitAttempts}
+                        error
+                        title={i18n.t('Please correct the highlighted fields')}
+                    >
+                        <ul>
+                            {Object.entries(errors).map(([field, message]) => (
+                                <li key={field}>{message}</li>
+                            ))}
+                        </ul>
+                    </NoticeBox>
+                )}
+            </LiveRegion>
 
             <Button
                 primary

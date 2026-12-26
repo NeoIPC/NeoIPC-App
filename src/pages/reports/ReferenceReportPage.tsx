@@ -31,6 +31,7 @@ const ReferenceReportPage: FC = () => {
                 elapsedSeconds={render.elapsedSeconds}
                 fragmentHtml={render.result?.fragmentHtml ?? null}
                 error={render.error}
+                downloaded={render.downloaded}
             />
         </>
     )

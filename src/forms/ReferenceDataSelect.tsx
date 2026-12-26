@@ -1,5 +1,5 @@
 import i18n from '@dhis2/d2-i18n'
-import { NoticeBox, SingleSelectField, SingleSelectOption } from '@dhis2/ui'
+import { SingleSelectField, SingleSelectOption } from '@dhis2/ui'
 import React, { FC, useMemo, useState } from 'react'
 import type { PublicReferenceDataMetadata } from '../AppContext'
 import ReferenceDataCard from './ReferenceDataCard'
@@ -19,11 +19,6 @@ interface ReferenceDataSelectProps {
     label?: string
     helpText?: string
     disabled?: boolean
-    /**
-     * When `true`, the metadata card warns that the selection is an
-     * approximate Auto-match (no exact cohort/country match existed).
-     */
-    approximate?: boolean
     /** Country code → display-name map (from `useOrgUnitNames`); the
      *  country facet and card show raw codes without it. */
     countryNames?: Record<string, string>
@@ -52,7 +47,9 @@ const optionLabel = (dataset: PublicReferenceDataMetadata): string =>
  * handles name search); the full list is sorted latest-period-first. A
  * metadata card summarizes the current selection. `@dhis2/ui` has no tree, so
  * independent facets fit the orthogonal dimensions better than a hierarchy
- * would.
+ * would. An empty listing and an approximate match are the calling form's
+ * to announce, each through a status region at its own level; the picker
+ * itself stays a pure control.
  */
 const ReferenceDataSelect: FC<ReferenceDataSelectProps> = ({
     datasets,
@@ -61,7 +58,6 @@ const ReferenceDataSelect: FC<ReferenceDataSelectProps> = ({
     label,
     helpText,
     disabled,
-    approximate = false,
     countryNames,
     dataTest,
     allowNone = true,
@@ -116,14 +112,6 @@ const ReferenceDataSelect: FC<ReferenceDataSelectProps> = ({
             periodSortKey(b).localeCompare(periodSortKey(a))
         )
     }, [datasets, period, country, cohort, selected])
-
-    if (datasets.length === 0) {
-        return (
-            <NoticeBox warning title={i18n.t('No reference datasets')}>
-                {i18n.t('No saved reference datasets are available yet.')}
-            </NoticeBox>
-        )
-    }
 
     return (
         <div>
@@ -202,7 +190,6 @@ const ReferenceDataSelect: FC<ReferenceDataSelectProps> = ({
             {selected && (
                 <ReferenceDataCard
                     dataset={selected}
-                    approximate={approximate}
                     countryNames={countryNames}
                 />
             )}

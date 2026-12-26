@@ -5,14 +5,17 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
-"POT-Creation-Date: 2026-12-22T12:28:13.319Z\n"
-"PO-Revision-Date: 2026-12-22T12:28:13.319Z\n"
+"POT-Creation-Date: 2026-12-26T09:53:29.334Z\n"
+"PO-Revision-Date: 2026-12-26T09:53:29.334Z\n"
 
 msgid "Upload"
 msgstr "Upload"
 
 msgid "Action failed"
 msgstr "Action failed"
+
+msgid "The file has been uploaded."
+msgstr "The file has been uploaded."
 
 msgid "Display name"
 msgstr "Display name"
@@ -25,6 +28,9 @@ msgstr "Choose file"
 
 msgid "Failed to load list"
 msgstr "Failed to load list"
+
+msgid "The entry has been deleted."
+msgstr "The entry has been deleted."
 
 msgid "No items."
 msgstr "No items."
@@ -52,6 +58,9 @@ msgstr "Current file"
 
 msgid "Failed to load"
 msgstr "Failed to load"
+
+msgid "The file has been removed."
+msgstr "The file has been removed."
 
 msgid "No {{singular}} uploaded."
 msgstr "No {{singular}} uploaded."
@@ -247,9 +256,6 @@ msgstr "From"
 msgid "To"
 msgstr "To"
 
-msgid "Failed to load organisation units —"
-msgstr "Failed to load organisation units —"
-
 msgid ""
 "These org units cannot be picked because they have no `code` set in DHIS2 "
 "metadata. Ask the NeoIPC metadata maintainers to add a code so they can be "
@@ -258,6 +264,9 @@ msgstr ""
 "These org units cannot be picked because they have no `code` set in DHIS2 "
 "metadata. Ask the NeoIPC metadata maintainers to add a code so they can be "
 "included in reports."
+
+msgid "Failed to load organisation units —"
+msgstr "Failed to load organisation units —"
 
 msgid "Clear"
 msgstr "Clear"
@@ -300,6 +309,22 @@ msgstr "No benchmark"
 
 msgid "No benchmark selected"
 msgstr "No benchmark selected"
+
+msgid "Approximate match"
+msgstr "Approximate match"
+
+msgid ""
+"No dataset matched your cohort and country exactly; the closest available "
+"was chosen. Switch to manual selection to override."
+msgstr ""
+"No dataset matched your cohort and country exactly; the closest available "
+"was chosen. Switch to manual selection to override."
+
+msgid "No reference datasets"
+msgstr "No reference datasets"
+
+msgid "No saved reference datasets are available yet."
+msgstr "No saved reference datasets are available yet."
 
 msgid "Confidence intervals"
 msgstr "Confidence intervals"
@@ -432,16 +457,6 @@ msgstr ""
 "The content presets could not be loaded; each content option below can be "
 "set by hand."
 
-msgid "Approximate match"
-msgstr "Approximate match"
-
-msgid ""
-"No dataset matched your cohort and country exactly; the closest available "
-"was chosen. Switch to manual selection to override."
-msgstr ""
-"No dataset matched your cohort and country exactly; the closest available "
-"was chosen. Switch to manual selection to override."
-
 msgid "Period"
 msgstr "Period"
 
@@ -492,12 +507,6 @@ msgstr "GA {{range}}"
 
 msgid "All countries"
 msgstr "All countries"
-
-msgid "No reference datasets"
-msgstr "No reference datasets"
-
-msgid "No saved reference datasets are available yet."
-msgstr "No saved reference datasets are available yet."
 
 msgid "Country"
 msgstr "Country"
@@ -594,11 +603,20 @@ msgstr "Reference Report"
 msgid "Validation Report"
 msgstr "Validation Report"
 
-msgid "Rendering report... (elapsed {{seconds}}s)"
-msgstr "Rendering report... (elapsed {{seconds}}s)"
+msgid "Rendering report…"
+msgstr "Rendering report…"
+
+msgid "The report is ready."
+msgstr "The report is ready."
+
+msgid "The download has started."
+msgstr "The download has started."
 
 msgid "Report rendering failed"
 msgstr "Report rendering failed"
+
+msgid "elapsed {{seconds}}s"
+msgstr "elapsed {{seconds}}s"
 
 msgid "No NeoIPC access"
 msgstr "No NeoIPC access"

@@ -8,6 +8,13 @@ interface UseReportRenderState {
     elapsedSeconds: number
     result: Extract<RenderResult, { format: 'html' }> | null
     error: Error | null
+    /**
+     * Whether the last completed render left as a browser download, so the
+     * page can say the download started: a download leaves no visible
+     * result, and without this the page would look as it did before the
+     * request. Cleared when the next render starts or the result resets.
+     */
+    downloaded: boolean
 }
 
 interface UseReportRender<TValues> extends UseReportRenderState {
@@ -45,6 +52,7 @@ export const useReportRender = <TValues>(
         elapsedSeconds: 0,
         result: null,
         error: null,
+        downloaded: false,
     })
     const intervalRef = useRef<number | null>(null)
 
@@ -66,6 +74,7 @@ export const useReportRender = <TValues>(
                 elapsedSeconds: 0,
                 result: null,
                 error: null,
+                downloaded: false,
             })
             intervalRef.current = window.setInterval(() => {
                 setState((s) =>
@@ -90,6 +99,7 @@ export const useReportRender = <TValues>(
                         elapsedSeconds: 0,
                         result: null,
                         error: null,
+                        downloaded: true,
                     })
                 } else {
                     setState({
@@ -97,6 +107,7 @@ export const useReportRender = <TValues>(
                         elapsedSeconds: 0,
                         result: rendered,
                         error: null,
+                        downloaded: false,
                     })
                 }
             } catch (err) {
@@ -106,6 +117,7 @@ export const useReportRender = <TValues>(
                     elapsedSeconds: 0,
                     result: null,
                     error: await enrichError(err),
+                    downloaded: false,
                 })
             }
         },
@@ -119,6 +131,7 @@ export const useReportRender = <TValues>(
             elapsedSeconds: 0,
             result: null,
             error: null,
+            downloaded: false,
         })
     }, [stopTimer])
 

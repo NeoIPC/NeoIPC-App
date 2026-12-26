@@ -42,10 +42,22 @@ test.describe('admin CRUD', () => {
 
             const row = page.getByRole('row').filter({ hasText: displayName })
             await expect(row).toBeVisible()
+            // Successes are announced through status regions that stood from
+            // the page load (WCAG 2.1 Success Criterion 4.1.3).
+            await expect(
+                page
+                    .locator('[role="status"]')
+                    .getByText('The file has been uploaded.', { exact: true })
+            ).toBeVisible()
             await row.getByRole('button', { name: 'Delete' }).click()
             await expect(
                 page.getByRole('row').filter({ hasText: displayName })
             ).toHaveCount(0)
+            await expect(
+                page
+                    .locator('[role="status"]')
+                    .getByText('The entry has been deleted.', { exact: true })
+            ).toBeVisible()
         } finally {
             // The fixture has fixed content; if the test dies between upload and
             // delete, the reporting service's content dedup would 409 every later
@@ -108,9 +120,19 @@ test.describe('admin CRUD', () => {
         await page.getByRole('button', { name: /^(Upload|Replace)$/ }).click()
 
         await expect(page.getByText(displayName)).toBeVisible()
+        await expect(
+            page
+                .locator('[role="status"]')
+                .getByText('The file has been uploaded.', { exact: true })
+        ).toBeVisible()
         await page.getByRole('button', { name: 'Remove' }).click()
         await expect(
             page.getByText('No validation exception file uploaded.')
+        ).toBeVisible()
+        await expect(
+            page
+                .locator('[role="status"]')
+                .getByText('The file has been removed.', { exact: true })
         ).toBeVisible()
     })
 
@@ -131,8 +153,11 @@ test.describe('admin CRUD', () => {
             })
             await page.getByRole('button', { name: /^(Upload|Replace)$/ }).click()
 
-            // @dhis2/ui's NoticeBox carries no role, only its test id.
+            // @dhis2/ui's NoticeBox carries no role, only its test id; the
+            // announcement role comes from the alert region around it
+            // (WCAG 2.1 Success Criterion 4.1.3), which stands on the page from its load.
             const refusal = page
+                .locator('[role="alert"]')
                 .locator('[data-test="dhis2-uicore-noticebox"]')
                 .filter({ hasText: 'Action failed' })
             await expect(refusal).toContainText('The validation exception list was not stored —')

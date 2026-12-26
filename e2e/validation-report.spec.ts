@@ -82,6 +82,14 @@ test.describe('validation report', () => {
         expect(qs.get('includeUnusedValidationExceptions')).toBe('false')
 
         const report = await expectRenderedReport(page)
+        // The finished render is announced (WCAG 2.1 Success Criterion 4.1.3): the status
+        // region that stood while the loader turned now says the report is
+        // ready.
+        await expect(
+            page
+                .locator('[role="status"]')
+                .getByText('The report is ready.', { exact: true })
+        ).toBeVisible()
         // The header names the rules the document rests on, and says what became
         // of the validation-exception list: applied if one is stored, the date
         // of its upload coming first, and none otherwise. A regular expression
@@ -179,6 +187,36 @@ test.describe('validation report', () => {
         }
     })
 
+    test('the running render is announced as progress in the status region', async ({
+        page,
+    }) => {
+        const { orgUnitDisplayNames } = readState()
+        await gotoApp(page, '/reports/validation')
+        await selectDepartment(page, orgUnitDisplayNames.AT_TEST_TEST, DEPARTMENT_PICKER)
+        await setOutputFormat(page, 'html')
+
+        // Hold the service response briefly so the progress stands on screen
+        // long enough to be read; the request path and the render the app
+        // produces are untouched.
+        await page.route(/\/validation-report\?/, async (route) => {
+            await new Promise((resolve) => setTimeout(resolve, 1500))
+            await route.continue()
+        })
+
+        await clickGenerate(page)
+
+        await expect(
+            page
+                .locator('[role="status"]')
+                .filter({ hasText: 'Rendering report…' })
+        ).toBeVisible()
+        await expect(
+            page
+                .locator('[role="status"]')
+                .getByText('The report is ready.', { exact: true })
+        ).toBeVisible()
+    })
+
     test('PDF output triggers a PDF download', async ({ page }) => {
         const { orgUnitDisplayNames } = readState()
         await gotoApp(page, '/reports/validation')
@@ -189,6 +227,13 @@ test.describe('validation report', () => {
         expect(download.suggestedFilename()).toMatch(
             /^NeoIPC-Surveillance-Validation-Report_\d{4}-\d{2}-\d{2}_\d{2}-\d{2}-\d{2}\.pdf$/
         )
+        // A download leaves no visible result, so the status region says it
+        // started (WCAG 2.1 Success Criterion 4.1.3).
+        await expect(
+            page
+                .locator('[role="status"]')
+                .getByText('The download has started.', { exact: true })
+        ).toBeVisible()
     })
 
     test('an unchecked rule is left out of the request', async ({ page }) => {

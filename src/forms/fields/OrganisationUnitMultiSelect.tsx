@@ -2,6 +2,7 @@ import { useDataEngine } from '@dhis2/app-runtime'
 import i18n from '@dhis2/d2-i18n'
 import { MultiSelectField, MultiSelectOption, NoticeBox } from '@dhis2/ui'
 import React, { FC, useEffect, useRef, useState } from 'react'
+import LiveRegion from '../../components/LiveRegion'
 import styles from '../formLayout.module.css'
 import {
     OrgUnitRow,
@@ -194,17 +195,6 @@ const OrganisationUnitMultiSelect: FC<OrganisationUnitMultiSelectProps> = ({
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [rows, excludeKey, selectedCodes, collapseWhenSingle])
 
-    if (error) {
-        // The message follows the translated lead-in rather than filling a
-        // placeholder, which i18next would read again for placeholders and
-        // nesting.
-        return (
-            <NoticeBox error title={label}>
-                {`${i18n.t('Failed to load organisation units —')} ${error.message}`}
-            </NoticeBox>
-        )
-    }
-
     const loading = rows === null
     const loadedRows = rows ?? []
     const rowsWithoutCode = loadedRows.filter(
@@ -230,9 +220,14 @@ const OrganisationUnitMultiSelect: FC<OrganisationUnitMultiSelectProps> = ({
     const onlyOption =
         collapseWhenSingle && !loading && options.length === 1 ? options[0] : null
 
-    if (onlyOption) {
-        return (
-            <>
+    // One structure through every state: the two live regions stand first,
+    // and loading, failure, the single collapse, and the picker are the
+    // content that changes beside or inside them. A conditional return per
+    // state would replace the regions with each state and lose the
+    // announcement (WCAG 2.1 Success Criterion 4.1.3).
+    return (
+        <>
+            <LiveRegion role="status">
                 {rowsWithoutCode.length > 0 && (
                     <NoticeBox
                         warning
@@ -246,69 +241,72 @@ const OrganisationUnitMultiSelect: FC<OrganisationUnitMultiSelectProps> = ({
                         )}
                     </NoticeBox>
                 )}
-                {/* A description list, not a labelled paragraph: this is a
-                    term and its value, and the pairing is then native rather
-                    than asserted. `aria-labelledby` is a prohibited attribute
-                    on a paragraph, so the earlier markup left the label and
-                    the value as two unrelated text nodes to a screen reader —
-                    and axe reports that as `incomplete` rather than a
-                    violation whenever the element has text, so the gate could
-                    not have caught it either. */}
-                <dl className={styles.staticField}>
-                    <dt className={styles.staticFieldLabel}>
-                        {singleLabel ?? label}
-                    </dt>
-                    <dd
-                        className={styles.staticFieldValue}
-                        data-test={`${name}-single`}
+            </LiveRegion>
+            <LiveRegion role="alert">
+                {error !== null && (
+                    // The message follows the translated lead-in rather than
+                    // filling a placeholder, which i18next would read again
+                    // for placeholders and nesting.
+                    <NoticeBox error title={label}>
+                        {`${i18n.t('Failed to load organisation units —')} ${error.message}`}
+                    </NoticeBox>
+                )}
+            </LiveRegion>
+            {error === null &&
+                (onlyOption ? (
+                    <>
+                        {/* A description list, not a labelled paragraph: this
+                            is a term and its value, and the pairing is then
+                            native rather than asserted. `aria-labelledby` is a
+                            prohibited attribute on a paragraph, so the earlier
+                            markup left the label and the value as two
+                            unrelated text nodes to a screen reader — and axe
+                            reports that as `incomplete` rather than a violation
+                            whenever the element has text, so the gate could not
+                            have caught it either. */}
+                        <dl className={styles.staticField}>
+                            <dt className={styles.staticFieldLabel}>
+                                {singleLabel ?? label}
+                            </dt>
+                            <dd
+                                className={styles.staticFieldValue}
+                                data-test={`${name}-single`}
+                            >
+                                {onlyOption.label}
+                            </dd>
+                        </dl>
+                    </>
+                ) : (
+                    <MultiSelectField
+                        dataTest={name}
+                        label={label}
+                        helpText={helpText}
+                        loading={loading}
+                        disabled={disabled}
+                        required={required}
+                        error={validationError}
+                        validationText={
+                            validationError ? validationText : undefined
+                        }
+                        filterable
+                        clearable
+                        clearText={i18n.t('Clear')}
+                        filterPlaceholder={i18n.t('Search')}
+                        noMatchText={i18n.t('No match')}
+                        selected={selectedCodes.filter((code) =>
+                            pickableCodes.has(code)
+                        )}
+                        onChange={({ selected }) => onChange(selected)}
                     >
-                        {onlyOption.label}
-                    </dd>
-                </dl>
-            </>
-        )
-    }
-
-    return (
-        <>
-            {rowsWithoutCode.length > 0 && (
-                <NoticeBox
-                    warning
-                    title={i18n.t(
-                        '{{count}} organisation unit(s) missing a code and not selectable',
-                        { count: rowsWithoutCode.length }
-                    )}
-                >
-                    {i18n.t(
-                        'These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports.'
-                    )}
-                </NoticeBox>
-            )}
-            <MultiSelectField
-            dataTest={name}
-            label={label}
-            helpText={helpText}
-            loading={loading}
-            disabled={disabled}
-            required={required}
-            error={validationError}
-            validationText={validationError ? validationText : undefined}
-            filterable
-            clearable
-            clearText={i18n.t('Clear')}
-            filterPlaceholder={i18n.t('Search')}
-            noMatchText={i18n.t('No match')}
-            selected={selectedCodes.filter((code) => pickableCodes.has(code))}
-            onChange={({ selected }) => onChange(selected)}
-        >
-            {options.map((option) => (
-                <MultiSelectOption
-                    key={option.value}
-                    value={option.value}
-                    label={option.label}
-                />
-            ))}
-            </MultiSelectField>
+                        {options.map((option) => (
+                            <MultiSelectOption
+                                key={option.value}
+                                value={option.value}
+                                label={option.label}
+                            />
+                        ))}
+                    </MultiSelectField>
+                ))}
         </>
     )
 }

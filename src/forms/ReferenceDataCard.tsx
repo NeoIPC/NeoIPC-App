@@ -1,5 +1,5 @@
 import i18n from '@dhis2/d2-i18n'
-import { Card, NoticeBox } from '@dhis2/ui'
+import { Card } from '@dhis2/ui'
 import React, { FC } from 'react'
 import type { PublicReferenceDataMetadata } from '../AppContext'
 import {
@@ -11,8 +11,6 @@ import {
 
 interface ReferenceDataCardProps {
     dataset: PublicReferenceDataMetadata
-    /** When `true`, prepend an "approximate Auto-match" warning. */
-    approximate?: boolean
     /** Country code → display-name map; codes are shown raw without it. */
     countryNames?: Record<string, string>
 }
@@ -27,17 +25,9 @@ interface ReferenceDataCardProps {
  */
 const ReferenceDataCard: FC<ReferenceDataCardProps> = ({
     dataset,
-    approximate = false,
     countryNames,
 }) => (
     <Card>
-        {approximate && (
-            <NoticeBox warning title={i18n.t('Approximate match')}>
-                {i18n.t(
-                    'No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override.'
-                )}
-            </NoticeBox>
-        )}
         <h4>{dataset.displayName}</h4>
         <p>
             <strong>{i18n.t('Period')}:</strong>{' '}

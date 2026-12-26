@@ -16,6 +16,7 @@ import {
 } from '@dhis2/ui'
 import React, { FC, useCallback, useEffect, useState } from 'react'
 import { useAppContext } from '../AppContext'
+import LiveRegion from '../components/LiveRegion'
 import {
     AdminResourceMetadata,
     adminDelete,
@@ -45,8 +46,11 @@ interface AdminListPageProps<T extends AdminResourceMetadata> {
  *   3. Per-row Delete button calls `adminDelete`; on success removes
  *      the row locally.
  *
- * Errors surface inline as `<NoticeBox>` and are non-blocking — the
- * existing list stays visible so the operator can keep working.
+ * Errors surface inline as `<NoticeBox>` inside a live region that stands
+ * from mount (WCAG 2.1 Success Criterion 4.1.3), and are non-blocking —
+ * the existing list stays visible so the operator can keep working. A
+ * success leaves a short line in a status region until the next upload
+ * or deletion starts.
  */
 function AdminListPage<T extends AdminResourceMetadata>({
     resource,
@@ -60,6 +64,12 @@ function AdminListPage<T extends AdminResourceMetadata>({
     const [file, setFile] = useState<File | null>(null)
     const [displayName, setDisplayName] = useState('')
     const [uploading, setUploading] = useState(false)
+    // A success line stands until the next upload or deletion starts, so
+    // the operator hears the outcome after a slow request but never
+    // alongside one already under way. Downloading a row is a plain link
+    // and changes no state, so it leaves the line standing.
+    const [uploadDone, setUploadDone] = useState(false)
+    const [deleteDone, setDeleteDone] = useState(false)
 
     const reload = useCallback(async () => {
         setLoadError(null)
@@ -90,6 +100,8 @@ function AdminListPage<T extends AdminResourceMetadata>({
         if (!file) return
         setUploading(true)
         setActionError(null)
+        setUploadDone(false)
+        setDeleteDone(false)
         try {
             const created = await adminUpload<T>(
                 baseUrl,
@@ -101,6 +113,7 @@ function AdminListPage<T extends AdminResourceMetadata>({
             setItems((prev) => (prev === null ? [created] : [created, ...prev]))
             setFile(null)
             setDisplayName('')
+            setUploadDone(true)
             refreshAppData()
         } catch (err) {
             setActionError(await enrichError(err))
@@ -112,11 +125,14 @@ function AdminListPage<T extends AdminResourceMetadata>({
     const onDelete = async (item: T) => {
         setPendingId(item.id)
         setActionError(null)
+        setDeleteDone(false)
+        setUploadDone(false)
         try {
             await adminDelete(baseUrl, resource.segment, item.id)
             setItems((prev) =>
                 prev === null ? prev : prev.filter((i) => i.id !== item.id)
             )
+            setDeleteDone(true)
             refreshAppData()
         } catch (err) {
             setActionError(await enrichError(err))
@@ -131,11 +147,18 @@ function AdminListPage<T extends AdminResourceMetadata>({
 
             <Card>
                 <h2>{i18n.t('Upload')}</h2>
-                {actionError && (
-                    <NoticeBox error title={i18n.t('Action failed')}>
-                        {actionError.message}
-                    </NoticeBox>
-                )}
+                <LiveRegion role="alert">
+                    {actionError && (
+                        <NoticeBox error title={i18n.t('Action failed')}>
+                            {actionError.message}
+                        </NoticeBox>
+                    )}
+                </LiveRegion>
+                <LiveRegion role="status">
+                    {uploadDone && (
+                        <p>{i18n.t('The file has been uploaded.')}</p>
+                    )}
+                </LiveRegion>
                 <form onSubmit={onUpload}>
                     <InputField
                         name="displayName"
@@ -169,11 +192,18 @@ function AdminListPage<T extends AdminResourceMetadata>({
 
             <Card>
                 <h2>{resource.plural()}</h2>
-                {loadError && (
-                    <NoticeBox error title={i18n.t('Failed to load list')}>
-                        {loadError.message}
-                    </NoticeBox>
-                )}
+                <LiveRegion role="alert">
+                    {loadError && (
+                        <NoticeBox error title={i18n.t('Failed to load list')}>
+                            {loadError.message}
+                        </NoticeBox>
+                    )}
+                </LiveRegion>
+                <LiveRegion role="status">
+                    {deleteDone && (
+                        <p>{i18n.t('The entry has been deleted.')}</p>
+                    )}
+                </LiveRegion>
                 {items === null ? (
                     <CircularLoader />
                 ) : items.length === 0 ? (

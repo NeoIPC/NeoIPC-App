@@ -104,6 +104,78 @@ describe('useReportRender', () => {
         expect(result.current.error?.message).toBe('network down')
     })
 
+    it('marks a downloaded render so the page can say the download started', async () => {
+        const pdf: RenderResult = {
+            format: 'pdf',
+            blob: {} as Blob,
+            suggestedFileName: 'partner-report.pdf',
+        }
+        const render = jest.fn().mockResolvedValue(pdf)
+        const { result } = renderHook(() => useReportRender(render))
+
+        await act(async () => {
+            await result.current.submit({})
+        })
+
+        expect(result.current.downloaded).toBe(true)
+    })
+
+    it('leaves the download marker off an html result and clears it on reset', async () => {
+        const html: RenderResult = { format: 'html', fragmentHtml: '<p>x</p>' }
+        const render = jest.fn().mockResolvedValue(html)
+        const { result } = renderHook(() => useReportRender(render))
+
+        await act(async () => {
+            await result.current.submit({})
+        })
+        expect(result.current.downloaded).toBe(false)
+
+        const pdf: RenderResult = {
+            format: 'pdf',
+            blob: {} as Blob,
+            suggestedFileName: 'r.pdf',
+        }
+        render.mockResolvedValue(pdf)
+        await act(async () => {
+            await result.current.submit({})
+        })
+        expect(result.current.downloaded).toBe(true)
+
+        act(() => result.current.reset())
+        expect(result.current.downloaded).toBe(false)
+    })
+
+    it('drops the download marker as soon as the next report starts', async () => {
+        const pdf: RenderResult = {
+            format: 'pdf',
+            blob: {} as Blob,
+            suggestedFileName: 'r.pdf',
+        }
+        const render = jest.fn().mockResolvedValue(pdf)
+        const { result } = renderHook(() => useReportRender(render))
+
+        await act(async () => {
+            await result.current.submit({})
+        })
+        expect(result.current.downloaded).toBe(true)
+
+        let resolveSecond: (value: RenderResult) => void
+        const second = new Promise<RenderResult>((resolve) => {
+            resolveSecond = resolve
+        })
+        render.mockReturnValue(second)
+        let inFlight: Promise<void>
+        act(() => {
+            inFlight = result.current.submit({})
+        })
+        expect(result.current.downloaded).toBe(false)
+
+        await act(async () => {
+            resolveSecond(pdf)
+            await inFlight
+        })
+    })
+
     it('reset() clears a previously stored result', async () => {
         const html: RenderResult = { format: 'html', fragmentHtml: '<p>x</p>' }
         const render = jest.fn().mockResolvedValue(html)

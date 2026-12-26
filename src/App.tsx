@@ -22,6 +22,7 @@ import {
 } from './AppContext'
 import { NeoipcReportingError } from './api/neoipcReporting'
 import { loadReferenceDataSets } from './api/referenceData'
+import LiveRegion from './components/LiveRegion'
 import './render/report-theme.css'
 import './shell/headerBar.css'
 import AppShell from './shell/AppShell'
@@ -88,20 +89,27 @@ const App: FC = () => {
         <>
             <CssReset />
             <CssVariables colors spacers theme />
+            {/* The region stands outside the branches: it must exist while
+                the loader turns, so the failure is announced as a change
+                rather than arriving together with its text. */}
+            <LiveRegion role="alert">
+                {!loading &&
+                    (error || !meData || !referenceDataSets) && (
+                        <Center>
+                            <NoticeBox
+                                error
+                                title={i18n.t('Failed to load NeoIPC app data')}
+                            >
+                                {error?.message ?? i18n.t('Unknown error')}
+                            </NoticeBox>
+                        </Center>
+                    )}
+            </LiveRegion>
             {loading ? (
                 <Center>
                     <CircularLoader />
                 </Center>
-            ) : error || !meData || !referenceDataSets ? (
-                <Center>
-                    <NoticeBox
-                        error
-                        title={i18n.t('Failed to load NeoIPC app data')}
-                    >
-                        {error?.message ?? i18n.t('Unknown error')}
-                    </NoticeBox>
-                </Center>
-            ) : (
+            ) : error || !meData || !referenceDataSets ? null : (
                 <AppContextProvider
                     value={{
                         me: meData.me,

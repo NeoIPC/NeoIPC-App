@@ -4,7 +4,9 @@ import { createRoot, Root } from 'react-dom/client'
 import { useAppContext } from '../AppContext'
 import { useAuthorities } from '../authority/useAuthorities'
 import OrganisationUnitMultiSelect from './fields/OrganisationUnitMultiSelect'
-import ReferenceReportForm, { ReferenceReportFormValues } from './ReferenceReportForm'
+import ReferenceReportForm, {
+    ReferenceReportFormValues,
+} from './ReferenceReportForm'
 import { useReportConfig } from './useReportConfig'
 
 // The form's data comes through these hooks and the pickers; what is under
@@ -20,9 +22,15 @@ jest.mock('./fields/OrganisationUnitMultiSelect', () => ({
 
 ;(globalThis as Record<string, unknown>).IS_REACT_ACT_ENVIRONMENT = true
 
-const mockedUseAppContext = useAppContext as jest.MockedFunction<typeof useAppContext>
-const mockedUseAuthorities = useAuthorities as jest.MockedFunction<typeof useAuthorities>
-const mockedUseReportConfig = useReportConfig as jest.MockedFunction<typeof useReportConfig>
+const mockedUseAppContext = useAppContext as jest.MockedFunction<
+    typeof useAppContext
+>
+const mockedUseAuthorities = useAuthorities as jest.MockedFunction<
+    typeof useAuthorities
+>
+const mockedUseReportConfig = useReportConfig as jest.MockedFunction<
+    typeof useReportConfig
+>
 const mockedPicker = OrganisationUnitMultiSelect as unknown as jest.Mock
 
 describe('ReferenceReportForm', () => {
@@ -68,12 +76,17 @@ describe('ReferenceReportForm', () => {
     }
 
     const generateButton = (): HTMLButtonElement => {
-        const button = host.querySelector<HTMLButtonElement>('button[type="submit"]')
+        const button = host.querySelector<HTMLButtonElement>(
+            'button[type="submit"]'
+        )
         if (!button) throw new Error('no Generate button on the page')
         return button
     }
 
-    const withLocales = (locales: string[] | null, localesError: Error | null = null): void => {
+    const withLocales = (
+        locales: string[] | null,
+        localesError: Error | null = null
+    ): void => {
         mockedUseReportConfig.mockReturnValue({
             presets: {},
             locales,
@@ -91,37 +104,74 @@ describe('ReferenceReportForm', () => {
         })
     }
 
-    const openMoreOptions = (): void => {
-        const toggle = Array.from(host.querySelectorAll('button')).find((button) =>
-            button.textContent?.includes('More options')
+    const openSection = (title: string): void => {
+        const toggle = Array.from(host.querySelectorAll('button')).find(
+            (button) => button.textContent?.includes(title)
         )
-        if (!toggle) throw new Error('no More options section on the page')
+        if (!toggle) throw new Error(`no ${title} section on the page`)
         act(() => toggle.click())
     }
 
     /** A content option the presets govern. */
     const governedCheckbox = (): HTMLInputElement => {
-        const box = host.querySelector<HTMLInputElement>('input[name="includeBirthWeightFigure"]')
+        const box = host.querySelector<HTMLInputElement>(
+            'input[name="includeBirthWeightFigure"]'
+        )
         if (!box) throw new Error('no content checkbox on the page')
         return box
+    }
+
+    const setDate = (name: string, value: string): void => {
+        const input = host.querySelector<HTMLInputElement>(
+            `input[name="${name}"]`
+        )
+        if (!input) throw new Error(`no date input ${name} on the page`)
+        const setValue = Object.getOwnPropertyDescriptor(
+            window.HTMLInputElement.prototype,
+            'value'
+        )!.set!
+        act(() => {
+            setValue.call(input, value)
+            input.dispatchEvent(new Event('input', { bubbles: true }))
+            // CalendarInput commits a typed date only when the field loses
+            // focus — a bubbling `focusout`, which is the native event React
+            // delivers as `onBlur` (a plain `blur` event reaches nothing;
+            // probed against the package).
+            input.dispatchEvent(new FocusEvent('focusout', { bubbles: true }))
+        })
+    }
+
+    const statusRegionWith = (text: string): HTMLElement | undefined =>
+        Array.from(host.querySelectorAll<HTMLElement>('[role="status"]')).find(
+            (region) => region.textContent?.includes(text)
+        )
+
+    const alertRegion = (): HTMLElement => {
+        const found = host.querySelector<HTMLElement>('[role="alert"]')
+        if (!found) throw new Error('no alert region on the page')
+        return found
     }
 
     it('falls back to Custom, with the content options unlocked, when the presets failed to load', () => {
         withPresets(new Error('502 Bad Gateway'))
         render()
-        openMoreOptions()
+        openSection('More options')
 
         expect(governedCheckbox().disabled).toBe(false)
-        expect(host.textContent).toContain('The content presets could not be loaded')
+        expect(host.textContent).toContain(
+            'The content presets could not be loaded'
+        )
     })
 
     it('keeps the content options locked while the presets are loading', () => {
         withPresets(null)
         render()
-        openMoreOptions()
+        openSection('More options')
 
         expect(governedCheckbox().disabled).toBe(true)
-        expect(host.textContent).not.toContain('The content presets could not be loaded')
+        expect(host.textContent).not.toContain(
+            'The content presets could not be loaded'
+        )
     })
 
     it.each([
@@ -146,7 +196,9 @@ describe('ReferenceReportForm', () => {
         render()
 
         expect(generateButton().disabled).toBe(true)
-        expect(generateButton().querySelector('[role="progressbar"]')).not.toBeNull()
+        expect(
+            generateButton().querySelector('[role="progressbar"]')
+        ).not.toBeNull()
         act(() => generateButton().click())
         expect(onSubmit).not.toHaveBeenCalled()
 
@@ -176,12 +228,38 @@ describe('ReferenceReportForm', () => {
     it('names each department with its hospital in the department filter', () => {
         render()
         act(() => {
-            host.querySelector<HTMLButtonElement>('button[aria-expanded]')?.click()
+            host
+                .querySelector<HTMLButtonElement>('button[aria-expanded]')
+                ?.click()
         })
 
         const departmentFilter = mockedPicker.mock.calls
             .map(([props]) => props)
             .find((props) => props.name === 'departmentFilter')
         expect(departmentFilter).toMatchObject({ showParentInLabel: true })
+    })
+
+    it('announces an empty reference-data listing politely', () => {
+        render()
+
+        expect(statusRegionWith('No reference datasets')).toBeDefined()
+    })
+
+    it('keeps an alert region standing empty before a refused generate', () => {
+        render()
+        openSection('Live-fetch filters')
+
+        const region = alertRegion()
+        expect(region.textContent).toBe('')
+
+        setDate('reportingPeriodFrom', '2026-06-01')
+        setDate('reportingPeriodTo', '2026-01-01')
+        submit()
+
+        expect(alertRegion()).toBe(region)
+        expect(region.getAttribute('aria-atomic')).toBe('false')
+        expect(region.textContent).toContain(
+            'Please correct the highlighted fields'
+        )
     })
 })

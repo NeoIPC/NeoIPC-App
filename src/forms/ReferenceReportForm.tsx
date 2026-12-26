@@ -11,6 +11,7 @@ import {
 import React, { FC, useEffect, useMemo, useState } from 'react'
 import { useAppContext } from '../AppContext'
 import { useAuthorities } from '../authority/useAuthorities'
+import LiveRegion from '../components/LiveRegion'
 import {
     COUNTRY_GROUP_CODE,
     DEPARTMENT_GROUP_CODE,
@@ -140,8 +141,11 @@ const ReferenceReportForm: FC<ReferenceReportFormProps> = ({
     )
     const [preset, setPreset] = useState<string>('default')
     // Client-side preconditions are only surfaced after the first Generate
-    // attempt, then re-evaluated live as the user fixes each field.
-    const [submitAttempted, setSubmitAttempted] = useState(false)
+    // attempt, then re-evaluated live as the user fixes each field. The
+    // count, not a flag, lets a repeated press re-insert the notice as new
+    // content: an unchanged node inside the alert region announces nothing.
+    const [submitAttempts, setSubmitAttempts] = useState(0)
+    const submitAttempted = submitAttempts > 0
     const errors = useMemo(
         () => (submitAttempted ? validateReferenceReport(values) : {}),
         [submitAttempted, values]
@@ -209,7 +213,7 @@ const ReferenceReportForm: FC<ReferenceReportFormProps> = ({
         <form
             onSubmit={(event) => {
                 event.preventDefault()
-                setSubmitAttempted(true)
+                setSubmitAttempts((n) => n + 1)
                 if (hasErrors(validateReferenceReport(values))) return
                 onSubmit?.(withReportLocale(values, i18n.language, locales))
             }}
@@ -236,6 +240,16 @@ const ReferenceReportForm: FC<ReferenceReportFormProps> = ({
 
             <Card>
                 <h2>{i18n.t('Reference dataset')}</h2>
+                <LiveRegion role="status">
+                    {referenceDataSets.length === 0 && (
+                        <NoticeBox
+                            warning
+                            title={i18n.t('No reference datasets')}
+                        >
+                            {i18n.t('No saved reference datasets are available yet.')}
+                        </NoticeBox>
+                    )}
+                </LiveRegion>
                 <ReferenceDataSelect
                     datasets={referenceDataSets}
                     value={values.referenceDataId}
@@ -476,18 +490,21 @@ const ReferenceReportForm: FC<ReferenceReportFormProps> = ({
                 )}
             </CollapsibleSection>
 
-            {submitAttempted && hasErrors(errors) && (
-                <NoticeBox
-                    error
-                    title={i18n.t('Please correct the highlighted fields')}
-                >
-                    <ul>
-                        {Object.entries(errors).map(([field, message]) => (
-                            <li key={field}>{message}</li>
-                        ))}
-                    </ul>
-                </NoticeBox>
-            )}
+            <LiveRegion role="alert" atomic={false}>
+                {submitAttempted && hasErrors(errors) && (
+                    <NoticeBox
+                        key={submitAttempts}
+                        error
+                        title={i18n.t('Please correct the highlighted fields')}
+                    >
+                        <ul>
+                            {Object.entries(errors).map(([field, message]) => (
+                                <li key={field}>{message}</li>
+                            ))}
+                        </ul>
+                    </NoticeBox>
+                )}
+            </LiveRegion>
 
             <Button
                 primary

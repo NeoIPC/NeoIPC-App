@@ -48,11 +48,13 @@ describe('ValidationReportForm', () => {
         locales = ['en'],
         localesError = null,
         publicBaseUrl = { address: null, error: null },
+        catalogue = { rules: CATALOGUE, error: null },
     }: {
         isAdmin?: boolean
         locales?: string[] | null
         localesError?: Error | null
         publicBaseUrl?: Dhis2PublicBaseUrlState
+        catalogue?: { rules: typeof CATALOGUE | null; error: Error | null }
     } = {}): void => {
         mockedUseAuthorities.mockReturnValue({ has: () => true, isAdmin })
         mockedUseDhis2PublicBaseUrl.mockReturnValue(publicBaseUrl)
@@ -62,7 +64,7 @@ describe('ValidationReportForm', () => {
             presetsError: null,
             localesError,
         })
-        mockedUseValidationRules.mockReturnValue({ rules: CATALOGUE, error: null })
+        mockedUseValidationRules.mockReturnValue(catalogue)
         act(() => root.render(<ValidationReportForm onSubmit={onSubmit} />))
     }
 
@@ -299,5 +301,90 @@ describe('ValidationReportForm', () => {
             name: 'departmentFilter',
             showParentInLabel: true,
         })
+    })
+
+    const statusRegionWith = (text: string): HTMLElement | undefined =>
+        Array.from(host.querySelectorAll<HTMLElement>('[role="status"]')).find(
+            (region) => region.textContent?.includes(text)
+        )
+
+    const alertRegion = (): HTMLElement => {
+        const found = host.querySelector<HTMLElement>('[role="alert"]')
+        if (!found) throw new Error('no alert region on the page')
+        return found
+    }
+
+    it('keeps an alert region standing empty before a refused generate, and tells the list through it', () => {
+        renderForm()
+        openMoreOptions()
+        clearAll()
+
+        const region = alertRegion()
+        expect(region.textContent).toBe('')
+
+        submit()
+
+        expect(alertRegion()).toBe(region)
+        expect(region.getAttribute('aria-atomic')).toBe('false')
+        expect(region.textContent).toContain(
+            'Please correct the highlighted fields'
+        )
+    })
+
+    it('re-inserts the refused-generate notice so a second press is announced', () => {
+        renderForm()
+        openMoreOptions()
+        clearAll()
+        submit()
+
+        const firstNotice = alertRegion().firstElementChild
+        expect(firstNotice).not.toBeNull()
+
+        submit()
+
+        expect(alertRegion().firstElementChild).not.toBe(firstNotice)
+    })
+
+    it('announces a rule list that could not be loaded politely', () => {
+        renderForm({
+            catalogue: { rules: null, error: new Error('502 Bad Gateway') },
+        })
+        openMoreOptions()
+
+        expect(statusRegionWith('The rule list could not be loaded')).toBeDefined()
+    })
+
+    it('announces the patient-links address failure politely', () => {
+        renderForm({
+            isAdmin: true,
+            publicBaseUrl: { address: null, error: new Error('service offline') },
+        })
+        openMoreOptions()
+
+        expect(
+            statusRegionWith(
+                'The address the patient links point to could not be loaded'
+            )
+        ).toBeDefined()
+    })
+
+    it('announces "No selectable departments" when every coded department is a test unit', () => {
+        renderForm()
+
+        const pickerProps = mockedPicker.mock.calls
+            .map(([props]) => props)
+            .find((props) => props.name === 'departmentFilter')
+        act(() =>
+            pickerProps.onRowsLoaded([
+                {
+                    id: 'ou1',
+                    code: 'T1',
+                    displayName: 'Test ward',
+                    organisationUnitGroups: [{ code: 'TEST_UNITS' }],
+                },
+            ])
+        )
+
+        expect(statusRegionWith('No selectable departments')).toBeDefined()
     })
 })
