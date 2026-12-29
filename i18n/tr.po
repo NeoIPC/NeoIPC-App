@@ -5,19 +5,25 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: NeoIPC-Support@charite.de\n"
+"POT-Creation-Date: 2026-12-26T09:53:29.334Z\n"
+"PO-Revision-Date: 2026-07-30 16:09+0000\n"
+"Language-Team: Turkish <https://hosted.weblate.org/projects/neoipc/neoipc-app/tr/>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-07-30 16:09+0000\n"
-"Language-Team: Turkish <https://hosted.weblate.org/projects/neoipc/neoipc-app/tr/>\n"
 
 msgid "Upload"
 msgstr ""
 
 msgid "Action failed"
 msgstr ""
+
+#, fuzzy
+#| msgid "The rule list could not be loaded"
+msgid "The file has been uploaded."
+msgstr "The rule list could not be loaded"
 
 msgid "Display name"
 msgstr ""
@@ -30,6 +36,9 @@ msgstr ""
 
 msgid "Failed to load list"
 msgstr ""
+
+msgid "The entry has been deleted."
+msgstr "The entry has been deleted."
 
 msgid "No items."
 msgstr ""
@@ -58,6 +67,9 @@ msgstr ""
 msgid "Failed to load"
 msgstr ""
 
+msgid "The file has been removed."
+msgstr "The file has been removed."
+
 msgid "No {{singular}} uploaded."
 msgstr ""
 
@@ -79,9 +91,7 @@ msgstr ""
 msgid "Reference datasets"
 msgstr ""
 
-msgid ""
-"Operator-facing label that appears in the picker on the Reference Report "
-"form."
+msgid "Operator-facing label that appears in the picker on the Reference Report form."
 msgstr ""
 
 msgid "Reporting period"
@@ -102,10 +112,17 @@ msgstr ""
 msgid "Validation exception files"
 msgstr ""
 
-msgid ""
-"Operator-facing label. Partners reference this file by ID when generating a "
-"report."
-msgstr ""
+msgid "A label for administrators. The reports apply the stored list without showing its name."
+msgstr "A label for administrators. The reports apply the stored list without showing its name."
+
+msgid "The validation exception list was not stored —"
+msgstr "The validation exception list was not stored —"
+
+msgid "The validation exception list was not stored, because it is not valid."
+msgstr "The validation exception list was not stored, because it is not valid."
+
+msgid "Your DHIS2 session has ended. Reload the page to sign in again."
+msgstr "Your DHIS2 session has ended. Reload the page to sign in again."
 
 msgid "Select at least one department."
 msgstr ""
@@ -122,13 +139,17 @@ msgstr ""
 msgid "The selected report language is not available."
 msgstr ""
 
-msgid ""
-"A saved reference dataset and live-fetch filters cannot be combined — clear "
-"one of them."
+msgid "A saved reference dataset and live-fetch filters cannot be combined — clear one of them."
 msgstr ""
+
+msgid "The uploaded data file already determines the department, so a department cannot be chosen as well."
+msgstr "The uploaded data file already determines the department, so a department cannot be chosen as well."
 
 msgid "One of the values contains characters that are not allowed."
 msgstr ""
+
+msgid "A validation rule you selected is no longer available. Reload the page to see the current rules."
+msgstr "A validation rule you selected is no longer available. Reload the page to see the current rules."
 
 msgid "The uploaded file is not a valid reference dataset."
 msgstr ""
@@ -154,6 +175,9 @@ msgstr ""
 msgid "The request could not be completed."
 msgstr ""
 
+msgid "Select at least one validation rule."
+msgstr "Select at least one validation rule."
+
 msgid "Please select a data file before submitting."
 msgstr ""
 
@@ -171,6 +195,9 @@ msgstr ""
 
 msgid "None"
 msgstr ""
+
+msgid "Data validation summary table"
+msgstr "Data validation summary table"
 
 msgid "Birth weight figure"
 msgstr ""
@@ -193,8 +220,8 @@ msgstr ""
 msgid "Risk density rate table"
 msgstr ""
 
-msgid "Antibiotic utilisation table"
-msgstr ""
+msgid "Antibiotic utilization table"
+msgstr "Antibiotic utilization table"
 
 msgid "Surgical procedure rate table"
 msgstr ""
@@ -217,14 +244,11 @@ msgstr ""
 msgid "To"
 msgstr ""
 
-msgid "Failed to load organisation units — {{message}}"
+msgid "These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports."
 msgstr ""
 
-msgid ""
-"These org units cannot be picked because they have no `code` set in DHIS2 "
-"metadata. Ask the NeoIPC metadata maintainers to add a code so they can be "
-"included in reports."
-msgstr ""
+msgid "Failed to load organisation units —"
+msgstr "Failed to load organisation units —"
 
 msgid "Clear"
 msgstr ""
@@ -268,6 +292,18 @@ msgstr ""
 msgid "No benchmark selected"
 msgstr ""
 
+msgid "Approximate match"
+msgstr ""
+
+msgid "No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override."
+msgstr ""
+
+msgid "No reference datasets"
+msgstr ""
+
+msgid "No saved reference datasets are available yet."
+msgstr ""
+
 msgid "Confidence intervals"
 msgstr ""
 
@@ -286,10 +322,13 @@ msgstr ""
 msgid "Report language"
 msgstr ""
 
-msgid "Leave blank to use the locale from your DHIS2 user setting."
-msgstr ""
+msgid "Leave blank to use your DHIS2 interface language if the report is available in it, and English otherwise."
+msgstr "Leave blank to use your DHIS2 interface language if the report is available in it, and English otherwise."
 
-msgid "(use DHIS2 user setting)"
+msgid "(interface language if available, otherwise English)"
+msgstr "(interface language if available, otherwise English)"
+
+msgid "Upload partner data file (JSON)"
 msgstr ""
 
 msgid "Output format"
@@ -301,14 +340,17 @@ msgstr ""
 msgid "Download as PDF"
 msgstr ""
 
+msgid "Download report data as JSON"
+msgstr "Download report data as JSON"
+
 msgid "Data source"
 msgstr ""
 
 msgid "Online — pull current DHIS2 data"
 msgstr ""
 
-msgid "Upload partner data file (JSON)"
-msgstr ""
+msgid "An uploaded file already is this data."
+msgstr "An uploaded file already is this data."
 
 msgid "Departments"
 msgstr ""
@@ -316,15 +358,14 @@ msgstr ""
 msgid "No selectable departments"
 msgstr ""
 
-msgid ""
-"All departments in your scope are test units. Turn on \"Include test data\" "
-"under Advanced to select them."
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under Advanced to select them."
 msgstr ""
 
-msgid ""
-"All departments in your scope are test units, which are excluded from "
-"reports. Ask an administrator to include test data."
+msgid "All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data."
 msgstr ""
+
+msgid "Department"
+msgstr "Department"
 
 msgid "More options"
 msgstr ""
@@ -342,9 +383,6 @@ msgid "Advanced (admins only)"
 msgstr ""
 
 msgid "Include test data"
-msgstr ""
-
-msgid "Sparse data threshold"
 msgstr ""
 
 msgid "Include outlier interpretation"
@@ -371,18 +409,11 @@ msgstr ""
 msgid "Content preset"
 msgstr ""
 
-msgid ""
-"A preset fills the content options below. Choose \"Custom\" to edit each "
-"one yourself."
+msgid "A preset fills the content options below. Choose \"Custom\" to edit each one yourself."
 msgstr ""
 
-msgid "Approximate match"
-msgstr ""
-
-msgid ""
-"No dataset matched your cohort and country exactly; the closest available "
-"was chosen. Switch to manual selection to override."
-msgstr ""
+msgid "The content presets could not be loaded; each content option below can be set by hand."
+msgstr "The content presets could not be loaded; each content option below can be set by hand."
 
 msgid "Period"
 msgstr ""
@@ -435,12 +466,6 @@ msgstr ""
 msgid "All countries"
 msgstr ""
 
-msgid "No reference datasets"
-msgstr ""
-
-msgid "No saved reference datasets are available yet."
-msgstr ""
-
 msgid "Country"
 msgstr ""
 
@@ -462,18 +487,6 @@ msgstr ""
 msgid "Used when no saved reference dataset is selected."
 msgstr ""
 
-msgid "Hospitals"
-msgstr ""
-
-msgid "Test units"
-msgstr ""
-
-msgid "Include"
-msgstr ""
-
-msgid "Exclude"
-msgstr ""
-
 msgid "Default patient filter"
 msgstr ""
 
@@ -489,17 +502,77 @@ msgstr ""
 msgid "The start date must not be after the end date."
 msgstr ""
 
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
+msgstr "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
+
+msgid "Leave empty to validate every department you can see."
+msgstr "Leave empty to validate every department you can see."
+
+msgid "Validation rules"
+msgstr "Validation rules"
+
+msgid "The rule list could not be loaded"
+msgstr "The rule list could not be loaded"
+
+msgid "The report applies every rule."
+msgstr "The report applies every rule."
+
+msgid "Loading the validation rules"
+msgstr "Loading the validation rules"
+
+msgid "Select all"
+msgstr "Select all"
+
+msgid "Clear all"
+msgstr "Clear all"
+
+msgid "Rule {{id}}"
+msgstr "Rule {{id}}"
+
+#, fuzzy
+#| msgid "Loading the validation rules"
+msgid "Apply the validation exceptions"
+msgstr "Loading the validation rules"
+
+msgid "Add an appendix of unused validation exceptions"
+msgstr "Add an appendix of unused validation exceptions"
+
+#, fuzzy
+#| msgid "The rule list could not be loaded"
+msgid "The address the patient links point to could not be loaded."
+msgstr "The rule list could not be loaded"
+
+msgid "Patient links in the report point to {{address}}."
+msgstr "Patient links in the report point to {{address}}."
+
+msgid "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
+msgstr "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
+
 msgid "Partner Report"
 msgstr ""
 
 msgid "Reference Report"
 msgstr ""
 
-msgid "Rendering report... (elapsed {{seconds}}s)"
-msgstr ""
+msgid "Validation Report"
+msgstr "Validation Report"
+
+msgid "Rendering report…"
+msgstr "Rendering report…"
+
+#, fuzzy
+#| msgid "The report applies every rule."
+msgid "The report is ready."
+msgstr "The report applies every rule."
+
+msgid "The download has started."
+msgstr "The download has started."
 
 msgid "Report rendering failed"
 msgstr ""
+
+msgid "elapsed {{seconds}}s"
+msgstr "elapsed {{seconds}}s"
 
 msgid "No NeoIPC access"
 msgstr ""
@@ -522,6 +595,10 @@ msgstr ""
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Reference Report"
 msgstr ""
+
+msgctxt "Title for shortcut used by command palette"
+msgid "__MANIFEST_SHORTCUT_Validation Report"
+msgstr "Validation Report"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Reference data"

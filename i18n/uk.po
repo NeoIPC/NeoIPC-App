@@ -1,0 +1,600 @@
+# Brar Piening <brar@gmx.de>, 2026.
+# Brar Piening <brar@users.noreply.hosted.weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: i18next-conv\n"
+"POT-Creation-Date: 2026-12-26T09:53:29.334Z\n"
+"PO-Revision-Date: 2026-12-29 14:54+0000\n"
+"Language-Team: Ukrainian <https://hosted.weblate.org/projects/neoipc/neoipc-app/uk/>\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Report-Msgid-Bugs-To: NeoIPC-Support@charite.de\n"
+
+msgid "Upload"
+msgstr "Завантажити"
+
+msgid "Action failed"
+msgstr "Не вдалося виконати дію"
+
+msgid "The file has been uploaded."
+msgstr "Файл завантажено."
+
+msgid "Display name"
+msgstr "Назва для показу"
+
+msgid "Optional; blank uses a timestamp-based default."
+msgstr "Необовʼязково; якщо залишити порожнім, назву буде створено з дати й часу."
+
+msgid "Choose file"
+msgstr "Вибрати файл"
+
+msgid "Failed to load list"
+msgstr "Не вдалося завантажити перелік"
+
+msgid "The entry has been deleted."
+msgstr "Запис видалено."
+
+msgid "No items."
+msgstr "Немає записів."
+
+msgid "ID"
+msgstr "Ідентифікатор"
+
+msgid "Size"
+msgstr "Розмір"
+
+msgid "Uploaded"
+msgstr "Завантажено"
+
+msgid "Actions"
+msgstr "Дії"
+
+msgid "Delete"
+msgstr "Видалити"
+
+msgid "..."
+msgstr "..."
+
+msgid "Current file"
+msgstr "Поточний файл"
+
+msgid "Failed to load"
+msgstr "Не вдалося завантажити"
+
+msgid "The file has been removed."
+msgstr "Файл видалено."
+
+msgid "No {{singular}} uploaded."
+msgstr "Не завантажено: {{singular}}."
+
+msgid "uploaded {{when}}"
+msgstr "завантажено {{when}}"
+
+msgid "Remove"
+msgstr "Видалити"
+
+msgid "Replace"
+msgstr "Замінити"
+
+msgid "Reference data"
+msgstr "Референтні дані"
+
+msgid "reference dataset"
+msgstr "референтний набір даних"
+
+msgid "Reference datasets"
+msgstr "Референтні набори даних"
+
+msgid "Operator-facing label that appears in the picker on the Reference Report form."
+msgstr "Назва для тих, хто працює з додатком: її видно в переліку вибору у формі «Референтний звіт»."
+
+msgid "Reporting period"
+msgstr "Звітний період"
+
+msgid "Countries"
+msgstr "Країни"
+
+msgid "(any)"
+msgstr "(усі)"
+
+msgid "Validation exceptions"
+msgstr "Винятки з правил валідації"
+
+msgid "validation exception file"
+msgstr "файл винятків із правил валідації"
+
+msgid "Validation exception files"
+msgstr "Файли винятків із правил валідації"
+
+msgid "A label for administrators. The reports apply the stored list without showing its name."
+msgstr "Назва для адміністраторів. Звіти застосовують збережений перелік, не показуючи його назви."
+
+msgid "The validation exception list was not stored —"
+msgstr "Перелік винятків із правил валідації не збережено –"
+
+msgid "The validation exception list was not stored, because it is not valid."
+msgstr "Перелік винятків із правил валідації не збережено, бо він недійсний."
+
+msgid "Your DHIS2 session has ended. Reload the page to sign in again."
+msgstr "Ваш сеанс DHIS2 завершився. Перезавантажте сторінку, щоб увійти знову."
+
+msgid "Select at least one department."
+msgstr "Виберіть щонайменше одне відділення."
+
+msgid "Choose a data file to upload."
+msgstr "Виберіть файл даних для завантаження."
+
+msgid "The selected confidence-interval option is not valid."
+msgstr "Вибраний варіант довірчих інтервалів недійсний."
+
+msgid "The selected benchmark dataset is no longer available — choose another."
+msgstr "Вибраний референтний набір даних більше не доступний – виберіть інший."
+
+msgid "The selected report language is not available."
+msgstr "Вибрана мова звіту недоступна."
+
+msgid "A saved reference dataset and live-fetch filters cannot be combined — clear one of them."
+msgstr "Збережений референтний набір даних не можна поєднувати з фільтрами поточних даних – очистьте щось одне."
+
+msgid "The uploaded data file already determines the department, so a department cannot be chosen as well."
+msgstr "Завантажений файл даних уже визначає відділення, тому вибрати ще й відділення не можна."
+
+msgid "One of the values contains characters that are not allowed."
+msgstr "Одне зі значень містить недозволені символи."
+
+msgid "A validation rule you selected is no longer available. Reload the page to see the current rules."
+msgstr "Вибране вами правило валідації більше не доступне. Перезавантажте сторінку, щоб побачити чинні правила."
+
+msgid "The uploaded file is not a valid reference dataset."
+msgstr "Завантажений файл не є дійсним референтним набором даних."
+
+msgid "The uploaded file type is not supported."
+msgstr "Тип завантаженого файлу не підтримується."
+
+msgid "The requested item no longer exists."
+msgstr "Потрібного елемента вже не існує."
+
+msgid "You do not have permission to perform this action."
+msgstr "Ви не маєте прав на виконання цієї дії."
+
+msgid "The request was not valid."
+msgstr "Запит був недійсний."
+
+msgid "Something went wrong while generating the report. Please try again."
+msgstr "Сталася помилка. Спробуйте ще раз."
+
+msgid "The report is not available in the requested format or language."
+msgstr "Звіт недоступний у вибраному форматі або вибраною мовою."
+
+msgid "The request could not be completed."
+msgstr "Не вдалося виконати запит."
+
+msgid "Select at least one validation rule."
+msgstr "Виберіть щонайменше одне правило валідації."
+
+msgid "Please select a data file before submitting."
+msgstr "Перш ніж надсилати запит, виберіть файл даних."
+
+msgid "Failed to load NeoIPC app data"
+msgstr "Не вдалося завантажити дані додатка NeoIPC"
+
+msgid "Unknown error"
+msgstr "Невідома помилка"
+
+msgid "All"
+msgstr "Усі"
+
+msgid "Rate"
+msgstr "Лише для показника"
+
+msgid "None"
+msgstr "Немає"
+
+msgid "Data validation summary table"
+msgstr "Зведена таблиця валідації даних"
+
+msgid "Birth weight figure"
+msgstr "Рисунок розподілу маси тіла при народженні"
+
+msgid "Gestational age figure"
+msgstr "Рисунок розподілу гестаційного віку"
+
+msgid "Incidence density table"
+msgstr "Таблиця щільності інцидентності"
+
+msgid "Device-associated incidence density table"
+msgstr "Таблиця щільності інцидентності інфекцій, повʼязаних із пристроями"
+
+msgid "Agent per infection rate table"
+msgstr "Таблиця частоти збудників на 100 інфекцій"
+
+msgid "Infectious agent detection rate table"
+msgstr "Таблиця частоти виявлення збудників"
+
+msgid "Risk density rate table"
+msgstr "Таблиця факторів ризику та захисних факторів"
+
+msgid "Antibiotic utilization table"
+msgstr "Таблиця застосування антибіотиків"
+
+msgid "Surgical procedure rate table"
+msgstr "Таблиця показників хірургічних втручань"
+
+msgid "Resistant pathogen infection rate table"
+msgstr "Таблиця частоти інфекцій із резистентними збудниками"
+
+msgid "Organism resistance rate table"
+msgstr "Таблиця частоти резистентності за збудниками"
+
+msgid "Antibiotic resistance test rate table"
+msgstr "Таблиця частоти визначення резистентності до антибіотиків"
+
+msgid "Secondary BSI rate table"
+msgstr "Таблиця частоти вторинної інфекції кровотоку"
+
+msgid "From"
+msgstr "Від"
+
+msgid "To"
+msgstr "До"
+
+msgid "These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports."
+msgstr "Ці організаційні підрозділи неможливо вибрати, бо в метаданих DHIS2 для них не задано `code`. Попросіть відповідальних за метадані NeoIPC додати код, щоб ці підрозділи можна було включати до звітів."
+
+msgid "Failed to load organisation units —"
+msgstr "Не вдалося завантажити організаційні підрозділи –"
+
+msgid "Clear"
+msgstr "Очистити"
+
+msgid "Search"
+msgstr "Пошук"
+
+msgid "No match"
+msgstr "Нічого не знайдено"
+
+msgid "Patient population filters"
+msgstr "Фільтри популяції пацієнтів"
+
+msgid "Birth weight (g)"
+msgstr "Маса тіла при народженні (г)"
+
+msgid "Gestational age (weeks)"
+msgstr "Гестаційний вік (тижні)"
+
+msgid "Include non-core patients"
+msgstr "Включити пацієнтів поза основною когортою"
+
+msgid "Benchmark dataset"
+msgstr "Набір даних для порівняння"
+
+msgid "Reference dataset to compare against"
+msgstr "Референтний набір даних для порівняння"
+
+msgid "Automatic — best match for these settings"
+msgstr "Автоматично – найкраща відповідність цим налаштуванням"
+
+msgid "Choose a dataset manually"
+msgstr "Вибрати набір даних вручну"
+
+msgid "None — show only your data"
+msgstr "Без порівняння – показати лише ваші дані"
+
+msgid "No benchmark"
+msgstr "Без порівняння"
+
+msgid "No benchmark selected"
+msgstr "Дані для порівняння не вибрано"
+
+msgid "Approximate match"
+msgstr "Приблизна відповідність"
+
+msgid "No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override."
+msgstr "Жоден набір даних не відповідає точно вашій когорті та країні, тому вибрано найближчий із доступних. Щоб узяти інший, позначте «Вибрати набір даних вручну»."
+
+msgid "No reference datasets"
+msgstr "Немає референтних наборів даних"
+
+msgid "No saved reference datasets are available yet."
+msgstr "Збережених референтних наборів даних ще немає."
+
+msgid "Confidence intervals"
+msgstr "Довірчі інтервали"
+
+msgid "Backend default if unset."
+msgstr "Якщо не вибрано, діє стандартне налаштування сервера."
+
+msgid "(backend default)"
+msgstr "(стандартне налаштування сервера)"
+
+msgid "Include introduction texts"
+msgstr "Включити вступні тексти"
+
+msgid "Include methods texts"
+msgstr "Включити тексти про методи"
+
+msgid "Report language"
+msgstr "Мова звіту"
+
+msgid "Leave blank to use your DHIS2 interface language if the report is available in it, and English otherwise."
+msgstr "Якщо залишити порожнім, звіт буде мовою вашого інтерфейсу DHIS2, коли він цією мовою доступний, а інакше – англійською."
+
+msgid "(interface language if available, otherwise English)"
+msgstr "(мова інтерфейсу, якщо доступна, інакше англійська)"
+
+msgid "Upload partner data file (JSON)"
+msgstr "Завантажити файл даних партнера (JSON)"
+
+msgid "Output format"
+msgstr "Формат виведення"
+
+msgid "View as HTML"
+msgstr "Переглянути як HTML"
+
+msgid "Download as PDF"
+msgstr "Завантажити як PDF"
+
+msgid "Download report data as JSON"
+msgstr "Завантажити дані звіту як JSON"
+
+msgid "Data source"
+msgstr "Джерело даних"
+
+msgid "Online — pull current DHIS2 data"
+msgstr "Онлайн – взяти поточні дані з DHIS2"
+
+msgid "An uploaded file already is this data."
+msgstr "Завантажений файл уже і є цими даними."
+
+msgid "Departments"
+msgstr "Відділення"
+
+msgid "No selectable departments"
+msgstr "Немає відділень для вибору"
+
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under Advanced to select them."
+msgstr "Усі доступні вам відділення тестові. Щоб їх вибрати, увімкніть «Включити тестові дані» в розділі «Розширені параметри (лише для адміністраторів)»."
+
+msgid "All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data."
+msgstr "Усі доступні вам відділення тестові, а такі відділення до звітів не включають. Попросіть адміністратора включити тестові дані."
+
+msgid "Department"
+msgstr "Відділення"
+
+msgid "More options"
+msgstr "Додаткові параметри"
+
+msgid "Benchmark"
+msgstr "Дані для порівняння"
+
+msgid "Content"
+msgstr "Вміст"
+
+msgid "Language"
+msgstr "Мова"
+
+msgid "Advanced (admins only)"
+msgstr "Розширені параметри (лише для адміністраторів)"
+
+msgid "Include test data"
+msgstr "Включити тестові дані"
+
+msgid "Include outlier interpretation"
+msgstr "Включити тлумачення показників, що помітно відрізняються"
+
+msgid "Please correct the highlighted fields"
+msgstr "Виправте позначені поля"
+
+msgid "Generate"
+msgstr "Сформувати"
+
+msgid "Default"
+msgstr "Стандартний"
+
+msgid "Minimal"
+msgstr "Мінімальний"
+
+msgid "Full"
+msgstr "Повний"
+
+msgid "Custom"
+msgstr "Власний"
+
+msgid "Content preset"
+msgstr "Шаблон вмісту"
+
+msgid "A preset fills the content options below. Choose \"Custom\" to edit each one yourself."
+msgstr "Шаблон заповнює параметри вмісту нижче. Щоб змінювати кожен із них самостійно, виберіть «Власний»."
+
+msgid "The content presets could not be loaded; each content option below can be set by hand."
+msgstr "Не вдалося завантажити шаблони вмісту; кожен параметр вмісту нижче можна задати вручну."
+
+msgid "Period"
+msgstr "Період"
+
+msgid "Birth weight"
+msgstr "Маса тіла при народженні"
+
+msgid "g"
+msgstr "г"
+
+msgid "Any"
+msgstr "Без обмежень"
+
+msgid "Gestational age"
+msgstr "Гестаційний вік"
+
+msgid "w"
+msgstr "тиж."
+
+msgid "Cohort"
+msgstr "Когорта"
+
+msgid "from {{from}}"
+msgstr "з {{from}}"
+
+msgid "until {{to}}"
+msgstr "до {{to}}"
+
+msgid "All periods"
+msgstr "Усі періоди"
+
+msgid "all patients"
+msgstr "усі пацієнти"
+
+msgid "core only"
+msgstr "лише основна когорта"
+
+msgid "incl. test units"
+msgstr "з тестовими відділеннями"
+
+msgid "no test units"
+msgstr "без тестових відділень"
+
+msgid "BW {{range}}"
+msgstr "МТН {{range}}"
+
+msgid "GA {{range}}"
+msgstr "ГВ {{range}}"
+
+msgid "All countries"
+msgstr "Усі країни"
+
+msgid "Country"
+msgstr "Країна"
+
+msgid "Reference dataset"
+msgstr "Референтний набір даних"
+
+msgid "(none)"
+msgstr "(немає)"
+
+msgid "Pick a pre-computed reference dataset to render."
+msgstr "Виберіть заздалегідь обчислений референтний набір даних, щоб сформувати за ним звіт."
+
+msgid "Live-fetch filters (admins only)"
+msgstr "Фільтри поточних даних (лише для адміністраторів)"
+
+msgid "Disabled — a saved dataset is selected above."
+msgstr "Вимкнено – вище вибрано збережений набір даних."
+
+msgid "Used when no saved reference dataset is selected."
+msgstr "Діють, якщо не вибрано збереженого референтного набору даних."
+
+msgid "Default patient filter"
+msgstr "Стандартний фільтр пацієнтів"
+
+msgid "Apply"
+msgstr "Застосувати"
+
+msgid "Skip"
+msgstr "Не застосовувати"
+
+msgid "The \"from\" value must not exceed the \"to\" value."
+msgstr "Значення «Від» не може бути більшим за значення «До»."
+
+msgid "The start date must not be after the end date."
+msgstr "Дата початку не може бути пізнішою за дату завершення."
+
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
+msgstr "Усі доступні вам відділення тестові. Щоб їх вибрати, увімкніть «Включити тестові дані» в розділі «Додаткові параметри»."
+
+msgid "Leave empty to validate every department you can see."
+msgstr "Залиште порожнім, щоб перевірити всі доступні вам відділення."
+
+msgid "Validation rules"
+msgstr "Правила валідації"
+
+msgid "The rule list could not be loaded"
+msgstr "Не вдалося завантажити перелік правил"
+
+msgid "The report applies every rule."
+msgstr "Звіт застосовує всі правила."
+
+msgid "Loading the validation rules"
+msgstr "Завантаження правил валідації"
+
+msgid "Select all"
+msgstr "Вибрати всі"
+
+msgid "Clear all"
+msgstr "Зняти вибір з усіх"
+
+msgid "Rule {{id}}"
+msgstr "Правило {{id}}"
+
+msgid "Apply the validation exceptions"
+msgstr "Застосувати винятки з правил валідації"
+
+msgid "Add an appendix of unused validation exceptions"
+msgstr "Включити додаток із невикористаними винятками з правил валідації"
+
+msgid "The address the patient links point to could not be loaded."
+msgstr "Не вдалося завантажити адресу, на яку ведуть посилання на записи пацієнтів."
+
+msgid "Patient links in the report point to {{address}}."
+msgstr "Посилання на записи пацієнтів у звіті ведуть на адресу {{address}}."
+
+msgid "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
+msgstr "Посилання на записи пацієнтів у звіті ведуть на адресу {{address}}. Це адреса DHIS2, з якої читає дані служба звітів, бо публічної адреси DHIS2 не налаштовано."
+
+msgid "Partner Report"
+msgstr "Звіт для партнера"
+
+msgid "Reference Report"
+msgstr "Референтний звіт"
+
+msgid "Validation Report"
+msgstr "Звіт про валідацію"
+
+msgid "Rendering report…"
+msgstr "Формування звіту…"
+
+msgid "The report is ready."
+msgstr "Звіт готовий."
+
+msgid "The download has started."
+msgstr "Завантаження почалося."
+
+msgid "Report rendering failed"
+msgstr "Не вдалося сформувати звіт"
+
+msgid "elapsed {{seconds}}s"
+msgstr "минуло {{seconds}} с"
+
+msgid "No NeoIPC access"
+msgstr "Немає доступу до NeoIPC"
+
+msgid "Open navigation menu"
+msgstr "Відкрити меню навігації"
+
+msgctxt "Application title"
+msgid "__MANIFEST_APP_TITLE"
+msgstr "NeoIPC"
+
+msgctxt "Application description"
+msgid "__MANIFEST_APP_DESCRIPTION"
+msgstr "Формування звітів NeoIPC та адміністрування"
+
+msgctxt "Title for shortcut used by command palette"
+msgid "__MANIFEST_SHORTCUT_Partner Report"
+msgstr "Звіт для партнера"
+
+msgctxt "Title for shortcut used by command palette"
+msgid "__MANIFEST_SHORTCUT_Reference Report"
+msgstr "Референтний звіт"
+
+msgctxt "Title for shortcut used by command palette"
+msgid "__MANIFEST_SHORTCUT_Validation Report"
+msgstr "Звіт про валідацію"
+
+msgctxt "Title for shortcut used by command palette"
+msgid "__MANIFEST_SHORTCUT_Reference data"
+msgstr "Референтні дані"
+
+msgctxt "Title for shortcut used by command palette"
+msgid "__MANIFEST_SHORTCUT_Validation exceptions"
+msgstr "Винятки з правил валідації"

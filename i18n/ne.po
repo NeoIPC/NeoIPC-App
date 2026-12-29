@@ -2,531 +2,601 @@
 # Copyright (C) Charité – Universitätsmedizin Berlin
 # This file is distributed under the MIT license
 #
+# Brar Piening <brar@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: NeoIPC-Support@charite.de\n"
+"POT-Creation-Date: 2026-12-26T09:53:29.334Z\n"
+"PO-Revision-Date: 2026-12-29 14:06+0000\n"
+"Language-Team: Nepali <https://hosted.weblate.org/projects/neoipc/neoipc-app/ne/>\n"
 "Language: ne\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-07-30 16:09+0000\n"
-"Language-Team: Nepali <https://hosted.weblate.org/projects/neoipc/neoipc-app/ne/>\n"
 
 msgid "Upload"
-msgstr ""
+msgstr "अपलोड गर्नुहोस्"
 
 msgid "Action failed"
-msgstr ""
+msgstr "कार्य पूरा हुन सकेन"
+
+msgid "The file has been uploaded."
+msgstr "फाइल अपलोड भयो।"
 
 msgid "Display name"
-msgstr ""
+msgstr "देखिने नाम"
 
 msgid "Optional; blank uses a timestamp-based default."
-msgstr ""
+msgstr "ऐच्छिक; खाली छोडे मिति र समय भएको नाम आफैँ राखिन्छ।"
 
 msgid "Choose file"
-msgstr ""
+msgstr "फाइल छान्नुहोस्"
 
 msgid "Failed to load list"
-msgstr ""
+msgstr "सूची लोड गर्न सकिएन"
+
+msgid "The entry has been deleted."
+msgstr "प्रविष्टि मेटाइयो।"
 
 msgid "No items."
-msgstr ""
+msgstr "सूचीमा केही छैन।"
 
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 msgid "Size"
-msgstr ""
+msgstr "साइज"
 
 msgid "Uploaded"
-msgstr ""
+msgstr "अपलोड मिति"
 
 msgid "Actions"
-msgstr ""
+msgstr "कार्यहरू"
 
 msgid "Delete"
-msgstr ""
+msgstr "मेटाउनुहोस्"
 
 msgid "..."
-msgstr ""
+msgstr "..."
 
 msgid "Current file"
-msgstr ""
+msgstr "हालको फाइल"
 
 msgid "Failed to load"
-msgstr ""
+msgstr "लोड गर्न सकिएन"
+
+msgid "The file has been removed."
+msgstr "फाइल हटाइयो।"
 
 msgid "No {{singular}} uploaded."
-msgstr ""
+msgstr "{{singular}} अपलोड गरिएको छैन।"
 
 msgid "uploaded {{when}}"
-msgstr ""
+msgstr "{{when}} मा अपलोड गरिएको"
 
 msgid "Remove"
-msgstr ""
+msgstr "हटाउनुहोस्"
 
 msgid "Replace"
-msgstr ""
+msgstr "बदल्नुहोस्"
 
 msgid "Reference data"
-msgstr ""
+msgstr "सन्दर्भ डाटा"
 
 msgid "reference dataset"
-msgstr ""
+msgstr "सन्दर्भ डाटासेट"
 
 msgid "Reference datasets"
-msgstr ""
+msgstr "सन्दर्भ डाटासेटहरू"
 
-msgid ""
-"Operator-facing label that appears in the picker on the Reference Report "
-"form."
-msgstr ""
+msgid "Operator-facing label that appears in the picker on the Reference Report form."
+msgstr "सन्दर्भ रिपोर्टको फारममा डाटासेट छान्ने सूचीमा प्रयोगकर्ताले देख्ने नाम।"
 
 msgid "Reporting period"
-msgstr ""
+msgstr "रिपोर्टको अवधि"
 
 msgid "Countries"
-msgstr ""
+msgstr "देशहरू"
 
 msgid "(any)"
-msgstr ""
+msgstr "(सबै)"
 
 msgid "Validation exceptions"
-msgstr ""
+msgstr "भ्यालिडेसन अपवाद"
 
 msgid "validation exception file"
-msgstr ""
+msgstr "भ्यालिडेसन अपवाद फाइल"
 
 msgid "Validation exception files"
-msgstr ""
+msgstr "भ्यालिडेसन अपवाद फाइलहरू"
 
-msgid ""
-"Operator-facing label. Partners reference this file by ID when generating a "
-"report."
-msgstr ""
+msgid "A label for administrators. The reports apply the stored list without showing its name."
+msgstr "यो नाम एडमिनका लागि हो। रिपोर्टहरूले सुरक्षित गरिएको सूची लागू गर्छन्, तर त्यसको नाम देखाउँदैनन्।"
+
+msgid "The validation exception list was not stored —"
+msgstr "भ्यालिडेसन अपवाद सूची सुरक्षित भएन –"
+
+msgid "The validation exception list was not stored, because it is not valid."
+msgstr "भ्यालिडेसन अपवाद सूची मान्य नभएकाले सुरक्षित भएन।"
+
+msgid "Your DHIS2 session has ended. Reload the page to sign in again."
+msgstr "तपाईंको DHIS2 सत्र समाप्त भयो। फेरि साइन इन गर्न पेज रिलोड गर्नुहोस्।"
 
 msgid "Select at least one department."
-msgstr ""
+msgstr "कम्तीमा एउटा विभाग छान्नुहोस्।"
 
 msgid "Choose a data file to upload."
-msgstr ""
+msgstr "अपलोड गर्न डाटा फाइल छान्नुहोस्।"
 
 msgid "The selected confidence-interval option is not valid."
-msgstr ""
+msgstr "कन्फिडेन्स इन्टरभलका लागि छानिएको विकल्प मान्य छैन।"
 
 msgid "The selected benchmark dataset is no longer available — choose another."
-msgstr ""
+msgstr "छानिएको बेन्चमार्क डाटासेट अब उपलब्ध छैन – अर्को छान्नुहोस्।"
 
 msgid "The selected report language is not available."
-msgstr ""
+msgstr "रिपोर्टका लागि छानिएको भाषा उपलब्ध छैन।"
 
-msgid ""
-"A saved reference dataset and live-fetch filters cannot be combined — clear "
-"one of them."
-msgstr ""
+msgid "A saved reference dataset and live-fetch filters cannot be combined — clear one of them."
+msgstr "सुरक्षित गरिएको सन्दर्भ डाटासेट र हालको डाटाका फिल्टर सँगै प्रयोग गर्न मिल्दैन – दुईमध्ये एउटा हटाउनुहोस्।"
+
+msgid "The uploaded data file already determines the department, so a department cannot be chosen as well."
+msgstr "अपलोड गरिएको डाटा फाइलले नै विभाग तोकिसकेको छ, त्यसैले विभाग छुट्टै छान्न मिल्दैन।"
 
 msgid "One of the values contains characters that are not allowed."
-msgstr ""
+msgstr "कुनै एउटा मानमा प्रयोग गर्न नमिल्ने अक्षर वा चिह्न छ।"
+
+msgid "A validation rule you selected is no longer available. Reload the page to see the current rules."
+msgstr "तपाईंले छानेको एउटा भ्यालिडेसन नियम अब उपलब्ध छैन। हालका नियम हेर्न पेज रिलोड गर्नुहोस्।"
 
 msgid "The uploaded file is not a valid reference dataset."
-msgstr ""
+msgstr "अपलोड गरिएको फाइल मान्य सन्दर्भ डाटासेट होइन।"
 
 msgid "The uploaded file type is not supported."
-msgstr ""
+msgstr "अपलोड गरिएको फाइलको प्रकार यहाँ चल्दैन।"
 
 msgid "The requested item no longer exists."
-msgstr ""
+msgstr "अनुरोध गरिएको वस्तु अब छैन।"
 
 msgid "You do not have permission to perform this action."
-msgstr ""
+msgstr "तपाईंलाई यो कार्य गर्ने अनुमति छैन।"
 
 msgid "The request was not valid."
-msgstr ""
+msgstr "अनुरोध मान्य थिएन।"
 
 msgid "Something went wrong while generating the report. Please try again."
-msgstr ""
+msgstr "रिपोर्ट बनाउँदा केही गडबडी भयो। फेरि प्रयास गर्नुहोस्।"
 
 msgid "The report is not available in the requested format or language."
-msgstr ""
+msgstr "यो रिपोर्ट मागिएको ढाँचा वा भाषामा उपलब्ध छैन।"
 
 msgid "The request could not be completed."
-msgstr ""
+msgstr "अनुरोध पूरा गर्न सकिएन।"
+
+msgid "Select at least one validation rule."
+msgstr "कम्तीमा एउटा भ्यालिडेसन नियम छान्नुहोस्।"
 
 msgid "Please select a data file before submitting."
-msgstr ""
+msgstr "पठाउनुअघि डाटा फाइल छान्नुहोस्।"
 
 msgid "Failed to load NeoIPC app data"
-msgstr ""
+msgstr "NeoIPC एपको डाटा लोड गर्न सकिएन"
 
 msgid "Unknown error"
-msgstr ""
+msgstr "अज्ञात त्रुटि"
 
 msgid "All"
-msgstr ""
+msgstr "सबै"
 
 msgid "Rate"
-msgstr ""
+msgstr "दरका लागि मात्र"
 
 msgid "None"
-msgstr ""
+msgstr "नदेखाउने"
+
+msgid "Data validation summary table"
+msgstr "डाटा भ्यालिडेसनको सारांश तालिका"
 
 msgid "Birth weight figure"
-msgstr ""
+msgstr "जन्म तौलको चित्र"
 
 msgid "Gestational age figure"
-msgstr ""
+msgstr "गर्भावधिको चित्र"
 
 msgid "Incidence density table"
-msgstr ""
+msgstr "इन्सिडेन्स डेन्सिटी तालिका"
 
 msgid "Device-associated incidence density table"
-msgstr ""
+msgstr "उपकरणसँग सम्बन्धित संक्रमणको इन्सिडेन्स डेन्सिटी तालिका"
 
 msgid "Agent per infection rate table"
-msgstr ""
+msgstr "प्रति संक्रमण संक्रामक तत्त्वको दर तालिका"
 
 msgid "Infectious agent detection rate table"
-msgstr ""
+msgstr "संक्रामक तत्त्व भेटिएका संक्रमणको दर तालिका"
 
 msgid "Risk density rate table"
-msgstr ""
+msgstr "जोखिम तथा सुरक्षात्मक कारकको एक्सपोजर डेन्सिटी दर तालिका"
 
-msgid "Antibiotic utilisation table"
-msgstr ""
+msgid "Antibiotic utilization table"
+msgstr "एन्टिबायोटिक प्रयोगको तालिका"
 
 msgid "Surgical procedure rate table"
-msgstr ""
+msgstr "शल्यक्रिया दर तालिका"
 
 msgid "Resistant pathogen infection rate table"
-msgstr ""
+msgstr "प्रतिरोधी संक्रमण दर तालिका"
 
 msgid "Organism resistance rate table"
-msgstr ""
+msgstr "संक्रामक तत्त्वअनुसार प्रतिरोध दर तालिका"
 
 msgid "Antibiotic resistance test rate table"
-msgstr ""
+msgstr "एन्टिबायोटिक प्रतिरोध परीक्षण दर तालिका"
 
 msgid "Secondary BSI rate table"
-msgstr ""
+msgstr "द्वितीयक BSI भएका संक्रमणको दर तालिका"
 
 msgid "From"
-msgstr ""
+msgstr "देखि"
 
 msgid "To"
-msgstr ""
+msgstr "सम्म"
 
-msgid "Failed to load organisation units — {{message}}"
-msgstr ""
+msgid "These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports."
+msgstr "यी सङ्गठन एकाइ (organisation unit) छान्न मिल्दैन, किनभने DHIS2 मेटाडाटामा यिनको `code` राखिएको छैन। यिनलाई रिपोर्टमा समावेश गर्न मिल्ने बनाउन NeoIPC मेटाडाटा हेर्ने टोलीलाई कोड थपिदिन भन्नुहोस्।"
 
-msgid ""
-"These org units cannot be picked because they have no `code` set in DHIS2 "
-"metadata. Ask the NeoIPC metadata maintainers to add a code so they can be "
-"included in reports."
-msgstr ""
+msgid "Failed to load organisation units —"
+msgstr "सङ्गठन एकाइ लोड गर्न सकिएन –"
 
 msgid "Clear"
-msgstr ""
+msgstr "छनोट हटाउनुहोस्"
 
 msgid "Search"
-msgstr ""
+msgstr "खोज्नुहोस्"
 
 msgid "No match"
-msgstr ""
+msgstr "केही भेटिएन"
 
 msgid "Patient population filters"
-msgstr ""
+msgstr "बिरामी समूहका फिल्टर"
 
 msgid "Birth weight (g)"
-msgstr ""
+msgstr "जन्म तौल (g)"
 
 msgid "Gestational age (weeks)"
-msgstr ""
+msgstr "गर्भावधि (हप्ता)"
 
 msgid "Include non-core patients"
-msgstr ""
+msgstr "मुख्य कोहोर्टबाहिरका बिरामी पनि रिपोर्टमा समावेश गर्नुहोस्"
 
 msgid "Benchmark dataset"
-msgstr ""
+msgstr "बेन्चमार्क डाटासेट"
 
 msgid "Reference dataset to compare against"
-msgstr ""
+msgstr "तुलना गर्ने सन्दर्भ डाटासेट"
 
 msgid "Automatic — best match for these settings"
-msgstr ""
+msgstr "स्वचालित – यी सेटिङसँग सबैभन्दा मिल्ने"
 
 msgid "Choose a dataset manually"
-msgstr ""
+msgstr "डाटासेट आफैँ छान्नुहोस्"
 
 msgid "None — show only your data"
-msgstr ""
+msgstr "कुनै पनि होइन – तपाईंको डाटा मात्र देखाउने"
 
 msgid "No benchmark"
-msgstr ""
+msgstr "बेन्चमार्क छैन"
 
 msgid "No benchmark selected"
-msgstr ""
-
-msgid "Confidence intervals"
-msgstr ""
-
-msgid "Backend default if unset."
-msgstr ""
-
-msgid "(backend default)"
-msgstr ""
-
-msgid "Include introduction texts"
-msgstr ""
-
-msgid "Include methods texts"
-msgstr ""
-
-msgid "Report language"
-msgstr ""
-
-msgid "Leave blank to use the locale from your DHIS2 user setting."
-msgstr ""
-
-msgid "(use DHIS2 user setting)"
-msgstr ""
-
-msgid "Output format"
-msgstr ""
-
-msgid "View as HTML"
-msgstr ""
-
-msgid "Download as PDF"
-msgstr ""
-
-msgid "Data source"
-msgstr ""
-
-msgid "Online — pull current DHIS2 data"
-msgstr ""
-
-msgid "Upload partner data file (JSON)"
-msgstr ""
-
-msgid "Departments"
-msgstr ""
-
-msgid "No selectable departments"
-msgstr ""
-
-msgid ""
-"All departments in your scope are test units. Turn on \"Include test data\" "
-"under Advanced to select them."
-msgstr ""
-
-msgid ""
-"All departments in your scope are test units, which are excluded from "
-"reports. Ask an administrator to include test data."
-msgstr ""
-
-msgid "More options"
-msgstr ""
-
-msgid "Benchmark"
-msgstr ""
-
-msgid "Content"
-msgstr ""
-
-msgid "Language"
-msgstr ""
-
-msgid "Advanced (admins only)"
-msgstr ""
-
-msgid "Include test data"
-msgstr ""
-
-msgid "Sparse data threshold"
-msgstr ""
-
-msgid "Include outlier interpretation"
-msgstr ""
-
-msgid "Please correct the highlighted fields"
-msgstr ""
-
-msgid "Generate"
-msgstr ""
-
-msgid "Default"
-msgstr ""
-
-msgid "Minimal"
-msgstr ""
-
-msgid "Full"
-msgstr ""
-
-msgid "Custom"
-msgstr ""
-
-msgid "Content preset"
-msgstr ""
-
-msgid ""
-"A preset fills the content options below. Choose \"Custom\" to edit each "
-"one yourself."
-msgstr ""
+msgstr "बेन्चमार्क छानिएको छैन"
 
 msgid "Approximate match"
-msgstr ""
+msgstr "ठ्याक्कै नमिले पनि नजिकको"
 
-msgid ""
-"No dataset matched your cohort and country exactly; the closest available "
-"was chosen. Switch to manual selection to override."
-msgstr ""
-
-msgid "Period"
-msgstr ""
-
-msgid "Birth weight"
-msgstr ""
-
-msgid "g"
-msgstr ""
-
-msgid "Any"
-msgstr ""
-
-msgid "Gestational age"
-msgstr ""
-
-msgid "w"
-msgstr ""
-
-msgid "Cohort"
-msgstr ""
-
-msgid "from {{from}}"
-msgstr ""
-
-msgid "until {{to}}"
-msgstr ""
-
-msgid "All periods"
-msgstr ""
-
-msgid "all patients"
-msgstr ""
-
-msgid "core only"
-msgstr ""
-
-msgid "incl. test units"
-msgstr ""
-
-msgid "no test units"
-msgstr ""
-
-msgid "BW {{range}}"
-msgstr ""
-
-msgid "GA {{range}}"
-msgstr ""
-
-msgid "All countries"
-msgstr ""
+msgid "No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override."
+msgstr "तपाईंको कोहोर्ट र देशसँग ठ्याक्कै मिल्ने डाटासेट भेटिएन; उपलब्धमध्ये सबैभन्दा नजिकको छानिएको छ। अर्को प्रयोग गर्न “डाटासेट आफैँ छान्नुहोस्” रोज्नुहोस्।"
 
 msgid "No reference datasets"
-msgstr ""
+msgstr "सन्दर्भ डाटासेट छैन"
 
 msgid "No saved reference datasets are available yet."
-msgstr ""
+msgstr "सुरक्षित गरिएको कुनै सन्दर्भ डाटासेट अहिलेसम्म उपलब्ध छैन।"
+
+msgid "Confidence intervals"
+msgstr "कन्फिडेन्स इन्टरभल"
+
+msgid "Backend default if unset."
+msgstr "नछाने सर्भरको डिफल्ट लागू हुन्छ।"
+
+msgid "(backend default)"
+msgstr "(सर्भरको डिफल्ट)"
+
+msgid "Include introduction texts"
+msgstr "परिचयका पाठ समावेश गर्नुहोस्"
+
+msgid "Include methods texts"
+msgstr "विधि बताउने पाठ समावेश गर्नुहोस्"
+
+msgid "Report language"
+msgstr "रिपोर्टको भाषा"
+
+msgid "Leave blank to use your DHIS2 interface language if the report is available in it, and English otherwise."
+msgstr "खाली छोडे रिपोर्ट तपाईंको DHIS2 इन्टरफेसको भाषामा बन्छ; त्यो भाषामा उपलब्ध नभए अङ्ग्रेजीमा बन्छ।"
+
+msgid "(interface language if available, otherwise English)"
+msgstr "(उपलब्ध भए इन्टरफेसको भाषा, नभए अङ्ग्रेजी)"
+
+msgid "Upload partner data file (JSON)"
+msgstr "पार्टनर डाटा फाइल अपलोड गर्नुहोस् (JSON)"
+
+msgid "Output format"
+msgstr "रिपोर्टको ढाँचा"
+
+msgid "View as HTML"
+msgstr "HTML मा हेर्नुहोस्"
+
+msgid "Download as PDF"
+msgstr "PDF मा डाउनलोड गर्नुहोस्"
+
+msgid "Download report data as JSON"
+msgstr "रिपोर्टको डाटा JSON मा डाउनलोड गर्नुहोस्"
+
+msgid "Data source"
+msgstr "डाटाको स्रोत"
+
+msgid "Online — pull current DHIS2 data"
+msgstr "अनलाइन – DHIS2 बाट हालको डाटा लिने"
+
+msgid "An uploaded file already is this data."
+msgstr "अपलोड गरिएको फाइलमा यही डाटा पहिल्यै छ।"
+
+msgid "Departments"
+msgstr "विभागहरू"
+
+msgid "No selectable departments"
+msgstr "छान्न मिल्ने विभाग छैन"
+
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under Advanced to select them."
+msgstr "तपाईंको पहुँचमा भएका सबै विभाग परीक्षण विभाग (test units) हुन्। तिनलाई छान्न “उन्नत विकल्प” मा गएर “परीक्षण डाटा समावेश गर्नुहोस्” अन गर्नुहोस्।"
+
+msgid "All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data."
+msgstr "तपाईंको पहुँचमा भएका सबै विभाग परीक्षण विभाग (test units) हुन्, र ती रिपोर्टमा समावेश हुँदैनन्। परीक्षण डाटा समावेश गरिदिन एडमिनलाई भन्नुहोस्।"
+
+msgid "Department"
+msgstr "विभाग"
+
+msgid "More options"
+msgstr "थप विकल्प"
+
+msgid "Benchmark"
+msgstr "बेन्चमार्क"
+
+msgid "Content"
+msgstr "सामग्री"
+
+msgid "Language"
+msgstr "भाषा"
+
+msgid "Advanced (admins only)"
+msgstr "उन्नत विकल्प (एडमिनका लागि मात्र)"
+
+msgid "Include test data"
+msgstr "परीक्षण डाटा समावेश गर्नुहोस्"
+
+msgid "Include outlier interpretation"
+msgstr "निकै फरक देखिने मानको व्याख्या समावेश गर्नुहोस्"
+
+msgid "Please correct the highlighted fields"
+msgstr "औँल्याइएका फिल्ड सच्याउनुहोस्"
+
+msgid "Generate"
+msgstr "रिपोर्ट बनाउनुहोस्"
+
+msgid "Default"
+msgstr "डिफल्ट"
+
+msgid "Minimal"
+msgstr "न्यूनतम"
+
+msgid "Full"
+msgstr "पूर्ण"
+
+msgid "Custom"
+msgstr "आफूअनुकूल"
+
+msgid "Content preset"
+msgstr "सामग्रीको तयारी सेटिङ"
+
+msgid "A preset fills the content options below. Choose \"Custom\" to edit each one yourself."
+msgstr "तयारी सेटिङ छान्दा तलका सामग्रीका विकल्प त्यसैअनुसार भरिन्छन्। प्रत्येक विकल्प आफैँ मिलाउन “आफूअनुकूल” छान्नुहोस्।"
+
+msgid "The content presets could not be loaded; each content option below can be set by hand."
+msgstr "सामग्रीका तयारी सेटिङ लोड गर्न सकिएन; तलको प्रत्येक विकल्प आफैँ मिलाउन सकिन्छ।"
+
+msgid "Period"
+msgstr "अवधि"
+
+msgid "Birth weight"
+msgstr "जन्म तौल"
+
+msgid "g"
+msgstr "g"
+
+msgid "Any"
+msgstr "जुनसुकै"
+
+msgid "Gestational age"
+msgstr "गर्भावधि"
+
+msgid "w"
+msgstr "हप्ता"
+
+msgid "Cohort"
+msgstr "कोहोर्ट"
+
+msgid "from {{from}}"
+msgstr "{{from}} देखि"
+
+msgid "until {{to}}"
+msgstr "{{to}} सम्म"
+
+msgid "All periods"
+msgstr "सबै अवधि"
+
+msgid "all patients"
+msgstr "सबै बिरामी"
+
+msgid "core only"
+msgstr "मुख्य कोहोर्ट मात्र"
+
+msgid "incl. test units"
+msgstr "परीक्षण विभागसहित"
+
+msgid "no test units"
+msgstr "परीक्षण विभागबाहेक"
+
+msgid "BW {{range}}"
+msgstr "BW {{range}}"
+
+msgid "GA {{range}}"
+msgstr "GA {{range}}"
+
+msgid "All countries"
+msgstr "सबै देश"
 
 msgid "Country"
-msgstr ""
+msgstr "देश"
 
 msgid "Reference dataset"
-msgstr ""
+msgstr "सन्दर्भ डाटासेट"
 
 msgid "(none)"
-msgstr ""
+msgstr "(नछानिएको)"
 
 msgid "Pick a pre-computed reference dataset to render."
-msgstr ""
+msgstr "रिपोर्ट बनाउन पहिल्यै गणना गरिएको सन्दर्भ डाटासेट छान्नुहोस्।"
 
 msgid "Live-fetch filters (admins only)"
-msgstr ""
+msgstr "हालको डाटाका फिल्टर (एडमिनका लागि मात्र)"
 
 msgid "Disabled — a saved dataset is selected above."
-msgstr ""
+msgstr "निष्क्रिय – माथि सुरक्षित गरिएको डाटासेट छानिएको छ।"
 
 msgid "Used when no saved reference dataset is selected."
-msgstr ""
-
-msgid "Hospitals"
-msgstr ""
-
-msgid "Test units"
-msgstr ""
-
-msgid "Include"
-msgstr ""
-
-msgid "Exclude"
-msgstr ""
+msgstr "सुरक्षित गरिएको सन्दर्भ डाटासेट नछानिएको बेला यी फिल्टर लागू हुन्छन्।"
 
 msgid "Default patient filter"
-msgstr ""
+msgstr "बिरामीको डिफल्ट फिल्टर"
 
 msgid "Apply"
-msgstr ""
+msgstr "लागू गर्ने"
 
 msgid "Skip"
-msgstr ""
+msgstr "लागू नगर्ने"
 
 msgid "The \"from\" value must not exceed the \"to\" value."
-msgstr ""
+msgstr "“देखि” को मान “सम्म” को मानभन्दा बढी हुनु हुँदैन।"
 
 msgid "The start date must not be after the end date."
-msgstr ""
+msgstr "सुरु मिति अन्तिम मितिभन्दा पछि हुनु हुँदैन।"
+
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
+msgstr "तपाईंको पहुँचमा भएका सबै विभाग परीक्षण विभाग (test units) हुन्। तिनलाई छान्न “थप विकल्प” मा गएर “परीक्षण डाटा समावेश गर्नुहोस्” अन गर्नुहोस्।"
+
+msgid "Leave empty to validate every department you can see."
+msgstr "तपाईंले हेर्न सक्ने सबै विभागको डाटा जाँच्न यो खाली छोड्नुहोस्।"
+
+msgid "Validation rules"
+msgstr "भ्यालिडेसन नियम"
+
+msgid "The rule list could not be loaded"
+msgstr "नियमको सूची लोड गर्न सकिएन"
+
+msgid "The report applies every rule."
+msgstr "रिपोर्टमा सबै नियम लागू हुन्छन्।"
+
+msgid "Loading the validation rules"
+msgstr "भ्यालिडेसन नियम लोड हुँदै छन्"
+
+msgid "Select all"
+msgstr "सबै छान्नुहोस्"
+
+msgid "Clear all"
+msgstr "सबै छनोट हटाउनुहोस्"
+
+msgid "Rule {{id}}"
+msgstr "नियम {{id}}"
+
+msgid "Apply the validation exceptions"
+msgstr "भ्यालिडेसन अपवाद लागू गर्नुहोस्"
+
+msgid "Add an appendix of unused validation exceptions"
+msgstr "प्रयोग नभएका भ्यालिडेसन अपवादको परिशिष्ट थप्नुहोस्"
+
+msgid "The address the patient links point to could not be loaded."
+msgstr "बिरामीको रेकर्ड खोल्ने लिङ्कको ठेगाना लोड गर्न सकिएन।"
+
+msgid "Patient links in the report point to {{address}}."
+msgstr "रिपोर्टमा बिरामीको रेकर्ड खोल्ने लिङ्क {{address}} मा जान्छन्।"
+
+msgid "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
+msgstr "रिपोर्टमा बिरामीको रेकर्ड खोल्ने लिङ्क {{address}} मा जान्छन्। रिपोर्ट सेवाले डाटा पढ्ने DHIS2 ठेगाना यही हो; DHIS2 को सार्वजनिक ठेगाना सेट नगरिएकाले यही प्रयोग हुन्छ।"
 
 msgid "Partner Report"
-msgstr ""
+msgstr "पार्टनर रिपोर्ट"
 
 msgid "Reference Report"
-msgstr ""
+msgstr "सन्दर्भ रिपोर्ट"
 
-msgid "Rendering report... (elapsed {{seconds}}s)"
-msgstr ""
+msgid "Validation Report"
+msgstr "भ्यालिडेसन रिपोर्ट"
+
+msgid "Rendering report…"
+msgstr "रिपोर्ट बन्दै छ…"
+
+msgid "The report is ready."
+msgstr "रिपोर्ट तयार भयो।"
+
+msgid "The download has started."
+msgstr "डाउनलोड सुरु भयो।"
 
 msgid "Report rendering failed"
-msgstr ""
+msgstr "रिपोर्ट बनाउन सकिएन"
+
+msgid "elapsed {{seconds}}s"
+msgstr "{{seconds}} सेकेन्ड बित्यो"
 
 msgid "No NeoIPC access"
-msgstr ""
+msgstr "NeoIPC मा पहुँच छैन"
 
 msgid "Open navigation menu"
-msgstr ""
+msgstr "नेभिगेसन मेनु खोल्नुहोस्"
 
 msgctxt "Application title"
 msgid "__MANIFEST_APP_TITLE"
-msgstr ""
+msgstr "NeoIPC"
 
 msgctxt "Application description"
 msgid "__MANIFEST_APP_DESCRIPTION"
-msgstr ""
+msgstr "NeoIPC रिपोर्ट बनाउने र एडमिनका काम गर्ने एप"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Partner Report"
-msgstr ""
+msgstr "पार्टनर रिपोर्ट"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Reference Report"
-msgstr ""
+msgstr "सन्दर्भ रिपोर्ट"
+
+msgctxt "Title for shortcut used by command palette"
+msgid "__MANIFEST_SHORTCUT_Validation Report"
+msgstr "भ्यालिडेसन रिपोर्ट"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Reference data"
-msgstr ""
+msgstr "सन्दर्भ डाटा"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Validation exceptions"
-msgstr ""
+msgstr "भ्यालिडेसन अपवाद"

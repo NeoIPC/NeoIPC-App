@@ -2,531 +2,601 @@
 # Copyright (C) Charité – Universitätsmedizin Berlin
 # This file is distributed under the MIT license
 #
+# Brar Piening <brar@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: NeoIPC-Support@charite.de\n"
+"POT-Creation-Date: 2026-12-26T09:53:29.334Z\n"
+"PO-Revision-Date: 2026-12-29 14:54+0000\n"
+"Language-Team: Greek <https://hosted.weblate.org/projects/neoipc/neoipc-app/el/>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-07-30 16:09+0000\n"
-"Language-Team: Greek <https://hosted.weblate.org/projects/neoipc/neoipc-app/el/>\n"
 
 msgid "Upload"
-msgstr ""
+msgstr "Μεταφόρτωση"
 
 msgid "Action failed"
-msgstr ""
+msgstr "Η ενέργεια απέτυχε"
+
+msgid "The file has been uploaded."
+msgstr "Το αρχείο μεταφορτώθηκε."
 
 msgid "Display name"
-msgstr ""
+msgstr "Εμφανιζόμενο όνομα"
 
 msgid "Optional; blank uses a timestamp-based default."
-msgstr ""
+msgstr "Προαιρετικό· αν μείνει κενό, δίνεται προεπιλεγμένο όνομα με την ημερομηνία και την ώρα."
 
 msgid "Choose file"
-msgstr ""
+msgstr "Επιλογή αρχείου"
 
 msgid "Failed to load list"
-msgstr ""
+msgstr "Η φόρτωση του καταλόγου απέτυχε"
+
+msgid "The entry has been deleted."
+msgstr "Η καταχώριση διαγράφηκε."
 
 msgid "No items."
-msgstr ""
+msgstr "Δεν υπάρχουν στοιχεία."
 
 msgid "ID"
-msgstr ""
+msgstr "Αναγνωριστικό"
 
 msgid "Size"
-msgstr ""
+msgstr "Μέγεθος"
 
 msgid "Uploaded"
-msgstr ""
+msgstr "Μεταφορτώθηκε"
 
 msgid "Actions"
-msgstr ""
+msgstr "Ενέργειες"
 
 msgid "Delete"
-msgstr ""
+msgstr "Διαγραφή"
 
 msgid "..."
-msgstr ""
+msgstr "..."
 
 msgid "Current file"
-msgstr ""
+msgstr "Τρέχον αρχείο"
 
 msgid "Failed to load"
-msgstr ""
+msgstr "Η φόρτωση απέτυχε"
+
+msgid "The file has been removed."
+msgstr "Το αρχείο αφαιρέθηκε."
 
 msgid "No {{singular}} uploaded."
-msgstr ""
+msgstr "Δεν έχει μεταφορτωθεί: {{singular}}."
 
 msgid "uploaded {{when}}"
-msgstr ""
+msgstr "μεταφορτώθηκε στις {{when}}"
 
 msgid "Remove"
-msgstr ""
+msgstr "Αφαίρεση"
 
 msgid "Replace"
-msgstr ""
+msgstr "Αντικατάσταση"
 
 msgid "Reference data"
-msgstr ""
+msgstr "Δεδομένα αναφοράς"
 
 msgid "reference dataset"
-msgstr ""
+msgstr "σύνολο δεδομένων αναφοράς"
 
 msgid "Reference datasets"
-msgstr ""
+msgstr "Σύνολα δεδομένων αναφοράς"
 
-msgid ""
-"Operator-facing label that appears in the picker on the Reference Report "
-"form."
-msgstr ""
+msgid "Operator-facing label that appears in the picker on the Reference Report form."
+msgstr "Το όνομα που βλέπουν οι χρήστες στη λίστα επιλογής της φόρμας «Έκθεση αναφοράς»."
 
 msgid "Reporting period"
-msgstr ""
+msgstr "Περίοδος της έκθεσης"
 
 msgid "Countries"
-msgstr ""
+msgstr "Χώρες"
 
 msgid "(any)"
-msgstr ""
+msgstr "(όλες)"
 
 msgid "Validation exceptions"
-msgstr ""
+msgstr "Εξαιρέσεις από την επικύρωση"
 
 msgid "validation exception file"
-msgstr ""
+msgstr "αρχείο εξαιρέσεων από την επικύρωση"
 
 msgid "Validation exception files"
-msgstr ""
+msgstr "Αρχεία εξαιρέσεων από την επικύρωση"
 
-msgid ""
-"Operator-facing label. Partners reference this file by ID when generating a "
-"report."
-msgstr ""
+msgid "A label for administrators. The reports apply the stored list without showing its name."
+msgstr "Μια ονομασία για τους διαχειριστές. Οι εκθέσεις εφαρμόζουν τον αποθηκευμένο κατάλογο χωρίς να εμφανίζουν το όνομά του."
+
+msgid "The validation exception list was not stored —"
+msgstr "Ο κατάλογος εξαιρέσεων από την επικύρωση δεν αποθηκεύτηκε –"
+
+msgid "The validation exception list was not stored, because it is not valid."
+msgstr "Ο κατάλογος εξαιρέσεων από την επικύρωση δεν αποθηκεύτηκε, επειδή δεν είναι έγκυρος."
+
+msgid "Your DHIS2 session has ended. Reload the page to sign in again."
+msgstr "Η σύνδεσή σας στο DHIS2 έληξε. Φορτώστε ξανά τη σελίδα για να συνδεθείτε πάλι."
 
 msgid "Select at least one department."
-msgstr ""
+msgstr "Επιλέξτε τουλάχιστον ένα τμήμα."
 
 msgid "Choose a data file to upload."
-msgstr ""
+msgstr "Επιλέξτε ένα αρχείο δεδομένων για μεταφόρτωση."
 
 msgid "The selected confidence-interval option is not valid."
-msgstr ""
+msgstr "Η επιλογή για τα διαστήματα εμπιστοσύνης δεν είναι έγκυρη."
 
 msgid "The selected benchmark dataset is no longer available — choose another."
-msgstr ""
+msgstr "Το σύνολο δεδομένων σύγκρισης που επιλέξατε δεν είναι πλέον διαθέσιμο – επιλέξτε άλλο."
 
 msgid "The selected report language is not available."
-msgstr ""
+msgstr "Η γλώσσα που επιλέξατε για την έκθεση δεν είναι διαθέσιμη."
 
-msgid ""
-"A saved reference dataset and live-fetch filters cannot be combined — clear "
-"one of them."
-msgstr ""
+msgid "A saved reference dataset and live-fetch filters cannot be combined — clear one of them."
+msgstr "Ένα αποθηκευμένο σύνολο δεδομένων αναφοράς δεν μπορεί να συνδυαστεί με φίλτρα τρεχόντων δεδομένων – καταργήστε ένα από τα δύο."
+
+msgid "The uploaded data file already determines the department, so a department cannot be chosen as well."
+msgstr "Το αρχείο δεδομένων που μεταφορτώσατε καθορίζει ήδη το τμήμα, επομένως δεν μπορείτε να επιλέξετε και τμήμα."
 
 msgid "One of the values contains characters that are not allowed."
-msgstr ""
+msgstr "Μία από τις τιμές περιέχει χαρακτήρες που δεν επιτρέπονται."
+
+msgid "A validation rule you selected is no longer available. Reload the page to see the current rules."
+msgstr "Ένας κανόνας επικύρωσης που επιλέξατε δεν είναι πλέον διαθέσιμος. Φορτώστε ξανά τη σελίδα για να δείτε τους τρέχοντες κανόνες."
 
 msgid "The uploaded file is not a valid reference dataset."
-msgstr ""
+msgstr "Το αρχείο που μεταφορτώσατε δεν είναι έγκυρο σύνολο δεδομένων αναφοράς."
 
 msgid "The uploaded file type is not supported."
-msgstr ""
+msgstr "Ο τύπος του αρχείου που μεταφορτώσατε δεν υποστηρίζεται."
 
 msgid "The requested item no longer exists."
-msgstr ""
+msgstr "Το στοιχείο που ζητήσατε δεν υπάρχει πλέον."
 
 msgid "You do not have permission to perform this action."
-msgstr ""
+msgstr "Δεν έχετε δικαίωμα να εκτελέσετε αυτήν την ενέργεια."
 
 msgid "The request was not valid."
-msgstr ""
+msgstr "Το αίτημα δεν ήταν έγκυρο."
 
 msgid "Something went wrong while generating the report. Please try again."
-msgstr ""
+msgstr "Παρουσιάστηκε σφάλμα κατά τη δημιουργία της έκθεσης. Δοκιμάστε ξανά."
 
 msgid "The report is not available in the requested format or language."
-msgstr ""
+msgstr "Η έκθεση δεν είναι διαθέσιμη στη μορφή ή στη γλώσσα που ζητήσατε."
 
 msgid "The request could not be completed."
-msgstr ""
+msgstr "Το αίτημα δεν ήταν δυνατό να ολοκληρωθεί."
+
+msgid "Select at least one validation rule."
+msgstr "Επιλέξτε τουλάχιστον έναν κανόνα επικύρωσης."
 
 msgid "Please select a data file before submitting."
-msgstr ""
+msgstr "Επιλέξτε ένα αρχείο δεδομένων πριν από την υποβολή."
 
 msgid "Failed to load NeoIPC app data"
-msgstr ""
+msgstr "Η φόρτωση των δεδομένων της εφαρμογής NeoIPC απέτυχε"
 
 msgid "Unknown error"
-msgstr ""
+msgstr "Άγνωστο σφάλμα"
 
 msgid "All"
-msgstr ""
+msgstr "Όλα"
 
 msgid "Rate"
-msgstr ""
+msgstr "Μόνο για τη συχνότητα"
 
 msgid "None"
-msgstr ""
+msgstr "Κανένα"
+
+msgid "Data validation summary table"
+msgstr "Συνοπτικός πίνακας επικύρωσης δεδομένων"
 
 msgid "Birth weight figure"
-msgstr ""
+msgstr "Γράφημα βάρους γέννησης"
 
 msgid "Gestational age figure"
-msgstr ""
+msgstr "Γράφημα ηλικίας κύησης"
 
 msgid "Incidence density table"
-msgstr ""
+msgstr "Πίνακας πυκνότητας επίπτωσης"
 
 msgid "Device-associated incidence density table"
-msgstr ""
+msgstr "Πίνακας πυκνότητας επίπτωσης λοιμώξεων που σχετίζονται με συσκευή"
 
 msgid "Agent per infection rate table"
-msgstr ""
+msgstr "Πίνακας λοιμογόνων παραγόντων ανά λοίμωξη"
 
 msgid "Infectious agent detection rate table"
-msgstr ""
+msgstr "Πίνακας ποσοστών ανίχνευσης λοιμογόνων παραγόντων"
 
 msgid "Risk density rate table"
-msgstr ""
+msgstr "Πίνακας παραγόντων κινδύνου και προστατευτικών παραγόντων"
 
-msgid "Antibiotic utilisation table"
-msgstr ""
+msgid "Antibiotic utilization table"
+msgstr "Πίνακας χρήσης αντιβιοτικών"
 
 msgid "Surgical procedure rate table"
-msgstr ""
+msgstr "Πίνακας συχνότητας χειρουργικών επεμβάσεων"
 
 msgid "Resistant pathogen infection rate table"
-msgstr ""
+msgstr "Πίνακας συχνότητας λοιμώξεων από ανθεκτικούς λοιμογόνους παράγοντες"
 
 msgid "Organism resistance rate table"
-msgstr ""
+msgstr "Πίνακας ποσοστών αντοχής ανά λοιμογόνο παράγοντα"
 
 msgid "Antibiotic resistance test rate table"
-msgstr ""
+msgstr "Πίνακας ποσοστών εξέτασης για αντοχή στα αντιβιοτικά"
 
 msgid "Secondary BSI rate table"
-msgstr ""
+msgstr "Πίνακας ποσοστών λοιμώξεων με δευτεροπαθή βακτηριαιμία"
 
 msgid "From"
-msgstr ""
+msgstr "Από"
 
 msgid "To"
-msgstr ""
+msgstr "Έως"
 
-msgid "Failed to load organisation units — {{message}}"
-msgstr ""
+msgid "These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports."
+msgstr "Δεν μπορείτε να επιλέξετε αυτές τις οργανωτικές μονάδες, επειδή δεν έχει οριστεί `code` για αυτές στα μεταδεδομένα του DHIS2. Ζητήστε από τους υπευθύνους των μεταδεδομένων του NeoIPC να προσθέσουν κωδικό, ώστε οι μονάδες να μπορούν να συμπεριληφθούν στις εκθέσεις."
 
-msgid ""
-"These org units cannot be picked because they have no `code` set in DHIS2 "
-"metadata. Ask the NeoIPC metadata maintainers to add a code so they can be "
-"included in reports."
-msgstr ""
+msgid "Failed to load organisation units —"
+msgstr "Η φόρτωση των οργανωτικών μονάδων απέτυχε –"
 
 msgid "Clear"
-msgstr ""
+msgstr "Απαλοιφή"
 
 msgid "Search"
-msgstr ""
+msgstr "Αναζήτηση"
 
 msgid "No match"
-msgstr ""
+msgstr "Κανένα αποτέλεσμα"
 
 msgid "Patient population filters"
-msgstr ""
+msgstr "Φίλτρα πληθυσμού ασθενών"
 
 msgid "Birth weight (g)"
-msgstr ""
+msgstr "Βάρος γέννησης (g)"
 
 msgid "Gestational age (weeks)"
-msgstr ""
+msgstr "Ηλικία κύησης (εβδομάδες)"
 
 msgid "Include non-core patients"
-msgstr ""
+msgstr "Συμπερίληψη ασθενών εκτός της βασικής κοόρτης"
 
 msgid "Benchmark dataset"
-msgstr ""
+msgstr "Σύνολο δεδομένων σύγκρισης"
 
 msgid "Reference dataset to compare against"
-msgstr ""
+msgstr "Σύνολο δεδομένων αναφοράς για τη σύγκριση"
 
 msgid "Automatic — best match for these settings"
-msgstr ""
+msgstr "Αυτόματα – η καλύτερη αντιστοιχία με αυτές τις ρυθμίσεις"
 
 msgid "Choose a dataset manually"
-msgstr ""
+msgstr "Χειροκίνητη επιλογή συνόλου δεδομένων"
 
 msgid "None — show only your data"
-msgstr ""
+msgstr "Κανένα – εμφάνιση μόνο των δικών σας δεδομένων"
 
 msgid "No benchmark"
-msgstr ""
+msgstr "Χωρίς σύγκριση"
 
 msgid "No benchmark selected"
-msgstr ""
-
-msgid "Confidence intervals"
-msgstr ""
-
-msgid "Backend default if unset."
-msgstr ""
-
-msgid "(backend default)"
-msgstr ""
-
-msgid "Include introduction texts"
-msgstr ""
-
-msgid "Include methods texts"
-msgstr ""
-
-msgid "Report language"
-msgstr ""
-
-msgid "Leave blank to use the locale from your DHIS2 user setting."
-msgstr ""
-
-msgid "(use DHIS2 user setting)"
-msgstr ""
-
-msgid "Output format"
-msgstr ""
-
-msgid "View as HTML"
-msgstr ""
-
-msgid "Download as PDF"
-msgstr ""
-
-msgid "Data source"
-msgstr ""
-
-msgid "Online — pull current DHIS2 data"
-msgstr ""
-
-msgid "Upload partner data file (JSON)"
-msgstr ""
-
-msgid "Departments"
-msgstr ""
-
-msgid "No selectable departments"
-msgstr ""
-
-msgid ""
-"All departments in your scope are test units. Turn on \"Include test data\" "
-"under Advanced to select them."
-msgstr ""
-
-msgid ""
-"All departments in your scope are test units, which are excluded from "
-"reports. Ask an administrator to include test data."
-msgstr ""
-
-msgid "More options"
-msgstr ""
-
-msgid "Benchmark"
-msgstr ""
-
-msgid "Content"
-msgstr ""
-
-msgid "Language"
-msgstr ""
-
-msgid "Advanced (admins only)"
-msgstr ""
-
-msgid "Include test data"
-msgstr ""
-
-msgid "Sparse data threshold"
-msgstr ""
-
-msgid "Include outlier interpretation"
-msgstr ""
-
-msgid "Please correct the highlighted fields"
-msgstr ""
-
-msgid "Generate"
-msgstr ""
-
-msgid "Default"
-msgstr ""
-
-msgid "Minimal"
-msgstr ""
-
-msgid "Full"
-msgstr ""
-
-msgid "Custom"
-msgstr ""
-
-msgid "Content preset"
-msgstr ""
-
-msgid ""
-"A preset fills the content options below. Choose \"Custom\" to edit each "
-"one yourself."
-msgstr ""
+msgstr "Δεν έχει επιλεγεί σύνολο δεδομένων σύγκρισης"
 
 msgid "Approximate match"
-msgstr ""
+msgstr "Αντιστοιχία κατά προσέγγιση"
 
-msgid ""
-"No dataset matched your cohort and country exactly; the closest available "
-"was chosen. Switch to manual selection to override."
-msgstr ""
-
-msgid "Period"
-msgstr ""
-
-msgid "Birth weight"
-msgstr ""
-
-msgid "g"
-msgstr ""
-
-msgid "Any"
-msgstr ""
-
-msgid "Gestational age"
-msgstr ""
-
-msgid "w"
-msgstr ""
-
-msgid "Cohort"
-msgstr ""
-
-msgid "from {{from}}"
-msgstr ""
-
-msgid "until {{to}}"
-msgstr ""
-
-msgid "All periods"
-msgstr ""
-
-msgid "all patients"
-msgstr ""
-
-msgid "core only"
-msgstr ""
-
-msgid "incl. test units"
-msgstr ""
-
-msgid "no test units"
-msgstr ""
-
-msgid "BW {{range}}"
-msgstr ""
-
-msgid "GA {{range}}"
-msgstr ""
-
-msgid "All countries"
-msgstr ""
+msgid "No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override."
+msgstr "Κανένα σύνολο δεδομένων δεν αντιστοιχούσε ακριβώς στην κοόρτη και στη χώρα σας· επιλέχθηκε το πλησιέστερο διαθέσιμο. Για να ορίσετε άλλο, επιλέξτε «Χειροκίνητη επιλογή συνόλου δεδομένων»."
 
 msgid "No reference datasets"
-msgstr ""
+msgstr "Δεν υπάρχουν σύνολα δεδομένων αναφοράς"
 
 msgid "No saved reference datasets are available yet."
-msgstr ""
+msgstr "Δεν υπάρχουν ακόμη διαθέσιμα αποθηκευμένα σύνολα δεδομένων αναφοράς."
+
+msgid "Confidence intervals"
+msgstr "Διαστήματα εμπιστοσύνης"
+
+msgid "Backend default if unset."
+msgstr "Αν δεν επιλέξετε κάτι, ισχύει η προεπιλογή του διακομιστή."
+
+msgid "(backend default)"
+msgstr "(προεπιλογή του διακομιστή)"
+
+msgid "Include introduction texts"
+msgstr "Συμπερίληψη εισαγωγικών κειμένων"
+
+msgid "Include methods texts"
+msgstr "Συμπερίληψη κειμένων για τις μεθόδους"
+
+msgid "Report language"
+msgstr "Γλώσσα της έκθεσης"
+
+msgid "Leave blank to use your DHIS2 interface language if the report is available in it, and English otherwise."
+msgstr "Αν το αφήσετε κενό, η έκθεση δημιουργείται στη γλώσσα του περιβάλλοντος εργασίας σας στο DHIS2, εφόσον είναι διαθέσιμη σε αυτήν, διαφορετικά στα αγγλικά."
+
+msgid "(interface language if available, otherwise English)"
+msgstr "(γλώσσα περιβάλλοντος εργασίας, αν είναι διαθέσιμη, διαφορετικά αγγλικά)"
+
+msgid "Upload partner data file (JSON)"
+msgstr "Μεταφόρτωση αρχείου δεδομένων εταίρου (JSON)"
+
+msgid "Output format"
+msgstr "Μορφή αρχείου"
+
+msgid "View as HTML"
+msgstr "Προβολή ως HTML"
+
+msgid "Download as PDF"
+msgstr "Λήψη ως PDF"
+
+msgid "Download report data as JSON"
+msgstr "Λήψη των δεδομένων της έκθεσης ως JSON"
+
+msgid "Data source"
+msgstr "Προέλευση δεδομένων"
+
+msgid "Online — pull current DHIS2 data"
+msgstr "Online – άντληση των τρεχόντων δεδομένων από το DHIS2"
+
+msgid "An uploaded file already is this data."
+msgstr "Ένα αρχείο που μεταφορτώνετε περιέχει ήδη ακριβώς αυτά τα δεδομένα."
+
+msgid "Departments"
+msgstr "Τμήματα"
+
+msgid "No selectable departments"
+msgstr "Δεν υπάρχουν τμήματα προς επιλογή"
+
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under Advanced to select them."
+msgstr "Όλα τα τμήματα στα οποία έχετε πρόσβαση είναι δοκιμαστικά. Για να μπορέσετε να τα επιλέξετε, ενεργοποιήστε την επιλογή «Συμπερίληψη δοκιμαστικών δεδομένων» στην ενότητα «Σύνθετες ρυθμίσεις»."
+
+msgid "All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data."
+msgstr "Όλα τα τμήματα στα οποία έχετε πρόσβαση είναι δοκιμαστικά και εξαιρούνται από τις εκθέσεις. Ζητήστε από έναν διαχειριστή να συμπεριλάβει τα δοκιμαστικά δεδομένα."
+
+msgid "Department"
+msgstr "Τμήμα"
+
+msgid "More options"
+msgstr "Περισσότερες επιλογές"
+
+msgid "Benchmark"
+msgstr "Σύγκριση με δεδομένα αναφοράς"
+
+msgid "Content"
+msgstr "Περιεχόμενο"
+
+msgid "Language"
+msgstr "Γλώσσα"
+
+msgid "Advanced (admins only)"
+msgstr "Σύνθετες ρυθμίσεις (μόνο για διαχειριστές)"
+
+msgid "Include test data"
+msgstr "Συμπερίληψη δοκιμαστικών δεδομένων"
+
+msgid "Include outlier interpretation"
+msgstr "Συμπερίληψη ερμηνείας των τιμών που αποκλίνουν"
+
+msgid "Please correct the highlighted fields"
+msgstr "Διορθώστε τα επισημασμένα πεδία"
+
+msgid "Generate"
+msgstr "Δημιουργία"
+
+msgid "Default"
+msgstr "Προεπιλεγμένο"
+
+msgid "Minimal"
+msgstr "Ελάχιστο"
+
+msgid "Full"
+msgstr "Πλήρες"
+
+msgid "Custom"
+msgstr "Προσαρμοσμένο"
+
+msgid "Content preset"
+msgstr "Πρότυπο περιεχομένου"
+
+msgid "A preset fills the content options below. Choose \"Custom\" to edit each one yourself."
+msgstr "Το πρότυπο συμπληρώνει τις επιλογές περιεχομένου παρακάτω. Επιλέξτε «Προσαρμοσμένο» για να ορίσετε την καθεμία χειροκίνητα."
+
+msgid "The content presets could not be loaded; each content option below can be set by hand."
+msgstr "Η φόρτωση των προτύπων περιεχομένου απέτυχε· μπορείτε να ορίσετε χειροκίνητα κάθε επιλογή περιεχομένου παρακάτω."
+
+msgid "Period"
+msgstr "Περίοδος"
+
+msgid "Birth weight"
+msgstr "Βάρος γέννησης"
+
+msgid "g"
+msgstr "g"
+
+msgid "Any"
+msgstr "Χωρίς περιορισμό"
+
+msgid "Gestational age"
+msgstr "Ηλικία κύησης"
+
+msgid "w"
+msgstr "εβδ."
+
+msgid "Cohort"
+msgstr "Κοόρτη"
+
+msgid "from {{from}}"
+msgstr "από {{from}}"
+
+msgid "until {{to}}"
+msgstr "έως {{to}}"
+
+msgid "All periods"
+msgstr "Όλες οι περίοδοι"
+
+msgid "all patients"
+msgstr "όλοι οι ασθενείς"
+
+msgid "core only"
+msgstr "μόνο η βασική κοόρτη"
+
+msgid "incl. test units"
+msgstr "με δοκιμαστικά τμήματα"
+
+msgid "no test units"
+msgstr "χωρίς δοκιμαστικά τμήματα"
+
+msgid "BW {{range}}"
+msgstr "ΒΓ {{range}}"
+
+msgid "GA {{range}}"
+msgstr "ΗΚ {{range}}"
+
+msgid "All countries"
+msgstr "Όλες οι χώρες"
 
 msgid "Country"
-msgstr ""
+msgstr "Χώρα"
 
 msgid "Reference dataset"
-msgstr ""
+msgstr "Σύνολο δεδομένων αναφοράς"
 
 msgid "(none)"
-msgstr ""
+msgstr "(κανένα)"
 
 msgid "Pick a pre-computed reference dataset to render."
-msgstr ""
+msgstr "Επιλέξτε ένα ήδη υπολογισμένο σύνολο δεδομένων αναφοράς για τη δημιουργία της έκθεσης."
 
 msgid "Live-fetch filters (admins only)"
-msgstr ""
+msgstr "Φίλτρα τρεχόντων δεδομένων (μόνο για διαχειριστές)"
 
 msgid "Disabled — a saved dataset is selected above."
-msgstr ""
+msgstr "Ανενεργά – έχει επιλεγεί παραπάνω ένα αποθηκευμένο σύνολο δεδομένων."
 
 msgid "Used when no saved reference dataset is selected."
-msgstr ""
-
-msgid "Hospitals"
-msgstr ""
-
-msgid "Test units"
-msgstr ""
-
-msgid "Include"
-msgstr ""
-
-msgid "Exclude"
-msgstr ""
+msgstr "Ισχύουν όταν δεν έχει επιλεγεί αποθηκευμένο σύνολο δεδομένων αναφοράς."
 
 msgid "Default patient filter"
-msgstr ""
+msgstr "Προεπιλεγμένο φίλτρο ασθενών"
 
 msgid "Apply"
-msgstr ""
+msgstr "Να εφαρμοστεί"
 
 msgid "Skip"
-msgstr ""
+msgstr "Να μην εφαρμοστεί"
 
 msgid "The \"from\" value must not exceed the \"to\" value."
-msgstr ""
+msgstr "Η τιμή «Από» δεν πρέπει να είναι μεγαλύτερη από την τιμή «Έως»."
 
 msgid "The start date must not be after the end date."
-msgstr ""
+msgstr "Η ημερομηνία έναρξης δεν πρέπει να είναι μεταγενέστερη από την ημερομηνία λήξης."
+
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
+msgstr "Όλα τα τμήματα στα οποία έχετε πρόσβαση είναι δοκιμαστικά. Για να μπορέσετε να τα επιλέξετε, ενεργοποιήστε την επιλογή «Συμπερίληψη δοκιμαστικών δεδομένων» στην ενότητα «Περισσότερες επιλογές»."
+
+msgid "Leave empty to validate every department you can see."
+msgstr "Αφήστε το κενό για να ελεγχθούν τα δεδομένα όλων των τμημάτων που μπορείτε να δείτε."
+
+msgid "Validation rules"
+msgstr "Κανόνες επικύρωσης"
+
+msgid "The rule list could not be loaded"
+msgstr "Η φόρτωση του καταλόγου κανόνων απέτυχε"
+
+msgid "The report applies every rule."
+msgstr "Η έκθεση εφαρμόζει όλους τους κανόνες."
+
+msgid "Loading the validation rules"
+msgstr "Φόρτωση των κανόνων επικύρωσης"
+
+msgid "Select all"
+msgstr "Επιλογή όλων"
+
+msgid "Clear all"
+msgstr "Αποεπιλογή όλων"
+
+msgid "Rule {{id}}"
+msgstr "Κανόνας {{id}}"
+
+msgid "Apply the validation exceptions"
+msgstr "Εφαρμογή των εξαιρέσεων από την επικύρωση"
+
+msgid "Add an appendix of unused validation exceptions"
+msgstr "Προσθήκη παραρτήματος με τις εξαιρέσεις από την επικύρωση που δεν χρησιμοποιήθηκαν"
+
+msgid "The address the patient links point to could not be loaded."
+msgstr "Δεν ήταν δυνατή η φόρτωση της διεύθυνσης στην οποία οδηγούν οι σύνδεσμοι των ασθενών."
+
+msgid "Patient links in the report point to {{address}}."
+msgstr "Οι σύνδεσμοι των ασθενών στην έκθεση οδηγούν στη διεύθυνση {{address}}."
+
+msgid "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
+msgstr "Οι σύνδεσμοι των ασθενών στην έκθεση οδηγούν στη διεύθυνση {{address}}, δηλαδή στη διεύθυνση του DHIS2 από την οποία διαβάζει η υπηρεσία εκθέσεων, επειδή δεν έχει οριστεί δημόσια διεύθυνση του DHIS2."
 
 msgid "Partner Report"
-msgstr ""
+msgstr "Έκθεση εταίρου"
 
 msgid "Reference Report"
-msgstr ""
+msgstr "Έκθεση αναφοράς"
 
-msgid "Rendering report... (elapsed {{seconds}}s)"
-msgstr ""
+msgid "Validation Report"
+msgstr "Έκθεση επικύρωσης"
+
+msgid "Rendering report…"
+msgstr "Η έκθεση δημιουργείται…"
+
+msgid "The report is ready."
+msgstr "Η έκθεση είναι έτοιμη."
+
+msgid "The download has started."
+msgstr "Η λήψη ξεκίνησε."
 
 msgid "Report rendering failed"
-msgstr ""
+msgstr "Η δημιουργία της έκθεσης απέτυχε"
+
+msgid "elapsed {{seconds}}s"
+msgstr "χρόνος: {{seconds}} s"
 
 msgid "No NeoIPC access"
-msgstr ""
+msgstr "Δεν έχετε πρόσβαση στο NeoIPC"
 
 msgid "Open navigation menu"
-msgstr ""
+msgstr "Άνοιγμα μενού πλοήγησης"
 
 msgctxt "Application title"
 msgid "__MANIFEST_APP_TITLE"
-msgstr ""
+msgstr "NeoIPC"
 
 msgctxt "Application description"
 msgid "__MANIFEST_APP_DESCRIPTION"
-msgstr ""
+msgstr "Δημιουργία εκθέσεων NeoIPC και διαχείριση"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Partner Report"
-msgstr ""
+msgstr "Έκθεση εταίρου"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Reference Report"
-msgstr ""
+msgstr "Έκθεση αναφοράς"
+
+msgctxt "Title for shortcut used by command palette"
+msgid "__MANIFEST_SHORTCUT_Validation Report"
+msgstr "Έκθεση επικύρωσης"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Reference data"
-msgstr ""
+msgstr "Δεδομένα αναφοράς"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Validation exceptions"
-msgstr ""
+msgstr "Εξαιρέσεις από την επικύρωση"
