@@ -1,4 +1,17 @@
-import { createContext, useLayoutEffect } from 'react'
+import {
+    createContext,
+    useEffect,
+    useLayoutEffect,
+    useState,
+} from 'react'
+
+/**
+ * Container id the backend's fragment-mode transformer prefix-scopes
+ * the report's CSS to. Has to match the `container` parameter the
+ * backend emits in `Content-Type: text/html; profile="neoipc-fragment";
+ * container="#neoipc-rendered-report"`.
+ */
+export const REPORT_CONTAINER_ID = 'neoipc-rendered-report'
 
 // What the app last showed of each report kind, so that leaving the page and
 // coming back — through the browser's Back, a Forward, or the menu — hands
@@ -31,20 +44,27 @@ export interface StepEntry {
     reportNumber: number
 }
 
-// What each pushed step entry leads from and to, by the index the router
-// gave the entry. The report page remounts when the reader leaves it and
-// Back brings them to a step entry, so the entries belong to the session,
-// not to the mount that pushed them.
-const stepEntries = new Map<number, StepEntry>()
+// What each pushed step entry leads from and to, keyed by the router's
+// location key for the entry it was pushed onto. The report page remounts
+// when the reader leaves it and Back brings them to a step entry, so the
+// entries belong to the session, not to the mount that pushed them. Keys,
+// not indices: the router reuses a discarded entry's index for the next
+// push, while each push carries a freshly minted key of its own, so a
+// record is reached only by the entry it was written for.
+const stepEntries = new Map<string, StepEntry>()
 
-/** Record what a pushed step entry leads from and to, by its entry index. */
-export const putStep = (index: number, entry: StepEntry): void => {
-    stepEntries.set(index, entry)
+/** Record what a pushed step entry leads from and to, by its location key. */
+export const putStep = (locationKey: string, entry: StepEntry): void => {
+    stepEntries.set(locationKey, entry)
 }
 
-/** What the reader left at the entry of this index, if a step led from it. */
-export const recallStep = (index: number): StepEntry | undefined =>
-    stepEntries.get(index)
+/** What the reader left at the entry of this location key, if a step led. */
+export const recallStep = (
+    locationKey: string | null | undefined
+): StepEntry | undefined =>
+    locationKey === null || locationKey === undefined
+        ? undefined
+        : stepEntries.get(locationKey)
 
 // Never reset with the store: history entries written before a `forgetAll()`
 // stay in the browser's history, and a number reused after one would make
@@ -117,7 +137,12 @@ export const putResult = (categoryId: string, result: unknown): number => {
     return lastReportNumber
 }
 
-/** Record how far the reader had scrolled in the report's pane. */
+/**
+ * Record how far into the report the reader had read. The place is measured
+ * from the report's top (`reportTop`), not from the pane's, so what stands
+ * above the report can change height while the reader is away without
+ * moving the place back.
+ */
 export const putScroll = (categoryId: string, scroll: number): void => {
     const entry = store.get(categoryId)
     if (entry) {
@@ -182,8 +207,30 @@ export const paneElement = (): HTMLElement | null =>
     document.querySelector('main')
 
 /**
+ * How far the rendered report begins below the top of the pane's scrolled
+ * content, or `0` where the page shows none. A place in the report is kept
+ * relative to this rather than as an absolute pane offset, because the form
+ * above the report can collapse a section — or gain one — between the reader
+ * leaving and returning, which moves the report within the pane without
+ * moving the place the reader was reading.
+ */
+export const reportTop = (pane: HTMLElement): number => {
+    const report = document.getElementById(REPORT_CONTAINER_ID)
+    if (!report || !report.hasChildNodes()) return 0
+    return (
+        report.getBoundingClientRect().top -
+        pane.getBoundingClientRect().top +
+        pane.scrollTop
+    )
+}
+
+/**
  * Hand the page back the reading position its category last had, and leave
- * the current one behind when the page is left.
+ * the current one behind when the page is left. Both ends carry the place as
+ * a distance into the report (`reportTop`), so a form that changed height
+ * above the report while the reader was away does not shift where they
+ * return to; a place that lands above the document's top leaves the pane at
+ * its top, as the browser clamps it there.
  *
  * A layout effect, so an arrival of a followed reference — whose own entry
  * describes a place deeper in the report, restored by `InlineHtmlReport`'s
@@ -192,15 +239,31 @@ export const paneElement = (): HTMLElement | null =>
 export const useRememberedPane = (categoryId: string): void => {
     useLayoutEffect(() => {
         const pane = paneElement()
-        const remembered = recall(categoryId)?.scroll ?? 0
         if (pane) {
-            pane.scrollTop = remembered
+            const remembered = recall(categoryId)?.scroll
+            pane.scrollTop =
+                remembered === undefined ? 0 : remembered + reportTop(pane)
         }
         return () => {
             const left = paneElement()
             if (left) {
-                putScroll(categoryId, left.scrollTop)
+                putScroll(categoryId, left.scrollTop - reportTop(left))
             }
         }
     }, [categoryId])
+}
+
+/**
+ * How often this component has heard of a lost session. A report page gives
+ * the number to the form as its React `key`, so each loss remounts the form
+ * as on a first visit; since `forgetAll()` has emptied the store by then, the
+ * fresh form opens on nothing of the session that is over.
+ */
+export const useSessionLossCount = (): number => {
+    const [count, setCount] = useState(0)
+    useEffect(
+        () => onSessionLoss(() => setCount((current) => current + 1)),
+        [],
+    )
+    return count
 }

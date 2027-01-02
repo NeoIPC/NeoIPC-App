@@ -309,6 +309,43 @@ describe('InlineHtmlReport under the browser\'s Back and Forward', () => {
     // The suite replaces the prototype's `scrollIntoView`; hand it back when
     // done, so a later suite sees what it would without this one.
     const originalScrollIntoView = Element.prototype.scrollIntoView
+    // jsdom lays nothing out and gives every rectangle as zero, so the height
+    // of a form above the report has to be stood in for. jsdom defines
+    // `getBoundingClientRect` on `Element.prototype`, which is where the
+    // stand-in goes too.
+    const originalRect = Element.prototype.getBoundingClientRect
+
+    // A browser's rectangle of the report moves with the pane's scroll, its
+    // distance into the scrolled content not so; the stand-in keeps that
+    // distance fixed and shifts the rectangle by the pane's `scrollTop`, so
+    // the two numbers a position is measured by answer as they do in a
+    // laid-out browser instead of degenerating into one another.
+    const installRects = (rects: {
+        pane: number
+        report: number | null
+    }): void => {
+        Element.prototype.getBoundingClientRect = function (
+            this: Element
+        ): DOMRect {
+            const report = this.id === REPORT_CONTAINER_ID
+            const top = report
+                ? (rects.report ?? 0) - pane.scrollTop
+                : this === pane
+                  ? rects.pane
+                  : 0
+            return {
+                top,
+                left: 0,
+                bottom: 0,
+                right: 0,
+                width: 0,
+                height: 0,
+                x: 0,
+                y: top,
+                toJSON: () => ({}),
+            } as DOMRect
+        }
+    }
 
     // Two links to one section, and a third to a place whose id could name a
     // patient. Each target carries the position its heading would occupy.
@@ -328,6 +365,13 @@ describe('InlineHtmlReport under the browser\'s Back and Forward', () => {
         return null
     }
 
+    // The report as a page shows it: the remembered pane beside it, so a
+    // remount hands back the place the reader left.
+    const Page = () => {
+        useRememberedPane('reports/validation')
+        return <InlineHtmlReport fragmentHtml={STEP_FIXTURE} />
+    }
+
     const App = ({ reportNumber }: { reportNumber: number | null }) => (
         <HashRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
             <StateWriter />
@@ -335,10 +379,7 @@ describe('InlineHtmlReport under the browser\'s Back and Forward', () => {
                 value={{ categoryId: 'reports/validation', reportNumber }}
             >
                 <Routes>
-                    <Route
-                        path="/reports/validation"
-                        element={<InlineHtmlReport fragmentHtml={STEP_FIXTURE} />}
-                    />
+                    <Route path="/reports/validation" element={<Page />} />
                     <Route path="/elsewhere" element={<p id="elsewhere-page">Elsewhere</p>} />
                 </Routes>
             </ReportStepContext.Provider>
@@ -368,8 +409,13 @@ describe('InlineHtmlReport under the browser\'s Back and Forward', () => {
         // start on an entry an earlier test's walk left under the reader.
         window.history.replaceState(null, '', window.location.href)
         forgetAll()
+        // No form above the report: its top stands at the pane's own top,
+        // so a place in the report and a pane number are the same there.
+        // A test whose form has a height replaces this.
+        installRects({ pane: 0, report: 0 })
         host = document.createElement('div')
-        document.body.appendChild(host)
+        // The page renders inside the pane, as in the app's shell.
+        pane.appendChild(host)
         root = createRoot(host)
     })
 
@@ -378,6 +424,7 @@ describe('InlineHtmlReport under the browser\'s Back and Forward', () => {
         host.remove()
         pane.remove()
         Element.prototype.scrollIntoView = originalScrollIntoView
+        Element.prototype.getBoundingClientRect = originalRect
     })
 
     const element = (id: string): HTMLElement => {
@@ -504,18 +551,168 @@ describe('InlineHtmlReport under the browser\'s Back and Forward', () => {
         await step()
         expect(host.querySelector('#elsewhere-page')).not.toBeNull()
 
-        // Back onto the step entry: the place its reference leads to.
+        // Back onto the step entry: the page remounted, so the place the
+        // reader left at 700 stands — the entry's own target is not replayed
+        // over a position the reader may have read past. The focus stays
+        // where it is: nothing on a remount hands it to the reference.
         act(() => window.history.back())
         await step()
         expect(pane.scrollTop).toBe(700)
-        expect(document.activeElement).toBe(element('shared'))
+        expect(document.activeElement).not.toBe(element('shared'))
 
-        // Back again onto its origin: where the reader followed from.
+        // Back again onto its origin: where the reader followed from,
+        // within the live mount, so the record of that departure decides.
         act(() => window.history.back())
         await step()
         expect(window.location.hash).toBe('#/reports/validation')
         expect(pane.scrollTop).toBe(500)
         expect(document.activeElement).toBe(element('l-a'))
+    })
+
+    // The reader followed a reference and read on; leaving through the menu
+    // and returning by Back must find them at the place they read to, not at
+    // the place the reference leads to. On a remount the followed reference
+    // is not replayed: the entry's own `toScroll` stands in for the step, but
+    // the reader was deeper than the step when they left.
+    it('keeps the place the reader left when a return remounts the page', async () => {
+        act(() => root.render(<App reportNumber={1} />))
+        pane.scrollTop = 500
+
+        follow('l-a')
+        await step()
+        expect(pane.scrollTop).toBe(700)
+
+        // Reading deeper into the report.
+        pane.scrollTop = 1200
+
+        // Away to another page and back, the way the menu navigates.
+        act(() => {
+            window.location.hash = '#/elsewhere'
+        })
+        await step()
+        act(() => {
+            window.location.hash = '#/reports/validation'
+        })
+        await step()
+
+        // Back through the other page, and Back again onto the step entry:
+        // the page remounts, so the place left behind at 1200 stands.
+        act(() => window.history.back())
+        await step()
+        expect(host.querySelector('#elsewhere-page')).not.toBeNull()
+        act(() => window.history.back())
+        await step()
+        expect(pane.scrollTop).toBe(1200)
+        expect(document.activeElement).not.toBe(element('shared'))
+    })
+
+    // A step is remembered as a place in the report, not as a pane number:
+    // a form above the report that changes height between the follow and the
+    // Back shifts the report, and the restored place has to shift with it.
+    it('restores the place in the report, not the old pane number, when the form above changed height', async () => {
+        installRects({ pane: 0, report: 200 })
+        act(() => root.render(<App reportNumber={1} />))
+        // The reader 300 px into the report.
+        pane.scrollTop = 500
+
+        follow('l-a')
+        await step()
+        // `scrollIntoView` names an absolute pane position, as in a laid-out
+        // browser; the place is 500 px into the report.
+        expect(pane.scrollTop).toBe(700)
+
+        // The reader closes an open section above the report: its top moves
+        // from 200 to 100 px down the pane.
+        installRects({ pane: 0, report: 100 })
+        act(() => window.history.back())
+        await step()
+
+        // The place left was 300 px into the report, now at pane position 400.
+        expect(pane.scrollTop).toBe(400)
+        expect(document.activeElement).toBe(element('l-a'))
+    })
+
+    // The step records belong to the entries, not to the numbers the router
+    // gives them: a new push after Back reuses the discarded entry's index,
+    // and must not meet the record of the entry that no longer exists.
+    it('leaves the record of a step that a new push discarded inert', async () => {
+        act(() => root.render(<App reportNumber={1} />))
+        pane.scrollTop = 300
+
+        follow('l-a')
+        await step()
+        expect(pane.scrollTop).toBe(700)
+
+        act(() => window.history.back())
+        await step()
+        expect(pane.scrollTop).toBe(300)
+
+        // The menu takes the same report again: a plain push over the
+        // origin, whose entry now stands where the step's entry was. The
+        // click on the menu that does so takes the focus away from the link
+        // the Back above had brought there; the programmatic push does not,
+        // so the focus is cleared here.
+        act(() => {
+            ;(document.activeElement as HTMLElement | null)?.blur()
+            navigateTo({ pathname: '/reports/validation', search: '' })
+        })
+        await step()
+        pane.scrollTop = 400
+
+        act(() => window.history.back())
+        await step()
+        act(() => window.history.forward())
+        await step()
+        act(() => window.history.back())
+        await step()
+
+        // Back onto the plain entry: the discarded step's record must not
+        // reach through the reused index.
+        expect(pane.scrollTop).toBe(400)
+        expect(document.activeElement).not.toBe(element('l-a'))
+    })
+
+    // A mount arrives with the place the store holds, whoever navigated it
+    // into being; from then on the page is live, and a step entry replays
+    // its own destination within it. This holds for a page the menu pushed
+    // under the reader exactly as for one Back brought them to.
+    it('replays the step entry a Back lands on in a page the menu mounted', async () => {
+        act(() => root.render(<App reportNumber={1} />))
+        pane.scrollTop = 300
+
+        // The reader leaves through the menu and takes it up again: the
+        // report page unmounts, and its second mount arrives on a push.
+        act(() => navigateTo({ pathname: '/elsewhere', search: '' }))
+        await step()
+        expect(host.querySelector('#elsewhere-page')).not.toBeNull()
+        act(() => navigateTo({ pathname: '/reports/validation', search: '' }))
+        await step()
+
+        // The push mount takes the place the store holds, as every mount.
+        expect(pane.scrollTop).toBe(300)
+
+        follow('l-a')
+        await step()
+        expect(pane.scrollTop).toBe(700)
+
+        // The menu over the same report again, which keeps the page
+        // mounted. A menu click would take the focus off the link; this
+        // programmatic push does not, so the focus is cleared here.
+        act(() => {
+            ;(document.activeElement as HTMLElement | null)?.blur()
+            navigateTo({ pathname: '/reports/validation', search: '' })
+        })
+        await step()
+        // The reader moves up to the form.
+        pane.scrollTop = 100
+
+        act(() => window.history.back())
+        await step()
+
+        // Back onto the step entry of a page that is live, whoever pushed
+        // it into being: the entry replays.
+        expect(pane.scrollTop).toBe(700)
+        expect(document.activeElement).toBe(element('shared'))
     })
 
     // A hand-written history entry: the shape of a step entry, naming the

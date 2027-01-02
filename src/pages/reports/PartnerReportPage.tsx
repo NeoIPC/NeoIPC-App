@@ -11,6 +11,7 @@ import {
     recall,
     ReportStepContext,
     useRememberedPane,
+    useSessionLossCount,
 } from '../../render/reportMemory'
 import ReportResultPanel from '../../render/ReportResultPanel'
 import { useReportRender } from '../../render/useReportRender'
@@ -23,6 +24,10 @@ const PartnerReportPage: FC = () => {
         CATEGORY
     )
     useRememberedPane(CATEGORY)
+    // The loss of a session empties the store; the count as the form's `key`
+    // mounts a fresh form over the emptied store, so no value — and no
+    // uploaded file — of the old session stands to be written back.
+    const sessionLosses = useSessionLossCount()
     const { reloadReferenceDataSets } = useAppContext()
     // Refresh the benchmark listing on entry so datasets uploaded out of band
     // (the play seed, another admin's session) appear without a full reload —
@@ -38,6 +43,7 @@ const PartnerReportPage: FC = () => {
         <ReportStepContext.Provider value={stepContext}>
             <h1>{i18n.t('Partner Report')}</h1>
             <PartnerReportForm
+                key={sessionLosses}
                 onSubmit={render.submit}
                 submitting={render.loading}
                 initialValues={

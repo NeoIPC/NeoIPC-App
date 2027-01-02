@@ -9,6 +9,7 @@ import {
     recall,
     ReportStepContext,
     useRememberedPane,
+    useSessionLossCount,
 } from '../../render/reportMemory'
 import ReportResultPanel from '../../render/ReportResultPanel'
 import { useReportRender } from '../../render/useReportRender'
@@ -21,6 +22,11 @@ const ValidationReportPage: FC = () => {
         CATEGORY
     )
     useRememberedPane(CATEGORY)
+    // The loss of a session empties the store, but a mounted form keeps its
+    // values and the page's `onValuesChange` would write them back. The count
+    // as the form's `key` mounts a fresh form over the emptied store, so the
+    // reader stands before the form as on a first visit.
+    const sessionLosses = useSessionLossCount()
     const stepContext = useMemo(
         () => ({
             categoryId: CATEGORY,
@@ -32,6 +38,7 @@ const ValidationReportPage: FC = () => {
         <ReportStepContext.Provider value={stepContext}>
             <h1>{i18n.t('Validation Report')}</h1>
             <ValidationReportForm
+                key={sessionLosses}
                 onSubmit={render.submit}
                 submitting={render.loading}
                 initialValues={

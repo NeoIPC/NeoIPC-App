@@ -2,12 +2,15 @@ import React, { act } from 'react'
 import { createRoot, Root } from 'react-dom/client'
 import { HashRouter, Link, Route, Routes } from 'react-router-dom'
 import { useAuthorities } from '../../authority/useAuthorities'
+import { NeoipcReportingError } from '../../api/neoipcReporting'
 import { renderValidationReport } from '../../api/reports'
 import OrganisationUnitMultiSelect from '../../forms/fields/OrganisationUnitMultiSelect'
+import { REPORT_CONTAINER_ID } from '../../render/InlineHtmlReport'
 import { useDhis2PublicBaseUrl } from '../../forms/useDhis2PublicBaseUrl'
 import { useReportConfig } from '../../forms/useReportConfig'
 import { useValidationRules } from '../../forms/useValidationRules'
-import { forgetAll } from '../../render/reportMemory'
+import { defaultValues } from '../../forms/ValidationReportForm'
+import { forgetAll, recall } from '../../render/reportMemory'
 import ValidationReportPage from './ValidationReportPage'
 
 // The form's data comes through these hooks and the picker, the render goes
@@ -77,6 +80,32 @@ describe('ValidationReportPage across Back and the menu', () => {
     let host: HTMLDivElement
     let root: Root
     let pane: HTMLElement
+    // jsdom lays nothing out and gives every rectangle as zero, which
+    // collapses the distance `reportTop` measures; the stand-in stands the
+    // report's top at the pane's own top and lets its rectangle travel with
+    // the pane's scroll, as a laid-out browser's would. The place in the
+    // report and the pane's own number are then the same, which is what the
+    // positions below are named by.
+    const originalRect = Element.prototype.getBoundingClientRect
+    const installRects = (): void => {
+        Element.prototype.getBoundingClientRect = function (
+            this: Element
+        ): DOMRect {
+            const top =
+                this.id === REPORT_CONTAINER_ID ? -pane.scrollTop : 0
+            return {
+                top,
+                left: 0,
+                bottom: 0,
+                right: 0,
+                width: 0,
+                height: 0,
+                x: 0,
+                y: top,
+                toJSON: () => ({}),
+            } as DOMRect
+        }
+    }
 
     const settle = (): Promise<void> =>
         act(async () => {
@@ -130,6 +159,7 @@ describe('ValidationReportPage across Back and the menu', () => {
             },
         })
         document.body.appendChild(pane)
+        installRects()
         window.location.hash = '#/reports/validation'
         host = document.createElement('div')
         document.body.appendChild(host)
@@ -141,6 +171,7 @@ describe('ValidationReportPage across Back and the menu', () => {
         act(() => root.unmount())
         host.remove()
         pane.remove()
+        Element.prototype.getBoundingClientRect = originalRect
     })
 
     it('hands the same report back after the menu and a Back', async () => {
@@ -224,5 +255,50 @@ describe('ValidationReportPage across Back and the menu', () => {
         await settle()
 
         expect(marker()).toBeNull()
+    })
+
+    // The loss of the session ends the values too: the form stands as on a
+    // first visit again, and what the reader edits after it are the only
+    // values the memory holds.
+    it('empties the form when the session is lost, and a later edit writes only new values', async () => {
+        const pdf = host.querySelector<HTMLInputElement>(
+            'input[name="outputFormat"][value="pdf"]'
+        )
+        if (!pdf) throw new Error('no Download as PDF radio on the page')
+        act(() => pdf.click())
+        await settle()
+        expect(recall('reports/validation')?.values).toMatchObject({
+            outputFormat: 'pdf',
+        })
+
+        mockedRender.mockRejectedValueOnce(
+            new NeoipcReportingError({
+                status: 401,
+                statusText: 'Unauthorized',
+                headers: { get: () => null },
+                json: async () => ({}),
+            } as unknown as Response)
+        )
+        await generate()
+
+        // The error the run takes from the lost session stays on the page.
+        expect(host.textContent).toContain('Report rendering failed')
+        // The form comes back as on a first visit: a new node was mounted
+        // and the radio the reader clicked stands unchecked.
+        const pdfAfter = host.querySelector<HTMLInputElement>(
+            'input[name="outputFormat"][value="pdf"]'
+        )
+        if (!pdfAfter) throw new Error('no Download as PDF radio after the loss')
+        expect(pdfAfter).not.toBe(pdf)
+        expect(pdfAfter.checked).toBe(false)
+
+        // An edit now writes only the new values: nothing of the lost
+        // session stands in the memory behind them.
+        act(() => pdfAfter.click())
+        await settle()
+        expect(recall('reports/validation')?.values).toEqual({
+            ...defaultValues,
+            outputFormat: 'pdf',
+        })
     })
 })

@@ -8,15 +8,19 @@ import React, {
     useRef,
 } from 'react'
 import { useLocation, useNavigate, useNavigationType } from 'react-router-dom'
-import { paneElement, putStep, recallStep, ReportStepContext } from './reportMemory'
+import {
+    paneElement,
+    putStep,
+    recallStep,
+    REPORT_CONTAINER_ID,
+    reportTop,
+    ReportStepContext,
+} from './reportMemory'
 
-/**
- * Container id the backend's fragment-mode transformer prefix-scopes
- * the report's CSS to. Has to match the `container` parameter the
- * backend emits in `Content-Type: text/html; profile="neoipc-fragment";
- * container="#neoipc-rendered-report"`.
- */
-export const REPORT_CONTAINER_ID = 'neoipc-rendered-report'
+// The container id lives in `reportMemory`, beside `reportTop`, which
+// measures against it; this module re-exports it, where readers of the
+// component expect it.
+export { REPORT_CONTAINER_ID } from './reportMemory'
 
 interface InlineHtmlReportProps {
     fragmentHtml: string
@@ -138,9 +142,12 @@ const focusFragmentTarget = (
  * What a history entry pushed for a followed reference carries. Numbers
  * only: a place in the report is named by an id that could be a patient's,
  * and that id must never reach the address or the saved history — the
- * entry says which link was followed and how far the pane stood before and
- * after, and the reader's Back and Forward find the places again from the
- * rendered report itself. `reportNumber` is the store's (`reportMemory`):
+ * entry says which link was followed and how far into the report the reader
+ * had read before and after, and the reader's Back and Forward find the
+ * places again from the rendered report itself. The places are measured
+ * from the report's top (`reportTop`), not from the pane's, because what
+ * stands above the report — the form, an opened section — can change height
+ * while the reader is away. `reportNumber` is the store's (`reportMemory`):
  * an entry names the report it was written for and stands inert on any
  * other.
  */
@@ -166,6 +173,22 @@ const historyStateIndex = (): number | null => {
     if (state !== null && typeof state === 'object' && 'idx' in state) {
         const idx = (state as { idx: unknown }).idx
         return typeof idx === 'number' ? idx : null
+    }
+    return null
+}
+
+/**
+ * The router's own key for the current entry, or `null` for an entry the
+ * router did not write — the one it started on carries no key. Where the
+ * index marks a position that a later push reuses once a forward entry has
+ * been discarded, the key names one entry for the session's whole life: the
+ * identity a step record belongs to.
+ */
+const historyStateKey = (): string | null => {
+    const state: unknown = window.history.state
+    if (state !== null && typeof state === 'object' && 'key' in state) {
+        const key = (state as { key: unknown }).key
+        return typeof key === 'string' ? key : null
     }
     return null
 }
@@ -228,17 +251,26 @@ const InlineHtmlReport: FC<InlineHtmlReportProps> = ({ fragmentHtml }) => {
     const navigate = useNavigate()
     const navigationType = useNavigationType()
 
-    // The step entries themselves are the store's, keyed by the index the
-    // router gave each pushed entry; this instance tracks only the index it
-    // last observed. An entry the reader left a step from carries the number
-    // of the step entry they pushed, and the arrival is that departure only
-    // where it sits exactly one before the entry observed last.
+    // The step entries themselves are the store's, keyed by the router's key
+    // for each pushed entry; this instance tracks the last entry it observed,
+    // by index for adjacency and by key for the record. An entry the reader
+    // left a step from carries the number of the step entry they pushed, and
+    // the arrival is that departure only where it sits exactly one before the
+    // entry observed last. The pair goes together because the router reuses a
+    // discarded entry's index for the next push, so the index alone cannot say
+    // which entry a stored departure belongs to; the key can.
     const observedIndex = useRef<number | null>(null)
+    const observedKey = useRef<string | null>(null)
     // The router gives its first entry no key of its own, so Back to it
     // re-presents the key the page mounted under; the location object
     // identity is what tells a new arrival from a re-render, because the
     // router builds a fresh object for every navigation.
     const appliedLocation = useRef<unknown>(undefined)
+    // Whether this instance's first render came on anything but a Back —
+    // the arrival that mounted the page, push or replace as it may be, is
+    // the one the store's place stands for, and the router only reports
+    // POP for the app's very first render, never for a mid-session push.
+    const mountedOnPush = useRef(navigationType !== 'POP')
 
     /**
      * Follow a link in the report without the app losing the report.
@@ -303,10 +335,18 @@ const InlineHtmlReport: FC<InlineHtmlReportProps> = ({ fragmentHtml }) => {
                 return
             }
             const pane = paneElement()
-            const fromScroll = pane?.scrollTop ?? 0
+            const fromAbsolute = pane?.scrollTop ?? 0
             focusFragmentTarget(container, address.slice(1))
             const linkIndex = Array.from(container.querySelectorAll('a')).indexOf(link)
-            const toScroll = pane?.scrollTop ?? fromScroll
+            // The two places of the step are measured from the report's top,
+            // not the pane's: the reader can open a section above the report
+            // between the step and Back, and then the pane's own numbers lead
+            // elsewhere. The report's height above the pane does not move
+            // with the pane's scroll — the report's rectangle travels with
+            // it — so one reading after the scroll grounds both places.
+            const top = pane === null ? 0 : reportTop(pane)
+            const fromScroll = fromAbsolute - top
+            const toScroll = (pane?.scrollTop ?? fromAbsolute) - top
             const state: ReportStepState = {
                 kind: REPORT_STEP_STATE,
                 linkIndex,
@@ -318,14 +358,19 @@ const InlineHtmlReport: FC<InlineHtmlReportProps> = ({ fragmentHtml }) => {
                 { pathname: location.pathname, search: location.search },
                 { state },
             )
+            // The router writes the new entry synchronously, so its own key
+            // is already standing in `history.state` here — the identity the
+            // departure record belongs to, which no later entry will share.
+            const pushedKey = historyStateKey()
             const pushedIndex = historyStateIndex()
-            if (pushedIndex !== null && linkIndex >= 0) {
-                putStep(pushedIndex, {
+            if (pushedKey !== null && pushedIndex !== null && linkIndex >= 0) {
+                putStep(pushedKey, {
                     linkIndex,
                     fromScroll,
                     toScroll,
                     reportNumber,
                 })
+                observedKey.current = pushedKey
                 observedIndex.current = pushedIndex
             }
             return
@@ -375,16 +420,23 @@ const InlineHtmlReport: FC<InlineHtmlReportProps> = ({ fragmentHtml }) => {
     // Declared after the effect above so the report is in the container by
     // the time an arrival looks a link up in it. The location object
     // identity, noted at `appliedLocation`, is what makes an arrival apply
-    // exactly once. The router reports 'POP' on the very first mount as
-    // well; the departure record needs `observed`, which no mount has yet,
-    // so a mount restores through the arrived-at entry's own state alone.
+    // exactly once. The arrival that mounted the page stands aside, at
+    // whichever of its renders it arrived: on a Back mount the router
+    // itself reports POP there, on a push or replace mount `mountedOnPush`
+    // tells it. That arrival is the mount's own, and the page keeps the
+    // place its store gave it — an entry replays only within a live mount.
     useEffect(() => {
         if (navigationType !== 'POP') return
         if (appliedLocation.current === location) return
+        const fresh =
+            !mountedOnPush.current && appliedLocation.current === undefined
         appliedLocation.current = location
         const index = historyStateIndex()
+        const key = historyStateKey()
         const observed = observedIndex.current
+        const observedAt = observedKey.current
         observedIndex.current = index
+        observedKey.current = key
 
         const container = containerRef.current
         const pane = paneElement()
@@ -392,24 +444,29 @@ const InlineHtmlReport: FC<InlineHtmlReportProps> = ({ fragmentHtml }) => {
         // A Back from a step of this very report arrives exactly one entry
         // before the last observed: the reader stands again where they read
         // from, at the reference they followed, and the record of that
-        // departure decides — whatever state the arrived-at entry itself
-        // carries. In a chain of two followed references, the first and the
-        // second, the entry between them was pushed by the first and its
-        // own state describes the first; a Back onto it undoes the second,
-        // it does not replay the first.
+        // departure — looked up by the key the entry it was pushed onto
+        // carried — decides, whatever state the arrived-at entry itself
+        // carries. The key, not the index, because a new push after a Back
+        // can reuse a discarded reference entry's index while its record
+        // stands; only its own key can never be met by another entry. In a
+        // chain of two followed references, the first and the second, the
+        // entry between them was pushed by the first and its own state
+        // describes the first; a Back onto it undoes the second, it does not
+        // replay the first.
         if (
             container !== null &&
             index !== null &&
             observed !== null &&
+            observedAt !== null &&
             index === observed - 1
         ) {
-            const step = recallStep(observed)
+            const step = recallStep(observedAt)
             if (step !== undefined && step.reportNumber === reportNumber) {
                 const link = Array.from(container.querySelectorAll('a'))[
                     step.linkIndex
                 ]
                 if (link !== undefined) {
-                    if (pane) pane.scrollTop = step.fromScroll
+                    if (pane) pane.scrollTop = step.fromScroll + reportTop(pane)
                     focusWithoutScroll(link)
                     return
                 }
@@ -417,10 +474,17 @@ const InlineHtmlReport: FC<InlineHtmlReportProps> = ({ fragmentHtml }) => {
         }
         const state = location.state as ReportStepState | null
         if (state !== null && typeof state === 'object' && state.kind === REPORT_STEP_STATE) {
-            // Any other arrival at a step entry — a Forward, a jump over
-            // entries, a return to a remounted page: the place its
-            // reference leads to, and the focus there — without scrolling
-            // twice, the pane takes the recorded position.
+            // A fresh remount — Back or a menu visit returning across pages,
+            // and the arrival on a mount that has not applied a location yet —
+            // stands at the place the reader left it, which the page restored
+            // from the store; replaying the reference's own target here would
+            // overwrite that place, so the entry moves nothing on such an
+            // arrival. Within a live mount, where the store did not restore
+            // anything, the entry replays as the reader expects a Forward or
+            // a jump inside the report to: the place its reference leads to,
+            // and the focus there — without scrolling twice, the pane takes
+            // the recorded position.
+            if (fresh) return
             if (state.reportNumber !== reportNumber || container === null) return
             const link = Array.from(container.querySelectorAll('a'))[state.linkIndex]
             // An entry that names a link the report does not show — a
@@ -429,7 +493,7 @@ const InlineHtmlReport: FC<InlineHtmlReportProps> = ({ fragmentHtml }) => {
             // where the report itself offers the reference.
             if (link === undefined) return
             const target = linkAddress(link)
-            if (pane) pane.scrollTop = state.toScroll
+            if (pane) pane.scrollTop = state.toScroll + reportTop(pane)
             if (target !== null && target.startsWith('#')) {
                 focusFragmentTarget(container, target.slice(1), false)
             }
