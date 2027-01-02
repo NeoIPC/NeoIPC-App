@@ -254,7 +254,7 @@ describe('reportMemory with the report standing below a form', () => {
         host.remove()
     })
 
-    it('is inert without a report, and its absence does not shift the numbers', () => {
+    it('is inert without a report, where the pane keeps its own number', () => {
         // The container stands but holds nothing — no report rendered yet:
         // the distance is zero without any rectangle being read.
         report.replaceChildren()
@@ -270,10 +270,9 @@ describe('reportMemory with the report standing below a form', () => {
         document.body.appendChild(host)
 
         // The reader's place, taken after the first visit's own mount. The
-        // report is gone before leaving, so the pane number is saved as it
-        // stands, and a return without a report puts it back unchanged —
-        // neither shifted by a distance that no longer has a report to
-        // measure from.
+        // report is gone before leaving, so the page shows none and the
+        // number saved is the pane's own; a return that likewise shows no
+        // report puts that same number back.
         const first = createRoot(host)
         act(() => first.render(<Page />))
         pane.scrollTop = 700
