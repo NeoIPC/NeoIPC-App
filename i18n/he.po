@@ -3,336 +3,189 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: i18next-conv\n"
-"POT-Creation-Date: 2026-12-26T09:53:29.334Z\n"
-"PO-Revision-Date: 2027-01-01 08:02+0000\n"
+"Report-Msgid-Bugs-To: NeoIPC-Support@charite.de\n"
+"POT-Creation-Date: 2027-01-01T11:51:43.791Z\n"
+"PO-Revision-Date: 2027-01-02 09:36+0000\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/neoipc/neoipc-app/he/>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && n % 10 == 0) ? 2 : 3));\n"
-"Report-Msgid-Bugs-To: NeoIPC-Support@charite.de\n"
-
-msgid "Upload"
-msgstr "העלאה"
-
-msgid "Action failed"
-msgstr "הפעולה נכשלה"
-
-msgid "The file has been uploaded."
-msgstr "הקובץ הועלה."
-
-msgid "Display name"
-msgstr "שם לתצוגה"
-
-msgid "Optional; blank uses a timestamp-based default."
-msgstr "רשות; אם השדה ריק, שם ברירת המחדל מבוסס על חותמת זמן."
-
-msgid "Choose file"
-msgstr "בחירת קובץ"
-
-msgid "Failed to load list"
-msgstr "טעינת הרשימה נכשלה"
-
-msgid "The entry has been deleted."
-msgstr "הפריט נמחק."
-
-msgid "No items."
-msgstr "אין פריטים."
-
-msgid "ID"
-msgstr "מזהה"
-
-msgid "Size"
-msgstr "גודל"
-
-msgid "Uploaded"
-msgstr "מועד ההעלאה"
-
-msgid "Actions"
-msgstr "פעולות"
-
-msgid "Delete"
-msgstr "מחיקה"
-
-msgid "..."
-msgstr "..."
-
-msgid "Current file"
-msgstr "הקובץ הנוכחי"
-
-msgid "Failed to load"
-msgstr "הטעינה נכשלה"
-
-msgid "The file has been removed."
-msgstr "הקובץ הוסר."
-
-msgid "No {{singular}} uploaded."
-msgstr "לא בוצעה העלאה של {{singular}}."
-
-msgid "uploaded {{when}}"
-msgstr "מועד ההעלאה: {{when}}"
-
-msgid "Remove"
-msgstr "הסרה"
-
-msgid "Replace"
-msgstr "החלפה"
-
-msgid "Reference data"
-msgstr "נתוני ייחוס"
-
-msgid "reference dataset"
-msgstr "מערך נתוני ייחוס"
-
-msgid "Reference datasets"
-msgstr "מערכי נתוני ייחוס"
-
-msgid "Operator-facing label that appears in the picker on the Reference Report form."
-msgstr "השם שיוצג למשתמשים ברשימת הבחירה בטופס של דוח הייחוס."
-
-msgid "Reporting period"
-msgstr "תקופת הדיווח"
-
-msgid "Countries"
-msgstr "מדינות"
 
 msgid "(any)"
 msgstr "(ללא הגבלה)"
 
-msgid "Validation exceptions"
-msgstr "חריגים מכללי התיקוף"
+msgid "(backend default)"
+msgstr "(ברירת המחדל של השרת)"
 
-msgid "validation exception file"
-msgstr "קובץ חריגים מכללי התיקוף"
+msgid "(none)"
+msgstr "(ללא)"
 
-msgid "Validation exception files"
-msgstr "קובצי חריגים מכללי התיקוף"
+msgid "(this app's language if available, otherwise English)"
+msgstr "(שפת היישום הזה אם זמינה, אחרת אנגלית)"
+
+msgid "..."
+msgstr "..."
 
 msgid "A label for administrators. The reports apply the stored list without showing its name."
 msgstr "שם לשימושם של מנהלי המערכת. הדוחות מחילים את הרשימה השמורה בלי להציג את שמה."
 
-msgid "The validation exception list was not stored —"
-msgstr "רשימת החריגים מכללי התיקוף לא נשמרה –"
-
-msgid "The validation exception list was not stored, because it is not valid."
-msgstr "רשימת החריגים מכללי התיקוף לא נשמרה, כי היא אינה תקינה."
-
-msgid "Your DHIS2 session has ended. Reload the page to sign in again."
-msgstr "החיבור ל-DHIS2 הסתיים. יש לטעון את הדף מחדש כדי להתחבר שוב."
-
-msgid "Select at least one department."
-msgstr "יש לבחור לפחות מחלקה אחת."
-
-msgid "Choose a data file to upload."
-msgstr "יש לבחור קובץ נתונים להעלאה."
-
-msgid "The selected confidence-interval option is not valid."
-msgstr "האפשרות שנבחרה לרווחי הסמך אינה תקינה."
-
-msgid "The selected benchmark dataset is no longer available — choose another."
-msgstr "מערך הנתונים שנבחר להשוואה כבר אינו זמין – יש לבחור מערך אחר."
-
-msgid "The selected report language is not available."
-msgstr "שפת הדוח שנבחרה אינה זמינה."
+msgid "A preset fills the content options below. Choose \"Custom\" to edit each one yourself."
+msgstr "התבנית קובעת את אפשרויות התוכן שלהלן. כדי לערוך כל אחת מהן בנפרד, יש לבחור באפשרות ”מותאמת אישית”."
 
 msgid "A saved reference dataset and live-fetch filters cannot be combined — clear one of them."
 msgstr "אי אפשר לשלב מערך נתוני ייחוס שמור עם מסננים לשליפת נתונים עדכניים – יש לבטל אחד מהם."
 
-msgid "The uploaded data file already determines the department, so a department cannot be chosen as well."
-msgstr "קובץ הנתונים שהועלה כבר קובע את המחלקה, ולכן אי אפשר לבחור מחלקה בנוסף."
-
-msgid "One of the values contains characters that are not allowed."
-msgstr "אחד הערכים מכיל תווים אסורים."
-
 msgid "A validation rule you selected is no longer available. Reload the page to see the current rules."
 msgstr "אחד מכללי התיקוף שנבחרו כבר אינו זמין. יש לטעון את הדף מחדש כדי לראות את הכללים הנוכחיים."
 
-msgid "The uploaded file is not a valid reference dataset."
-msgstr "הקובץ שהועלה אינו מערך נתוני ייחוס תקין."
+msgid "Action failed"
+msgstr "הפעולה נכשלה"
 
-msgid "The uploaded file type is not supported."
-msgstr "סוג הקובץ שהועלה אינו נתמך."
+msgid "Actions"
+msgstr "פעולות"
 
-msgid "The requested item no longer exists."
-msgstr "הפריט המבוקש כבר אינו קיים."
+msgid "Add an appendix of unused validation exceptions"
+msgstr "הוספת נספח ובו החריגים שלא נעשה בהם שימוש מתוך רשימת החריגים מכללי התיקוף"
 
-msgid "You do not have permission to perform this action."
-msgstr "אין הרשאה לבצע פעולה זו."
-
-msgid "The request was not valid."
-msgstr "הבקשה לא הייתה תקינה."
-
-msgid "Something went wrong while generating the report. Please try again."
-msgstr "אירעה שגיאה בהפקת הדוח. יש לנסות שוב."
-
-msgid "The report is not available in the requested format or language."
-msgstr "הדוח אינו זמין בפורמט המבוקש או בשפה המבוקשת."
-
-msgid "The request could not be completed."
-msgstr "לא היה אפשר להשלים את הבקשה."
-
-msgid "Select at least one validation rule."
-msgstr "יש לבחור לפחות כלל תיקוף אחד."
-
-msgid "Please select a data file before submitting."
-msgstr "יש לבחור קובץ נתונים לפני הפקת הדוח."
-
-msgid "Failed to load NeoIPC app data"
-msgstr "טעינת הנתונים של יישום NeoIPC נכשלה"
-
-msgid "Unknown error"
-msgstr "שגיאה לא ידועה"
-
-msgid "All"
-msgstr "הכול"
-
-msgid "Rate"
-msgstr "לשיעור בלבד"
-
-msgid "None"
-msgstr "ללא"
-
-msgid "Data validation summary table"
-msgstr "סיכום תיקוף הנתונים (טבלה)"
-
-msgid "Birth weight figure"
-msgstr "משקל לידה (תרשים)"
-
-msgid "Gestational age figure"
-msgstr "גיל היריון (תרשים)"
-
-msgid "Incidence density table"
-msgstr "צפיפות היארעות (טבלה)"
-
-msgid "Device-associated incidence density table"
-msgstr "צפיפות ההיארעות של זיהומים הקשורים במכשור רפואי (טבלה)"
+msgid "Advanced (admins only)"
+msgstr "מתקדם (למנהלי מערכת בלבד)"
 
 msgid "Agent per infection rate table"
 msgstr "שיעור מחוללי הזיהום ל-100 זיהומים (טבלה)"
 
-msgid "Infectious agent detection rate table"
-msgstr "שיעור הזיהומים שבהם נמצא מחולל זיהום (טבלה)"
+msgid "All"
+msgstr "הכול"
 
-msgid "Risk density rate table"
-msgstr "צפיפות החשיפה לגורמי סיכון ולגורמים מגינים (טבלה)"
+msgid "All countries"
+msgstr "כל המדינות"
 
-msgid "Antibiotic utilization table"
-msgstr "שימוש באנטיביוטיקה (טבלה)"
+msgid "All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data."
+msgstr "כל המחלקות שבתחום ההרשאות הן מחלקות דמה, שאינן נכללות בדוחות. יש לבקש ממנהל מערכת לכלול נתוני דמה."
 
-msgid "Surgical procedure rate table"
-msgstr "שיעור הפעולות הניתוחיות (טבלה)"
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under Advanced to select them."
+msgstr "כל המחלקות שבתחום ההרשאות הן מחלקות דמה. כדי לבחור בהן, יש לסמן תחת ”מתקדם” את האפשרות ”הכללת נתוני דמה”."
 
-msgid "Resistant pathogen infection rate table"
-msgstr "שיעור הזיהומים עם מחולל זיהום עמיד (טבלה)"
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
+msgstr "כל המחלקות שבתחום ההרשאות הן מחלקות דמה. כדי לבחור בהן, יש לסמן תחת ”אפשרויות נוספות” את האפשרות ”הכללת נתוני דמה”."
 
-msgid "Organism resistance rate table"
-msgstr "שיעורי עמידות לפי מחולל זיהום (טבלה)"
+msgid "All periods"
+msgstr "כל התקופות"
+
+msgid "An uploaded file already is this data."
+msgstr "קובץ שהועלה כבר מכיל בדיוק את הנתונים האלה."
 
 msgid "Antibiotic resistance test rate table"
 msgstr "שיעור הביצוע של בדיקות עמידות לאנטיביוטיקה (טבלה)"
 
-msgid "Secondary BSI rate table"
-msgstr "שיעור הזיהומים עם BSI משני (טבלה)"
+msgid "Antibiotic utilization table"
+msgstr "שימוש באנטיביוטיקה (טבלה)"
 
-msgid "From"
-msgstr "החל מ-"
+msgid "Any"
+msgstr "ללא הגבלה"
 
-msgid "To"
-msgstr "עד"
+msgid "Apply"
+msgstr "החלת המסנן"
 
-msgid "These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports."
-msgstr "אי אפשר לבחור את היחידות הארגוניות האלה, כי לא הוגדר להן `code` במטא-נתונים של DHIS2. יש לבקש מהאחראים על המטא-נתונים של NeoIPC להוסיף קוד, כדי שיהיה אפשר לכלול אותן בדוחות."
-
-msgid "Failed to load organisation units —"
-msgstr "טעינת היחידות הארגוניות נכשלה –"
-
-msgid "Clear"
-msgstr "ניקוי הבחירה"
-
-msgid "Search"
-msgstr "חיפוש"
-
-msgid "No match"
-msgstr "אין תוצאות מתאימות"
-
-msgid "Patient population filters"
-msgstr "מסננים לאוכלוסיית המטופלים"
-
-msgid "Birth weight (g)"
-msgstr "משקל לידה (g)"
-
-msgid "Gestational age (weeks)"
-msgstr "גיל היריון (שבועות)"
-
-msgid "Include non-core patients"
-msgstr "הכללת מטופלים מחוץ לקוהורט הליבה"
-
-msgid "Benchmark dataset"
-msgstr "מערך נתונים להשוואה"
-
-msgid "Reference dataset to compare against"
-msgstr "מערך נתוני ייחוס להשוואה"
-
-msgid "Automatic — best match for these settings"
-msgstr "אוטומטי – ההתאמה הטובה ביותר להגדרות אלה"
-
-msgid "Choose a dataset manually"
-msgstr "בחירה ידנית של מערך נתונים"
-
-msgid "None — show only your data"
-msgstr "ללא – הצגת נתוני המחלקות שנבחרו בלבד"
-
-msgid "No benchmark"
-msgstr "ללא השוואה"
-
-msgid "No benchmark selected"
-msgstr "לא נבחר מערך נתונים להשוואה"
+msgid "Apply the validation exceptions"
+msgstr "החלת החריגים מכללי התיקוף"
 
 msgid "Approximate match"
 msgstr "התאמה מקורבת"
 
-msgid "No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override."
-msgstr "אין מערך נתונים שתואם במדויק את הקוהורט ואת המדינה; נבחר המערך הזמין הקרוב ביותר. כדי לבחור מערך אחר, יש לעבור לאפשרות ”בחירה ידנית של מערך נתונים”."
+msgid "Automatic — best match for these settings"
+msgstr "אוטומטי – ההתאמה הטובה ביותר להגדרות אלה"
 
-msgid "No reference datasets"
-msgstr "אין מערכי נתוני ייחוס"
-
-msgid "No saved reference datasets are available yet."
-msgstr "עדיין אין מערכי נתוני ייחוס שמורים."
-
-msgid "Confidence intervals"
-msgstr "רווחי סמך"
+msgid "BW {{range}}"
+msgstr "משקל לידה ⁦{{range}}⁩"
 
 msgid "Backend default if unset."
 msgstr "ללא בחירה תחול ברירת המחדל של השרת."
 
-msgid "(backend default)"
-msgstr "(ברירת המחדל של השרת)"
+msgid "Benchmark"
+msgstr "השוואה לנתוני ייחוס"
 
-msgid "Include introduction texts"
-msgstr "הכללת טקסטי מבוא"
+msgid "Benchmark dataset"
+msgstr "מערך נתונים להשוואה"
 
-msgid "Include methods texts"
-msgstr "הכללת טקסטים על השיטות"
+msgid "Birth weight"
+msgstr "משקל לידה"
 
-msgid "Report language"
-msgstr "שפת הדוח"
+msgid "Birth weight (g)"
+msgstr "משקל לידה (g)"
 
-msgid "Leave blank to use your DHIS2 interface language if the report is available in it, and English otherwise."
-msgstr "אם השדה יישאר ריק, הדוח יופק בשפת הממשק של DHIS2 בתנאי שהוא זמין בה, ואחרת באנגלית."
+msgid "Birth weight figure"
+msgstr "משקל לידה (תרשים)"
 
-msgid "(interface language if available, otherwise English)"
-msgstr "(שפת הממשק אם זמינה, אחרת אנגלית)"
+msgid "Choose a data file to upload."
+msgstr "יש לבחור קובץ נתונים להעלאה."
 
-msgid "Upload partner data file (JSON)"
-msgstr "העלאת קובץ עם נתוני השותף (JSON)"
+msgid "Choose a dataset manually"
+msgstr "בחירה ידנית של מערך נתונים"
 
-msgid "Output format"
-msgstr "פורמט הפלט"
+msgid "Choose file"
+msgstr "בחירת קובץ"
 
-msgid "View as HTML"
-msgstr "הצגה כ-HTML"
+msgid "Clear"
+msgstr "ניקוי הבחירה"
+
+msgid "Clear all"
+msgstr "ביטול כל הבחירות"
+
+msgid "Cohort"
+msgstr "קוהורט"
+
+msgid "Confidence intervals"
+msgstr "רווחי סמך"
+
+msgid "Content"
+msgstr "תוכן"
+
+msgid "Content preset"
+msgstr "תבנית תוכן"
+
+msgid "Countries"
+msgstr "מדינות"
+
+msgid "Country"
+msgstr "מדינה"
+
+msgid "Current file"
+msgstr "הקובץ הנוכחי"
+
+msgid "Custom"
+msgstr "מותאמת אישית"
+
+msgid "Data source"
+msgstr "מקור הנתונים"
+
+msgid "Data validation summary table"
+msgstr "סיכום תיקוף הנתונים (טבלה)"
+
+msgid "Default"
+msgstr "ברירת מחדל"
+
+msgid "Default patient filter"
+msgstr "מסנן ברירת המחדל למטופלים"
+
+msgid "Delete"
+msgstr "מחיקה"
+
+msgid "Department"
+msgstr "מחלקה"
+
+msgid "Departments"
+msgstr "מחלקות"
+
+msgid "Device-associated incidence density table"
+msgstr "צפיפות ההיארעות של זיהומים הקשורים במכשור רפואי (טבלה)"
+
+msgid "Disabled — a saved dataset is selected above."
+msgstr "המסננים מושבתים – למעלה נבחר מערך נתונים שמור."
+
+msgid "Display name"
+msgstr "שם לתצוגה"
 
 msgid "Download as PDF"
 msgstr "הורדה כ-PDF"
@@ -340,107 +193,359 @@ msgstr "הורדה כ-PDF"
 msgid "Download report data as JSON"
 msgstr "הורדת נתוני הדוח כ-JSON"
 
-msgid "Data source"
-msgstr "מקור הנתונים"
+msgid "Failed to load"
+msgstr "הטעינה נכשלה"
 
-msgid "Online — pull current DHIS2 data"
-msgstr "מקוון – שליפת נתונים עדכניים מ-DHIS2"
+msgid "Failed to load NeoIPC app data"
+msgstr "טעינת הנתונים של יישום NeoIPC נכשלה"
 
-msgid "An uploaded file already is this data."
-msgstr "קובץ שהועלה כבר מכיל בדיוק את הנתונים האלה."
+msgid "Failed to load list"
+msgstr "טעינת הרשימה נכשלה"
 
-msgid "Departments"
-msgstr "מחלקות"
+msgid "Failed to load organisation units —"
+msgstr "טעינת היחידות הארגוניות נכשלה –"
 
-msgid "No selectable departments"
-msgstr "אין מחלקות שאפשר לבחור"
-
-msgid "All departments in your scope are test units. Turn on \"Include test data\" under Advanced to select them."
-msgstr "כל המחלקות שבתחום ההרשאות הן מחלקות דמה. כדי לבחור בהן, יש לסמן תחת ”מתקדם” את האפשרות ”הכללת נתוני דמה”."
-
-msgid "All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data."
-msgstr "כל המחלקות שבתחום ההרשאות הן מחלקות דמה, שאינן נכללות בדוחות. יש לבקש ממנהל מערכת לכלול נתוני דמה."
-
-msgid "Department"
-msgstr "מחלקה"
-
-msgid "More options"
-msgstr "אפשרויות נוספות"
-
-msgid "Benchmark"
-msgstr "השוואה לנתוני ייחוס"
-
-msgid "Content"
-msgstr "תוכן"
-
-msgid "Language"
-msgstr "שפה"
-
-msgid "Advanced (admins only)"
-msgstr "מתקדם (למנהלי מערכת בלבד)"
-
-msgid "Include test data"
-msgstr "הכללת נתוני דמה"
-
-msgid "Include outlier interpretation"
-msgstr "הכללת פרשנות לערכים בולטים"
-
-msgid "Please correct the highlighted fields"
-msgstr "יש לתקן את השדות המסומנים"
-
-msgid "Generate"
-msgstr "הפקת הדוח"
-
-msgid "Default"
-msgstr "ברירת מחדל"
-
-msgid "Minimal"
-msgstr "מצומצמת"
+msgid "From"
+msgstr "החל מ-"
 
 msgid "Full"
 msgstr "מלאה"
 
-msgid "Custom"
-msgstr "מותאמת אישית"
+msgid "GA {{range}}"
+msgstr "גיל היריון ⁦{{range}}⁩"
 
-msgid "Content preset"
-msgstr "תבנית תוכן"
-
-msgid "A preset fills the content options below. Choose \"Custom\" to edit each one yourself."
-msgstr "התבנית קובעת את אפשרויות התוכן שלהלן. כדי לערוך כל אחת מהן בנפרד, יש לבחור באפשרות ”מותאמת אישית”."
-
-msgid "The content presets could not be loaded; each content option below can be set by hand."
-msgstr "טעינת תבניות התוכן נכשלה; אפשר להגדיר ידנית כל אחת מאפשרויות התוכן שלהלן."
-
-msgid "Period"
-msgstr "תקופה"
-
-msgid "Birth weight"
-msgstr "משקל לידה"
-
-msgid "g"
-msgstr "g"
-
-msgid "Any"
-msgstr "ללא הגבלה"
+msgid "Generate"
+msgstr "הפקת הדוח"
 
 msgid "Gestational age"
 msgstr "גיל היריון"
 
-msgid "w"
-msgstr "שבועות"
+msgid "Gestational age (weeks)"
+msgstr "גיל היריון (שבועות)"
 
-msgid "Cohort"
-msgstr "קוהורט"
+msgid "Gestational age figure"
+msgstr "גיל היריון (תרשים)"
 
-msgid "from {{from}}"
-msgstr "החל מ-{{from}}"
+msgid "ID"
+msgstr "מזהה"
 
-msgid "until {{to}}"
-msgstr "עד {{to}}"
+msgid "Incidence density table"
+msgstr "צפיפות היארעות (טבלה)"
 
-msgid "All periods"
-msgstr "כל התקופות"
+msgid "Include introduction texts"
+msgstr "הכללת טקסטי מבוא"
+
+msgid "Include methods texts"
+msgstr "הכללת טקסטים על השיטות"
+
+msgid "Include non-core patients"
+msgstr "הכללת מטופלים מחוץ לקוהורט הליבה"
+
+msgid "Include outlier interpretation"
+msgstr "הכללת פרשנות לערכים בולטים"
+
+msgid "Include test data"
+msgstr "הכללת נתוני דמה"
+
+msgid "Infectious agent detection rate table"
+msgstr "שיעור הזיהומים שבהם נמצא מחולל זיהום (טבלה)"
+
+msgid "Language"
+msgstr "שפה"
+
+msgid "Leave blank to use this app's language if the report is available in it, and English otherwise."
+msgstr "אם השדה יישאר ריק, הדוח יופק בשפת היישום הזה בתנאי שהוא זמין בה, ואחרת באנגלית."
+
+msgid "Leave empty to validate every department you can see."
+msgstr "כדי לתקף את הנתונים של כל המחלקות שבתחום ההרשאות, יש להשאיר את השדה ריק."
+
+msgid "Live-fetch filters (admins only)"
+msgstr "מסננים לשליפת נתונים עדכניים (למנהלי מערכת בלבד)"
+
+msgid "Loading the validation rules"
+msgstr "כללי התיקוף נטענים"
+
+msgid "Minimal"
+msgstr "מצומצמת"
+
+msgid "More options"
+msgstr "אפשרויות נוספות"
+
+msgid "No NeoIPC access"
+msgstr "אין גישה ל-NeoIPC"
+
+msgid "No benchmark"
+msgstr "ללא השוואה"
+
+msgid "No benchmark selected"
+msgstr "לא נבחר מערך נתונים להשוואה"
+
+msgid "No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override."
+msgstr "אין מערך נתונים שתואם במדויק את הקוהורט ואת המדינה; נבחר המערך הזמין הקרוב ביותר. כדי לבחור מערך אחר, יש לעבור לאפשרות ”בחירה ידנית של מערך נתונים”."
+
+msgid "No department is selected now, so the report covers all of them."
+msgstr "כרגע לא נבחרה אף מחלקה, ולכן הדוח כולל את כל המחלקות."
+
+msgid "No items."
+msgstr "אין פריטים."
+
+msgid "No longer selected, because no longer available: {{departments}}"
+msgstr "מחלקות שהוסרו מהבחירה, כי אינן זמינות עוד: {{departments}}"
+
+msgid "No longer selected, because test data are not included: {{departments}}"
+msgstr "מחלקות שהוסרו מהבחירה, כי נתוני דמה אינם נכללים: {{departments}}"
+
+msgid "No match"
+msgstr "אין תוצאות מתאימות"
+
+msgid "No reference datasets"
+msgstr "אין מערכי נתוני ייחוס"
+
+msgid "No saved reference datasets are available yet."
+msgstr "עדיין אין מערכי נתוני ייחוס שמורים."
+
+msgid "No selectable departments"
+msgstr "אין מחלקות שאפשר לבחור"
+
+msgid "No {{singular}} uploaded."
+msgstr "לא בוצעה העלאה של {{singular}}."
+
+msgid "None"
+msgstr "ללא"
+
+msgid "None — show only your data"
+msgstr "ללא – הצגת נתוני המחלקות שנבחרו בלבד"
+
+msgid "One of the values contains characters that are not allowed."
+msgstr "אחד הערכים מכיל תווים אסורים."
+
+msgid "Online — pull current DHIS2 data"
+msgstr "מקוון – שליפת נתונים עדכניים מ-DHIS2"
+
+msgid "Open navigation menu"
+msgstr "פתיחת תפריט הניווט"
+
+msgid "Operator-facing label that appears in the picker on the Reference Report form."
+msgstr "השם שיוצג למשתמשים ברשימת הבחירה בטופס של דוח הייחוס."
+
+msgid "Optional; blank uses a timestamp-based default."
+msgstr "רשות; אם השדה ריק, שם ברירת המחדל מבוסס על חותמת זמן."
+
+msgid "Organism resistance rate table"
+msgstr "שיעורי עמידות לפי מחולל זיהום (טבלה)"
+
+msgid "Output format"
+msgstr "פורמט הפלט"
+
+msgid "Partner Report"
+msgstr "דוח השותף"
+
+msgid "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
+msgstr "הקישורים לרשומות המטופלים בדוח מובילים אל {{address}} – כתובת ה-DHIS2 שממנה שירות הדוחות קורא נתונים – כי לא הוגדרה כתובת ציבורית של DHIS2."
+
+msgid "Patient links in the report point to {{address}}."
+msgstr "הכתובת {{address}} היא היעד של הקישורים לרשומות המטופלים בדוח."
+
+msgid "Patient population filters"
+msgstr "מסננים לאוכלוסיית המטופלים"
+
+msgid "Period"
+msgstr "תקופה"
+
+msgid "Pick a pre-computed reference dataset to render."
+msgstr "יש לבחור מערך נתוני ייחוס שחושב מראש, שממנו יופק הדוח."
+
+msgid "Please correct the highlighted fields"
+msgstr "יש לתקן את השדות המסומנים"
+
+msgid "Please select a data file before submitting."
+msgstr "יש לבחור קובץ נתונים לפני הפקת הדוח."
+
+msgid "Rate"
+msgstr "לשיעור בלבד"
+
+msgid "Reference Report"
+msgstr "דוח הייחוס"
+
+msgid "Reference data"
+msgstr "נתוני ייחוס"
+
+msgid "Reference dataset"
+msgstr "מערך נתוני ייחוס"
+
+msgid "Reference dataset to compare against"
+msgstr "מערך נתוני ייחוס להשוואה"
+
+msgid "Reference datasets"
+msgstr "מערכי נתוני ייחוס"
+
+msgid "Remove"
+msgstr "הסרה"
+
+msgid "Rendering report…"
+msgstr "הדוח בהפקה…"
+
+msgid "Replace"
+msgstr "החלפה"
+
+msgid "Report language"
+msgstr "שפת הדוח"
+
+msgid "Report rendering failed"
+msgstr "הפקת הדוח נכשלה"
+
+msgid "Reporting period"
+msgstr "תקופת הדיווח"
+
+msgid "Resistant pathogen infection rate table"
+msgstr "שיעור הזיהומים עם מחולל זיהום עמיד (טבלה)"
+
+msgid "Risk density rate table"
+msgstr "צפיפות החשיפה לגורמי סיכון ולגורמים מגינים (טבלה)"
+
+msgid "Rule {{id}}"
+msgstr "כלל {{id}}"
+
+msgid "Search"
+msgstr "חיפוש"
+
+msgid "Secondary BSI rate table"
+msgstr "שיעור הזיהומים עם BSI משני (טבלה)"
+
+msgid "Select all"
+msgstr "בחירת הכול"
+
+msgid "Select at least one department."
+msgstr "יש לבחור לפחות מחלקה אחת."
+
+msgid "Select at least one validation rule."
+msgstr "יש לבחור לפחות כלל תיקוף אחד."
+
+msgid "Size"
+msgstr "גודל"
+
+msgid "Skip"
+msgstr "ללא המסנן"
+
+msgid "Something went wrong while generating the report. Please try again."
+msgstr "אירעה שגיאה בהפקת הדוח. יש לנסות שוב."
+
+msgid "Surgical procedure rate table"
+msgstr "שיעור הפעולות הניתוחיות (טבלה)"
+
+msgid "The \"from\" value must not exceed the \"to\" value."
+msgstr "הערך בשדה ”החל מ-” לא יכול להיות גדול מהערך בשדה ”עד”."
+
+msgid "The address the patient links point to could not be loaded."
+msgstr "טעינת הכתובת שאליה מובילים הקישורים לרשומות המטופלים נכשלה."
+
+msgid "The content presets could not be loaded; each content option below can be set by hand."
+msgstr "טעינת תבניות התוכן נכשלה; אפשר להגדיר ידנית כל אחת מאפשרויות התוכן שלהלן."
+
+msgid "The download has started."
+msgstr "ההורדה החלה."
+
+msgid "The entry has been deleted."
+msgstr "הפריט נמחק."
+
+msgid "The file has been removed."
+msgstr "הקובץ הוסר."
+
+msgid "The file has been uploaded."
+msgstr "הקובץ הועלה."
+
+msgid "The report applies every rule."
+msgstr "הדוח מחיל את כל הכללים."
+
+msgid "The report is not available in the requested format or language."
+msgstr "הדוח אינו זמין בפורמט המבוקש או בשפה המבוקשת."
+
+msgid "The report is ready."
+msgstr "הדוח מוכן."
+
+msgid "The request could not be completed."
+msgstr "לא היה אפשר להשלים את הבקשה."
+
+msgid "The request was not valid."
+msgstr "הבקשה לא הייתה תקינה."
+
+msgid "The requested item no longer exists."
+msgstr "הפריט המבוקש כבר אינו קיים."
+
+msgid "The rule list could not be loaded"
+msgstr "טעינת רשימת הכללים נכשלה"
+
+msgid "The selected benchmark dataset is no longer available — choose another."
+msgstr "מערך הנתונים שנבחר להשוואה כבר אינו זמין – יש לבחור מערך אחר."
+
+msgid "The selected confidence-interval option is not valid."
+msgstr "האפשרות שנבחרה לרווחי הסמך אינה תקינה."
+
+msgid "The selected report language is not available."
+msgstr "שפת הדוח שנבחרה אינה זמינה."
+
+msgid "The start date must not be after the end date."
+msgstr "תאריך ההתחלה לא יכול להיות מאוחר מתאריך הסיום."
+
+msgid "The uploaded data file already determines the department, so a department cannot be chosen as well."
+msgstr "קובץ הנתונים שהועלה כבר קובע את המחלקה, ולכן אי אפשר לבחור מחלקה בנוסף."
+
+msgid "The uploaded file is not a valid reference dataset."
+msgstr "הקובץ שהועלה אינו מערך נתוני ייחוס תקין."
+
+msgid "The uploaded file type is not supported."
+msgstr "סוג הקובץ שהועלה אינו נתמך."
+
+msgid "The validation exception list was not stored —"
+msgstr "רשימת החריגים מכללי התיקוף לא נשמרה –"
+
+msgid "The validation exception list was not stored, because it is not valid."
+msgstr "רשימת החריגים מכללי התיקוף לא נשמרה, כי היא אינה תקינה."
+
+msgid "These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports."
+msgstr "אי אפשר לבחור את היחידות הארגוניות האלה, כי לא הוגדר להן `code` במטא-נתונים של DHIS2. יש לבקש מהאחראים על המטא-נתונים של NeoIPC להוסיף קוד, כדי שיהיה אפשר לכלול אותן בדוחות."
+
+msgid "To"
+msgstr "עד"
+
+msgid "Unknown error"
+msgstr "שגיאה לא ידועה"
+
+msgid "Upload"
+msgstr "העלאה"
+
+msgid "Upload partner data file (JSON)"
+msgstr "העלאת קובץ עם נתוני השותף (JSON)"
+
+msgid "Uploaded"
+msgstr "מועד ההעלאה"
+
+msgid "Used when no saved reference dataset is selected."
+msgstr "המסננים חלים כאשר לא נבחר מערך נתוני ייחוס שמור."
+
+msgid "Validation Report"
+msgstr "דוח התיקוף"
+
+msgid "Validation exception files"
+msgstr "קובצי חריגים מכללי התיקוף"
+
+msgid "Validation exceptions"
+msgstr "חריגים מכללי התיקוף"
+
+msgid "Validation rules"
+msgstr "כללי תיקוף"
+
+msgid "View as HTML"
+msgstr "הצגה כ-HTML"
+
+msgid "You do not have permission to perform this action."
+msgstr "אין הרשאה לבצע פעולה זו."
+
+msgid "Your DHIS2 session has ended. Reload the page to sign in again."
+msgstr "החיבור ל-DHIS2 הסתיים. יש לטעון את הדף מחדש כדי להתחבר שוב."
+
+msgid "Your account has no organisation unit assigned, so there is nothing to choose from. Please ask the NeoIPC Surveillance support team to assign one."
+msgstr "לא הוקצתה לחשבון שלך אף יחידה ארגונית, ולכן אין במה לבחור. יש לבקש מצוות התמיכה של NeoIPC Surveillance להקצות יחידה."
 
 msgid "all patients"
 msgstr "כל המטופלים"
@@ -448,136 +553,46 @@ msgstr "כל המטופלים"
 msgid "core only"
 msgstr "קוהורט הליבה בלבד"
 
+msgid "elapsed {{seconds}}s"
+msgstr "שניות שחלפו: {{seconds}}"
+
+msgid "from {{from}}"
+msgstr "החל מ-{{from}}"
+
+msgid "g"
+msgstr "g"
+
 msgid "incl. test units"
 msgstr "כולל מחלקות דמה"
 
 msgid "no test units"
 msgstr "ללא מחלקות דמה"
 
-msgid "BW {{range}}"
-msgstr "משקל לידה ⁦{{range}}⁩"
-
-msgid "GA {{range}}"
-msgstr "גיל היריון ⁦{{range}}⁩"
-
-msgid "All countries"
-msgstr "כל המדינות"
-
-msgid "Country"
-msgstr "מדינה"
-
-msgid "Reference dataset"
+msgid "reference dataset"
 msgstr "מערך נתוני ייחוס"
 
-msgid "(none)"
-msgstr "(ללא)"
+msgid "until {{to}}"
+msgstr "עד {{to}}"
 
-msgid "Pick a pre-computed reference dataset to render."
-msgstr "יש לבחור מערך נתוני ייחוס שחושב מראש, שממנו יופק הדוח."
+msgid "uploaded {{when}}"
+msgstr "מועד ההעלאה: {{when}}"
 
-msgid "Live-fetch filters (admins only)"
-msgstr "מסננים לשליפת נתונים עדכניים (למנהלי מערכת בלבד)"
+msgid "validation exception file"
+msgstr "קובץ חריגים מכללי התיקוף"
 
-msgid "Disabled — a saved dataset is selected above."
-msgstr "המסננים מושבתים – למעלה נבחר מערך נתונים שמור."
+msgid "w"
+msgstr "שבועות"
 
-msgid "Used when no saved reference dataset is selected."
-msgstr "המסננים חלים כאשר לא נבחר מערך נתוני ייחוס שמור."
-
-msgid "Default patient filter"
-msgstr "מסנן ברירת המחדל למטופלים"
-
-msgid "Apply"
-msgstr "החלת המסנן"
-
-msgid "Skip"
-msgstr "ללא המסנן"
-
-msgid "The \"from\" value must not exceed the \"to\" value."
-msgstr "הערך בשדה ”החל מ-” לא יכול להיות גדול מהערך בשדה ”עד”."
-
-msgid "The start date must not be after the end date."
-msgstr "תאריך ההתחלה לא יכול להיות מאוחר מתאריך הסיום."
-
-msgid "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
-msgstr "כל המחלקות שבתחום ההרשאות הן מחלקות דמה. כדי לבחור בהן, יש לסמן תחת ”אפשרויות נוספות” את האפשרות ”הכללת נתוני דמה”."
-
-msgid "Leave empty to validate every department you can see."
-msgstr "כדי לתקף את הנתונים של כל המחלקות שבתחום ההרשאות, יש להשאיר את השדה ריק."
-
-msgid "Validation rules"
-msgstr "כללי תיקוף"
-
-msgid "The rule list could not be loaded"
-msgstr "טעינת רשימת הכללים נכשלה"
-
-msgid "The report applies every rule."
-msgstr "הדוח מחיל את כל הכללים."
-
-msgid "Loading the validation rules"
-msgstr "כללי התיקוף נטענים"
-
-msgid "Select all"
-msgstr "בחירת הכול"
-
-msgid "Clear all"
-msgstr "ביטול כל הבחירות"
-
-msgid "Rule {{id}}"
-msgstr "כלל {{id}}"
-
-msgid "Apply the validation exceptions"
-msgstr "החלת החריגים מכללי התיקוף"
-
-msgid "Add an appendix of unused validation exceptions"
-msgstr "הוספת נספח ובו החריגים שלא נעשה בהם שימוש מתוך רשימת החריגים מכללי התיקוף"
-
-msgid "The address the patient links point to could not be loaded."
-msgstr "טעינת הכתובת שאליה מובילים הקישורים לרשומות המטופלים נכשלה."
-
-msgid "Patient links in the report point to {{address}}."
-msgstr "הכתובת {{address}} היא היעד של הקישורים לרשומות המטופלים בדוח."
-
-msgid "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
-msgstr "הקישורים לרשומות המטופלים בדוח מובילים אל {{address}} – כתובת ה-DHIS2 שממנה שירות הדוחות קורא נתונים – כי לא הוגדרה כתובת ציבורית של DHIS2."
-
-msgid "Partner Report"
-msgstr "דוח השותף"
-
-msgid "Reference Report"
-msgstr "דוח הייחוס"
-
-msgid "Validation Report"
-msgstr "דוח התיקוף"
-
-msgid "Rendering report…"
-msgstr "הדוח בהפקה…"
-
-msgid "The report is ready."
-msgstr "הדוח מוכן."
-
-msgid "The download has started."
-msgstr "ההורדה החלה."
-
-msgid "Report rendering failed"
-msgstr "הפקת הדוח נכשלה"
-
-msgid "elapsed {{seconds}}s"
-msgstr "שניות שחלפו: {{seconds}}"
-
-msgid "No NeoIPC access"
-msgstr "אין גישה ל-NeoIPC"
-
-msgid "Open navigation menu"
-msgstr "פתיחת תפריט הניווט"
-
-msgctxt "Application title"
-msgid "__MANIFEST_APP_TITLE"
-msgstr "NeoIPC"
+msgid "{{number}} organisation unit(s) missing a code and not selectable"
+msgstr "יחידות ארגוניות ללא קוד, שאי אפשר לבחור בהן: {{number}}"
 
 msgctxt "Application description"
 msgid "__MANIFEST_APP_DESCRIPTION"
 msgstr "הפקת דוחות NeoIPC ופעולות ניהול"
+
+msgctxt "Application title"
+msgid "__MANIFEST_APP_TITLE"
+msgstr "NeoIPC"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Partner Report"
@@ -588,12 +603,12 @@ msgid "__MANIFEST_SHORTCUT_Reference Report"
 msgstr "דוח הייחוס"
 
 msgctxt "Title for shortcut used by command palette"
-msgid "__MANIFEST_SHORTCUT_Validation Report"
-msgstr "דוח התיקוף"
-
-msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Reference data"
 msgstr "נתוני ייחוס"
+
+msgctxt "Title for shortcut used by command palette"
+msgid "__MANIFEST_SHORTCUT_Validation Report"
+msgstr "דוח התיקוף"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Validation exceptions"

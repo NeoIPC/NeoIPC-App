@@ -2,12 +2,12 @@
 # Copyright (C) Charité – Universitätsmedizin Berlin
 # This file is distributed under the MIT license
 #
-# Brar Piening <brar@users.noreply.hosted.weblate.org>, 2026.
+# Brar Piening <brar@users.noreply.hosted.weblate.org>, 2026, 2027.
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: NeoIPC-Support@charite.de\n"
-"POT-Creation-Date: 2026-12-26T09:53:29.334Z\n"
-"PO-Revision-Date: 2026-12-29 14:54+0000\n"
+"POT-Creation-Date: 2027-01-01T11:51:43.791Z\n"
+"PO-Revision-Date: 2027-01-02 09:36+0000\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/neoipc/neoipc-app/et/>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
@@ -15,326 +15,179 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-msgid "Upload"
-msgstr "Laadi üles"
-
-msgid "Action failed"
-msgstr "Toiming ebaõnnestus"
-
-msgid "The file has been uploaded."
-msgstr "Fail on üles laaditud."
-
-msgid "Display name"
-msgstr "Kuvatav nimi"
-
-msgid "Optional; blank uses a timestamp-based default."
-msgstr "Valikuline; tühjaks jätmisel antakse nimi ajatempli järgi."
-
-msgid "Choose file"
-msgstr "Vali fail"
-
-msgid "Failed to load list"
-msgstr "Loendi laadimine ebaõnnestus"
-
-msgid "The entry has been deleted."
-msgstr "Kirje on kustutatud."
-
-msgid "No items."
-msgstr "Kirjeid ei ole."
-
-msgid "ID"
-msgstr "ID"
-
-msgid "Size"
-msgstr "Suurus"
-
-msgid "Uploaded"
-msgstr "Üles laaditud"
-
-msgid "Actions"
-msgstr "Toimingud"
-
-msgid "Delete"
-msgstr "Kustuta"
-
-msgid "..."
-msgstr "..."
-
-msgid "Current file"
-msgstr "Praegune fail"
-
-msgid "Failed to load"
-msgstr "Laadimine ebaõnnestus"
-
-msgid "The file has been removed."
-msgstr "Fail on eemaldatud."
-
-msgid "No {{singular}} uploaded."
-msgstr "Üles laadimata: {{singular}}."
-
-msgid "uploaded {{when}}"
-msgstr "üles laaditud {{when}}"
-
-msgid "Remove"
-msgstr "Eemalda"
-
-msgid "Replace"
-msgstr "Asenda"
-
-msgid "Reference data"
-msgstr "Võrdlusandmed"
-
-msgid "reference dataset"
-msgstr "võrdlusandmestik"
-
-msgid "Reference datasets"
-msgstr "Võrdlusandmestikud"
-
-msgid "Operator-facing label that appears in the picker on the Reference Report form."
-msgstr "Selle nime all on andmestik võrdlusaruande vormi valikuloendis."
-
-msgid "Reporting period"
-msgstr "Aruandeperiood"
-
-msgid "Countries"
-msgstr "Riigid"
-
 msgid "(any)"
 msgstr "(kõik)"
-
-msgid "Validation exceptions"
-msgstr "Valideerimiserandid"
-
-msgid "validation exception file"
-msgstr "valideerimiserandite fail"
-
-msgid "Validation exception files"
-msgstr "Valideerimiserandite failid"
-
-msgid "A label for administrators. The reports apply the stored list without showing its name."
-msgstr "Nimetus administraatoritele. Aruannetes rakendatakse salvestatud loendit, kuid selle nime ei näidata."
-
-msgid "The validation exception list was not stored —"
-msgstr "Valideerimiserandite loendit ei salvestatud –"
-
-msgid "The validation exception list was not stored, because it is not valid."
-msgstr "Valideerimiserandite loendit ei salvestatud, sest see on vigane."
-
-msgid "Your DHIS2 session has ended. Reload the page to sign in again."
-msgstr "Teie DHIS2 seanss on lõppenud. Uuesti sisselogimiseks laadige leht uuesti."
-
-msgid "Select at least one department."
-msgstr "Valige vähemalt üks osakond."
-
-msgid "Choose a data file to upload."
-msgstr "Valige üleslaaditav andmefail."
-
-msgid "The selected confidence-interval option is not valid."
-msgstr "Usaldusvahemike jaoks tehtud valik on vigane."
-
-msgid "The selected benchmark dataset is no longer available — choose another."
-msgstr "Võrdlusaluseks valitud andmestik ei ole enam saadaval – valige teine."
-
-msgid "The selected report language is not available."
-msgstr "Valitud aruandekeel ei ole saadaval."
-
-msgid "A saved reference dataset and live-fetch filters cannot be combined — clear one of them."
-msgstr "Salvestatud võrdlusandmestikku ja ajakohaste andmete filtreid ei saa korraga kasutada – eemaldage üks neist."
-
-msgid "The uploaded data file already determines the department, so a department cannot be chosen as well."
-msgstr "Üleslaaditud andmefail määrab osakonna juba ära, seega ei saa osakonda eraldi valida."
-
-msgid "One of the values contains characters that are not allowed."
-msgstr "Üks väärtustest sisaldab lubamatuid märke."
-
-msgid "A validation rule you selected is no longer available. Reload the page to see the current rules."
-msgstr "Üks teie valitud valideerimisreegel ei ole enam saadaval. Kehtivate reeglite nägemiseks laadige leht uuesti."
-
-msgid "The uploaded file is not a valid reference dataset."
-msgstr "Üleslaaditud fail ei ole kehtiv võrdlusandmestik."
-
-msgid "The uploaded file type is not supported."
-msgstr "Üleslaaditud faili tüüpi ei toetata."
-
-msgid "The requested item no longer exists."
-msgstr "Soovitud kirjet ei ole enam olemas."
-
-msgid "You do not have permission to perform this action."
-msgstr "Teil ei ole selle toimingu tegemiseks õigust."
-
-msgid "The request was not valid."
-msgstr "Päring oli vigane."
-
-msgid "Something went wrong while generating the report. Please try again."
-msgstr "Aruande koostamisel tekkis viga. Proovige uuesti."
-
-msgid "The report is not available in the requested format or language."
-msgstr "Aruanne ei ole soovitud vormingus või keeles saadaval."
-
-msgid "The request could not be completed."
-msgstr "Päringut ei õnnestunud täita."
-
-msgid "Select at least one validation rule."
-msgstr "Valige vähemalt üks valideerimisreegel."
-
-msgid "Please select a data file before submitting."
-msgstr "Enne saatmist valige andmefail."
-
-msgid "Failed to load NeoIPC app data"
-msgstr "NeoIPC rakenduse andmete laadimine ebaõnnestus"
-
-msgid "Unknown error"
-msgstr "Tundmatu viga"
-
-msgid "All"
-msgstr "Kõik"
-
-msgid "Rate"
-msgstr "Ainult sagedusnäitajad"
-
-msgid "None"
-msgstr "Mitte ühtegi"
-
-msgid "Data validation summary table"
-msgstr "Andmete valideerimise kokkuvõte (tabel)"
-
-msgid "Birth weight figure"
-msgstr "Sünnikaal (joonis)"
-
-msgid "Gestational age figure"
-msgstr "Gestatsioonivanus (joonis)"
-
-msgid "Incidence density table"
-msgstr "Esinemistihedus (tabel)"
-
-msgid "Device-associated incidence density table"
-msgstr "Seadmega seotud infektsioonide esinemistihedus (tabel)"
-
-msgid "Agent per infection rate table"
-msgstr "Haigustekitajate arv infektsioonide kohta (tabel)"
-
-msgid "Infectious agent detection rate table"
-msgstr "Haigustekitajate tuvastamise sagedus (tabel)"
-
-msgid "Risk density rate table"
-msgstr "Riskitegurite tihedus (tabel)"
-
-msgid "Antibiotic utilization table"
-msgstr "Antibiootikumide kasutamine (tabel)"
-
-msgid "Surgical procedure rate table"
-msgstr "Operatsioonide sagedus (tabel)"
-
-msgid "Resistant pathogen infection rate table"
-msgstr "Resistentsete haigustekitajate põhjustatud infektsioonide esinemissagedus (tabel)"
-
-msgid "Organism resistance rate table"
-msgstr "Mikroorganismide resistentsuse määr (tabel)"
-
-msgid "Antibiotic resistance test rate table"
-msgstr "Antibiootikumiresistentsuse testimise määr (tabel)"
-
-msgid "Secondary BSI rate table"
-msgstr "Sekundaarse BSI esinemissagedus (tabel)"
-
-msgid "From"
-msgstr "Alates"
-
-msgid "To"
-msgstr "Kuni"
-
-msgid "These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports."
-msgstr "Neid organisatsiooniüksusi ei saa valida, sest neile ei ole DHIS2 metaandmetes määratud välja `code`. Paluge NeoIPC metaandmete haldajatel kood lisada, et need üksused saaks aruannetesse kaasata."
-
-msgid "Failed to load organisation units —"
-msgstr "Organisatsiooniüksuste laadimine ebaõnnestus –"
-
-msgid "Clear"
-msgstr "Tühjenda valik"
-
-msgid "Search"
-msgstr "Otsi"
-
-msgid "No match"
-msgstr "Vasteid ei leitud"
-
-msgid "Patient population filters"
-msgstr "Patsientide valiku filtrid"
-
-msgid "Birth weight (g)"
-msgstr "Sünnikaal (g)"
-
-msgid "Gestational age (weeks)"
-msgstr "Gestatsioonivanus (nädalates)"
-
-msgid "Include non-core patients"
-msgstr "Kaasa põhimoodulisse mittekuuluvad patsiendid"
-
-msgid "Benchmark dataset"
-msgstr "Võrdlusaluse andmestik"
-
-msgid "Reference dataset to compare against"
-msgstr "Võrdlusandmestik, millega andmeid võrreldakse"
-
-msgid "Automatic — best match for these settings"
-msgstr "Automaatne – nende seadetega kõige paremini sobiv andmestik"
-
-msgid "Choose a dataset manually"
-msgstr "Vali andmestik käsitsi"
-
-msgid "None — show only your data"
-msgstr "Puudub – näita ainult teie andmeid"
-
-msgid "No benchmark"
-msgstr "Võrdlusalus puudub"
-
-msgid "No benchmark selected"
-msgstr "Võrdlusalust ei ole valitud"
-
-msgid "Approximate match"
-msgstr "Ligikaudne vaste"
-
-msgid "No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override."
-msgstr "Ükski andmestik ei vastanud täpselt teie kohordile ja riigile, seetõttu valiti lähim saadaolev. Muu andmestiku kasutamiseks tehke valik „Vali andmestik käsitsi“."
-
-msgid "No reference datasets"
-msgstr "Võrdlusandmestikke ei ole"
-
-msgid "No saved reference datasets are available yet."
-msgstr "Salvestatud võrdlusandmestikke veel ei ole."
-
-msgid "Confidence intervals"
-msgstr "Usaldusvahemikud"
-
-msgid "Backend default if unset."
-msgstr "Kui valik on tegemata, kehtib serveri vaikeseade."
 
 msgid "(backend default)"
 msgstr "(serveri vaikeseade)"
 
-msgid "Include introduction texts"
-msgstr "Lisa sissejuhatavad tekstid"
+msgid "(none)"
+msgstr "(puudub)"
 
-msgid "Include methods texts"
-msgstr "Lisa meetodeid kirjeldavad tekstid"
+msgid "(this app's language if available, otherwise English)"
+msgstr "(selle rakenduse keel, kui see on saadaval, muidu inglise keel)"
 
-msgid "Report language"
-msgstr "Aruande keel"
+msgid "..."
+msgstr "..."
 
-msgid "Leave blank to use your DHIS2 interface language if the report is available in it, and English otherwise."
-msgstr "Kui jätate välja tühjaks, koostatakse aruanne teie DHIS2 kasutajaliidese keeles, kui see on aruande jaoks saadaval, muul juhul inglise keeles."
+msgid "A label for administrators. The reports apply the stored list without showing its name."
+msgstr "Nimetus administraatoritele. Aruannetes rakendatakse salvestatud loendit, kuid selle nime ei näidata."
 
-msgid "(interface language if available, otherwise English)"
-msgstr "(kasutajaliidese keel, kui see on saadaval, muidu inglise keel)"
+msgid "A preset fills the content options below. Choose \"Custom\" to edit each one yourself."
+msgstr "Eelseadistus täidab allolevad sisuvalikud. Kui soovite iga valiku ise määrata, valige „Kohandatud“."
 
-msgid "Upload partner data file (JSON)"
-msgstr "Laadi üles partneri andmefail (JSON)"
+msgid "A saved reference dataset and live-fetch filters cannot be combined — clear one of them."
+msgstr "Salvestatud võrdlusandmestikku ja ajakohaste andmete filtreid ei saa korraga kasutada – eemaldage üks neist."
 
-msgid "Output format"
-msgstr "Väljundvorming"
+msgid "A validation rule you selected is no longer available. Reload the page to see the current rules."
+msgstr "Üks teie valitud valideerimisreegel ei ole enam saadaval. Kehtivate reeglite nägemiseks laadige leht uuesti."
 
-msgid "View as HTML"
-msgstr "Vaata HTML-ina"
+msgid "Action failed"
+msgstr "Toiming ebaõnnestus"
+
+msgid "Actions"
+msgstr "Toimingud"
+
+msgid "Add an appendix of unused validation exceptions"
+msgstr "Lisa aruande lõppu kasutamata valideerimiserandite loend"
+
+msgid "Advanced (admins only)"
+msgstr "Täpsemad valikud (ainult administraatoritele)"
+
+msgid "Agent per infection rate table"
+msgstr "Haigustekitajate arv infektsioonide kohta (tabel)"
+
+msgid "All"
+msgstr "Kõik"
+
+msgid "All countries"
+msgstr "Kõik riigid"
+
+msgid "All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data."
+msgstr "Kõik osakonnad, millele teil on juurdepääs, on testüksused, mida aruannetesse ei kaasata. Paluge administraatoril testandmed kaasata."
+
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under Advanced to select them."
+msgstr "Kõik osakonnad, millele teil on juurdepääs, on testüksused. Nende valimiseks lülitage jaotises „Täpsemad valikud“ sisse valik „Kaasa testandmed“."
+
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
+msgstr "Kõik osakonnad, millele teil on juurdepääs, on testüksused. Nende valimiseks lülitage jaotises „Rohkem valikuid“ sisse valik „Kaasa testandmed“."
+
+msgid "All periods"
+msgstr "Kõik perioodid"
+
+msgid "An uploaded file already is this data."
+msgstr "Üleslaaditud fail sisaldab juba neidsamu andmeid."
+
+msgid "Antibiotic resistance test rate table"
+msgstr "Antibiootikumiresistentsuse testimise määr (tabel)"
+
+msgid "Antibiotic utilization table"
+msgstr "Antibiootikumide kasutamine (tabel)"
+
+msgid "Any"
+msgstr "Piiranguta"
+
+msgid "Apply"
+msgstr "Rakenda"
+
+msgid "Apply the validation exceptions"
+msgstr "Rakenda valideerimiserandeid"
+
+msgid "Approximate match"
+msgstr "Ligikaudne vaste"
+
+msgid "Automatic — best match for these settings"
+msgstr "Automaatne – nende seadetega kõige paremini sobiv andmestik"
+
+msgid "BW {{range}}"
+msgstr "sünnikaal {{range}}"
+
+msgid "Backend default if unset."
+msgstr "Kui valik on tegemata, kehtib serveri vaikeseade."
+
+msgid "Benchmark"
+msgstr "Võrdlusalus"
+
+msgid "Benchmark dataset"
+msgstr "Võrdlusaluse andmestik"
+
+msgid "Birth weight"
+msgstr "Sünnikaal"
+
+msgid "Birth weight (g)"
+msgstr "Sünnikaal (g)"
+
+msgid "Birth weight figure"
+msgstr "Sünnikaal (joonis)"
+
+msgid "Choose a data file to upload."
+msgstr "Valige üleslaaditav andmefail."
+
+msgid "Choose a dataset manually"
+msgstr "Vali andmestik käsitsi"
+
+msgid "Choose file"
+msgstr "Vali fail"
+
+msgid "Clear"
+msgstr "Tühjenda valik"
+
+msgid "Clear all"
+msgstr "Tühista kõik valikud"
+
+msgid "Cohort"
+msgstr "Kohort"
+
+msgid "Confidence intervals"
+msgstr "Usaldusvahemikud"
+
+msgid "Content"
+msgstr "Sisu"
+
+msgid "Content preset"
+msgstr "Sisu eelseadistus"
+
+msgid "Countries"
+msgstr "Riigid"
+
+msgid "Country"
+msgstr "Riik"
+
+msgid "Current file"
+msgstr "Praegune fail"
+
+msgid "Custom"
+msgstr "Kohandatud"
+
+msgid "Data source"
+msgstr "Andmeallikas"
+
+msgid "Data validation summary table"
+msgstr "Andmete valideerimise kokkuvõte (tabel)"
+
+msgid "Default"
+msgstr "Vaikimisi"
+
+msgid "Default patient filter"
+msgstr "Patsientide vaikefilter"
+
+msgid "Delete"
+msgstr "Kustuta"
+
+msgid "Department"
+msgstr "Osakond"
+
+msgid "Departments"
+msgstr "Osakonnad"
+
+msgid "Device-associated incidence density table"
+msgstr "Seadmega seotud infektsioonide esinemistihedus (tabel)"
+
+msgid "Disabled — a saved dataset is selected above."
+msgstr "Välja lülitatud – ülal on valitud salvestatud andmestik."
+
+msgid "Display name"
+msgstr "Kuvatav nimi"
 
 msgid "Download as PDF"
 msgstr "Laadi alla PDF-ina"
@@ -342,107 +195,359 @@ msgstr "Laadi alla PDF-ina"
 msgid "Download report data as JSON"
 msgstr "Laadi aruande andmed alla JSON-ina"
 
-msgid "Data source"
-msgstr "Andmeallikas"
+msgid "Failed to load"
+msgstr "Laadimine ebaõnnestus"
 
-msgid "Online — pull current DHIS2 data"
-msgstr "Otse DHIS2-st – kasuta praeguseid andmeid"
+msgid "Failed to load NeoIPC app data"
+msgstr "NeoIPC rakenduse andmete laadimine ebaõnnestus"
 
-msgid "An uploaded file already is this data."
-msgstr "Üleslaaditud fail sisaldab juba neidsamu andmeid."
+msgid "Failed to load list"
+msgstr "Loendi laadimine ebaõnnestus"
 
-msgid "Departments"
-msgstr "Osakonnad"
+msgid "Failed to load organisation units —"
+msgstr "Organisatsiooniüksuste laadimine ebaõnnestus –"
 
-msgid "No selectable departments"
-msgstr "Valitavaid osakondi ei ole"
-
-msgid "All departments in your scope are test units. Turn on \"Include test data\" under Advanced to select them."
-msgstr "Kõik osakonnad, millele teil on juurdepääs, on testüksused. Nende valimiseks lülitage jaotises „Täpsemad valikud“ sisse valik „Kaasa testandmed“."
-
-msgid "All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data."
-msgstr "Kõik osakonnad, millele teil on juurdepääs, on testüksused, mida aruannetesse ei kaasata. Paluge administraatoril testandmed kaasata."
-
-msgid "Department"
-msgstr "Osakond"
-
-msgid "More options"
-msgstr "Rohkem valikuid"
-
-msgid "Benchmark"
-msgstr "Võrdlusalus"
-
-msgid "Content"
-msgstr "Sisu"
-
-msgid "Language"
-msgstr "Keel"
-
-msgid "Advanced (admins only)"
-msgstr "Täpsemad valikud (ainult administraatoritele)"
-
-msgid "Include test data"
-msgstr "Kaasa testandmed"
-
-msgid "Include outlier interpretation"
-msgstr "Lisa erandlike väärtuste tõlgendus"
-
-msgid "Please correct the highlighted fields"
-msgstr "Parandage esiletõstetud väljad"
-
-msgid "Generate"
-msgstr "Koosta"
-
-msgid "Default"
-msgstr "Vaikimisi"
-
-msgid "Minimal"
-msgstr "Minimaalne"
+msgid "From"
+msgstr "Alates"
 
 msgid "Full"
 msgstr "Täielik"
 
-msgid "Custom"
-msgstr "Kohandatud"
+msgid "GA {{range}}"
+msgstr "gestatsioonivanus {{range}}"
 
-msgid "Content preset"
-msgstr "Sisu eelseadistus"
-
-msgid "A preset fills the content options below. Choose \"Custom\" to edit each one yourself."
-msgstr "Eelseadistus täidab allolevad sisuvalikud. Kui soovite iga valiku ise määrata, valige „Kohandatud“."
-
-msgid "The content presets could not be loaded; each content option below can be set by hand."
-msgstr "Sisu eelseadistusi ei õnnestunud laadida; kõiki allolevaid sisuvalikuid saab määrata käsitsi."
-
-msgid "Period"
-msgstr "Periood"
-
-msgid "Birth weight"
-msgstr "Sünnikaal"
-
-msgid "g"
-msgstr "g"
-
-msgid "Any"
-msgstr "Piiranguta"
+msgid "Generate"
+msgstr "Koosta"
 
 msgid "Gestational age"
 msgstr "Gestatsioonivanus"
 
-msgid "w"
-msgstr "näd"
+msgid "Gestational age (weeks)"
+msgstr "Gestatsioonivanus (nädalates)"
 
-msgid "Cohort"
-msgstr "Kohort"
+msgid "Gestational age figure"
+msgstr "Gestatsioonivanus (joonis)"
 
-msgid "from {{from}}"
-msgstr "alates {{from}}"
+msgid "ID"
+msgstr "ID"
 
-msgid "until {{to}}"
-msgstr "kuni {{to}}"
+msgid "Incidence density table"
+msgstr "Esinemistihedus (tabel)"
 
-msgid "All periods"
-msgstr "Kõik perioodid"
+msgid "Include introduction texts"
+msgstr "Lisa sissejuhatavad tekstid"
+
+msgid "Include methods texts"
+msgstr "Lisa meetodeid kirjeldavad tekstid"
+
+msgid "Include non-core patients"
+msgstr "Kaasa põhimoodulisse mittekuuluvad patsiendid"
+
+msgid "Include outlier interpretation"
+msgstr "Lisa erandlike väärtuste tõlgendus"
+
+msgid "Include test data"
+msgstr "Kaasa testandmed"
+
+msgid "Infectious agent detection rate table"
+msgstr "Haigustekitajate tuvastamise sagedus (tabel)"
+
+msgid "Language"
+msgstr "Keel"
+
+msgid "Leave blank to use this app's language if the report is available in it, and English otherwise."
+msgstr "Kui jätate välja tühjaks, koostatakse aruanne selle rakenduse keeles, kui see on aruande jaoks saadaval, muul juhul inglise keeles."
+
+msgid "Leave empty to validate every department you can see."
+msgstr "Kõigi teile nähtavate osakondade valideerimiseks jätke väli tühjaks."
+
+msgid "Live-fetch filters (admins only)"
+msgstr "Ajakohaste andmete filtrid (ainult administraatoritele)"
+
+msgid "Loading the validation rules"
+msgstr "Valideerimisreegleid laaditakse"
+
+msgid "Minimal"
+msgstr "Minimaalne"
+
+msgid "More options"
+msgstr "Rohkem valikuid"
+
+msgid "No NeoIPC access"
+msgstr "Juurdepääs NeoIPC-le puudub"
+
+msgid "No benchmark"
+msgstr "Võrdlusalus puudub"
+
+msgid "No benchmark selected"
+msgstr "Võrdlusalust ei ole valitud"
+
+msgid "No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override."
+msgstr "Ükski andmestik ei vastanud täpselt teie kohordile ja riigile, seetõttu valiti lähim saadaolev. Muu andmestiku kasutamiseks tehke valik „Vali andmestik käsitsi“."
+
+msgid "No department is selected now, so the report covers all of them."
+msgstr "Praegu ei ole ühtegi osakonda valitud, seega hõlmab aruanne kõiki osakondi."
+
+msgid "No items."
+msgstr "Kirjeid ei ole."
+
+msgid "No longer selected, because no longer available: {{departments}}"
+msgstr "Ei ole enam valitud, sest ei ole enam saadaval: {{departments}}"
+
+msgid "No longer selected, because test data are not included: {{departments}}"
+msgstr "Ei ole enam valitud, sest testandmeid ei kaasata: {{departments}}"
+
+msgid "No match"
+msgstr "Vasteid ei leitud"
+
+msgid "No reference datasets"
+msgstr "Võrdlusandmestikke ei ole"
+
+msgid "No saved reference datasets are available yet."
+msgstr "Salvestatud võrdlusandmestikke veel ei ole."
+
+msgid "No selectable departments"
+msgstr "Valitavaid osakondi ei ole"
+
+msgid "No {{singular}} uploaded."
+msgstr "Üles laadimata: {{singular}}."
+
+msgid "None"
+msgstr "Mitte ühtegi"
+
+msgid "None — show only your data"
+msgstr "Puudub – näita ainult teie andmeid"
+
+msgid "One of the values contains characters that are not allowed."
+msgstr "Üks väärtustest sisaldab lubamatuid märke."
+
+msgid "Online — pull current DHIS2 data"
+msgstr "Otse DHIS2-st – kasuta praeguseid andmeid"
+
+msgid "Open navigation menu"
+msgstr "Ava navigeerimismenüü"
+
+msgid "Operator-facing label that appears in the picker on the Reference Report form."
+msgstr "Selle nime all on andmestik võrdlusaruande vormi valikuloendis."
+
+msgid "Optional; blank uses a timestamp-based default."
+msgstr "Valikuline; tühjaks jätmisel antakse nimi ajatempli järgi."
+
+msgid "Organism resistance rate table"
+msgstr "Mikroorganismide resistentsuse määr (tabel)"
+
+msgid "Output format"
+msgstr "Väljundvorming"
+
+msgid "Partner Report"
+msgstr "Partneriaruanne"
+
+msgid "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
+msgstr "Aruande patsiendilingid viitavad aadressile {{address}}. Sellelt DHIS2 aadressilt loeb aruandlusteenus andmeid; seda kasutatakse, sest avalikku DHIS2 aadressi ei ole seadistatud."
+
+msgid "Patient links in the report point to {{address}}."
+msgstr "Aruande patsiendilingid viitavad aadressile {{address}}."
+
+msgid "Patient population filters"
+msgstr "Patsientide valiku filtrid"
+
+msgid "Period"
+msgstr "Periood"
+
+msgid "Pick a pre-computed reference dataset to render."
+msgstr "Valige eelnevalt arvutatud võrdlusandmestik, mille põhjal aruanne koostada."
+
+msgid "Please correct the highlighted fields"
+msgstr "Parandage esiletõstetud väljad"
+
+msgid "Please select a data file before submitting."
+msgstr "Enne saatmist valige andmefail."
+
+msgid "Rate"
+msgstr "Ainult sagedusnäitajad"
+
+msgid "Reference Report"
+msgstr "Võrdlusaruanne"
+
+msgid "Reference data"
+msgstr "Võrdlusandmed"
+
+msgid "Reference dataset"
+msgstr "Võrdlusandmestik"
+
+msgid "Reference dataset to compare against"
+msgstr "Võrdlusandmestik, millega andmeid võrreldakse"
+
+msgid "Reference datasets"
+msgstr "Võrdlusandmestikud"
+
+msgid "Remove"
+msgstr "Eemalda"
+
+msgid "Rendering report…"
+msgstr "Aruannet koostatakse…"
+
+msgid "Replace"
+msgstr "Asenda"
+
+msgid "Report language"
+msgstr "Aruande keel"
+
+msgid "Report rendering failed"
+msgstr "Aruande koostamine ebaõnnestus"
+
+msgid "Reporting period"
+msgstr "Aruandeperiood"
+
+msgid "Resistant pathogen infection rate table"
+msgstr "Resistentsete haigustekitajate põhjustatud infektsioonide esinemissagedus (tabel)"
+
+msgid "Risk density rate table"
+msgstr "Riskitegurite tihedus (tabel)"
+
+msgid "Rule {{id}}"
+msgstr "Reegel {{id}}"
+
+msgid "Search"
+msgstr "Otsi"
+
+msgid "Secondary BSI rate table"
+msgstr "Sekundaarse BSI esinemissagedus (tabel)"
+
+msgid "Select all"
+msgstr "Vali kõik"
+
+msgid "Select at least one department."
+msgstr "Valige vähemalt üks osakond."
+
+msgid "Select at least one validation rule."
+msgstr "Valige vähemalt üks valideerimisreegel."
+
+msgid "Size"
+msgstr "Suurus"
+
+msgid "Skip"
+msgstr "Ära rakenda"
+
+msgid "Something went wrong while generating the report. Please try again."
+msgstr "Aruande koostamisel tekkis viga. Proovige uuesti."
+
+msgid "Surgical procedure rate table"
+msgstr "Operatsioonide sagedus (tabel)"
+
+msgid "The \"from\" value must not exceed the \"to\" value."
+msgstr "Välja „Alates“ väärtus ei tohi olla suurem kui välja „Kuni“ väärtus."
+
+msgid "The address the patient links point to could not be loaded."
+msgstr "Aadressi, millele patsiendilingid viitavad, ei õnnestunud laadida."
+
+msgid "The content presets could not be loaded; each content option below can be set by hand."
+msgstr "Sisu eelseadistusi ei õnnestunud laadida; kõiki allolevaid sisuvalikuid saab määrata käsitsi."
+
+msgid "The download has started."
+msgstr "Allalaadimine on alanud."
+
+msgid "The entry has been deleted."
+msgstr "Kirje on kustutatud."
+
+msgid "The file has been removed."
+msgstr "Fail on eemaldatud."
+
+msgid "The file has been uploaded."
+msgstr "Fail on üles laaditud."
+
+msgid "The report applies every rule."
+msgstr "Aruandes rakendatakse kõiki reegleid."
+
+msgid "The report is not available in the requested format or language."
+msgstr "Aruanne ei ole soovitud vormingus või keeles saadaval."
+
+msgid "The report is ready."
+msgstr "Aruanne on valmis."
+
+msgid "The request could not be completed."
+msgstr "Päringut ei õnnestunud täita."
+
+msgid "The request was not valid."
+msgstr "Päring oli vigane."
+
+msgid "The requested item no longer exists."
+msgstr "Soovitud kirjet ei ole enam olemas."
+
+msgid "The rule list could not be loaded"
+msgstr "Reeglite loendit ei õnnestunud laadida"
+
+msgid "The selected benchmark dataset is no longer available — choose another."
+msgstr "Võrdlusaluseks valitud andmestik ei ole enam saadaval – valige teine."
+
+msgid "The selected confidence-interval option is not valid."
+msgstr "Usaldusvahemike jaoks tehtud valik on vigane."
+
+msgid "The selected report language is not available."
+msgstr "Valitud aruandekeel ei ole saadaval."
+
+msgid "The start date must not be after the end date."
+msgstr "Alguskuupäev ei tohi olla hilisem kui lõppkuupäev."
+
+msgid "The uploaded data file already determines the department, so a department cannot be chosen as well."
+msgstr "Üleslaaditud andmefail määrab osakonna juba ära, seega ei saa osakonda eraldi valida."
+
+msgid "The uploaded file is not a valid reference dataset."
+msgstr "Üleslaaditud fail ei ole kehtiv võrdlusandmestik."
+
+msgid "The uploaded file type is not supported."
+msgstr "Üleslaaditud faili tüüpi ei toetata."
+
+msgid "The validation exception list was not stored —"
+msgstr "Valideerimiserandite loendit ei salvestatud –"
+
+msgid "The validation exception list was not stored, because it is not valid."
+msgstr "Valideerimiserandite loendit ei salvestatud, sest see on vigane."
+
+msgid "These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports."
+msgstr "Neid organisatsiooniüksusi ei saa valida, sest neile ei ole DHIS2 metaandmetes määratud välja `code`. Paluge NeoIPC metaandmete haldajatel kood lisada, et need üksused saaks aruannetesse kaasata."
+
+msgid "To"
+msgstr "Kuni"
+
+msgid "Unknown error"
+msgstr "Tundmatu viga"
+
+msgid "Upload"
+msgstr "Laadi üles"
+
+msgid "Upload partner data file (JSON)"
+msgstr "Laadi üles partneri andmefail (JSON)"
+
+msgid "Uploaded"
+msgstr "Üles laaditud"
+
+msgid "Used when no saved reference dataset is selected."
+msgstr "Kasutatakse siis, kui salvestatud võrdlusandmestikku ei ole valitud."
+
+msgid "Validation Report"
+msgstr "Valideerimisaruanne"
+
+msgid "Validation exception files"
+msgstr "Valideerimiserandite failid"
+
+msgid "Validation exceptions"
+msgstr "Valideerimiserandid"
+
+msgid "Validation rules"
+msgstr "Valideerimisreeglid"
+
+msgid "View as HTML"
+msgstr "Vaata HTML-ina"
+
+msgid "You do not have permission to perform this action."
+msgstr "Teil ei ole selle toimingu tegemiseks õigust."
+
+msgid "Your DHIS2 session has ended. Reload the page to sign in again."
+msgstr "Teie DHIS2 seanss on lõppenud. Uuesti sisselogimiseks laadige leht uuesti."
+
+msgid "Your account has no organisation unit assigned, so there is nothing to choose from. Please ask the NeoIPC Surveillance support team to assign one."
+msgstr "Teie kontole ei ole määratud ühtegi organisatsiooniüksust, seega ei ole siin midagi valida. Paluge NeoIPC Surveillance’i tugimeeskonnal teile üksus määrata."
 
 msgid "all patients"
 msgstr "kõik patsiendid"
@@ -450,136 +555,46 @@ msgstr "kõik patsiendid"
 msgid "core only"
 msgstr "ainult põhimooduli patsiendid"
 
+msgid "elapsed {{seconds}}s"
+msgstr "möödunud {{seconds}} s"
+
+msgid "from {{from}}"
+msgstr "alates {{from}}"
+
+msgid "g"
+msgstr "g"
+
 msgid "incl. test units"
 msgstr "koos testüksustega"
 
 msgid "no test units"
 msgstr "testüksusteta"
 
-msgid "BW {{range}}"
-msgstr "sünnikaal {{range}}"
+msgid "reference dataset"
+msgstr "võrdlusandmestik"
 
-msgid "GA {{range}}"
-msgstr "gestatsioonivanus {{range}}"
+msgid "until {{to}}"
+msgstr "kuni {{to}}"
 
-msgid "All countries"
-msgstr "Kõik riigid"
+msgid "uploaded {{when}}"
+msgstr "üles laaditud {{when}}"
 
-msgid "Country"
-msgstr "Riik"
+msgid "validation exception file"
+msgstr "valideerimiserandite fail"
 
-msgid "Reference dataset"
-msgstr "Võrdlusandmestik"
+msgid "w"
+msgstr "näd"
 
-msgid "(none)"
-msgstr "(puudub)"
-
-msgid "Pick a pre-computed reference dataset to render."
-msgstr "Valige eelnevalt arvutatud võrdlusandmestik, mille põhjal aruanne koostada."
-
-msgid "Live-fetch filters (admins only)"
-msgstr "Ajakohaste andmete filtrid (ainult administraatoritele)"
-
-msgid "Disabled — a saved dataset is selected above."
-msgstr "Välja lülitatud – ülal on valitud salvestatud andmestik."
-
-msgid "Used when no saved reference dataset is selected."
-msgstr "Kasutatakse siis, kui salvestatud võrdlusandmestikku ei ole valitud."
-
-msgid "Default patient filter"
-msgstr "Patsientide vaikefilter"
-
-msgid "Apply"
-msgstr "Rakenda"
-
-msgid "Skip"
-msgstr "Ära rakenda"
-
-msgid "The \"from\" value must not exceed the \"to\" value."
-msgstr "Välja „Alates“ väärtus ei tohi olla suurem kui välja „Kuni“ väärtus."
-
-msgid "The start date must not be after the end date."
-msgstr "Alguskuupäev ei tohi olla hilisem kui lõppkuupäev."
-
-msgid "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
-msgstr "Kõik osakonnad, millele teil on juurdepääs, on testüksused. Nende valimiseks lülitage jaotises „Rohkem valikuid“ sisse valik „Kaasa testandmed“."
-
-msgid "Leave empty to validate every department you can see."
-msgstr "Kõigi teile nähtavate osakondade valideerimiseks jätke väli tühjaks."
-
-msgid "Validation rules"
-msgstr "Valideerimisreeglid"
-
-msgid "The rule list could not be loaded"
-msgstr "Reeglite loendit ei õnnestunud laadida"
-
-msgid "The report applies every rule."
-msgstr "Aruandes rakendatakse kõiki reegleid."
-
-msgid "Loading the validation rules"
-msgstr "Valideerimisreegleid laaditakse"
-
-msgid "Select all"
-msgstr "Vali kõik"
-
-msgid "Clear all"
-msgstr "Tühista kõik valikud"
-
-msgid "Rule {{id}}"
-msgstr "Reegel {{id}}"
-
-msgid "Apply the validation exceptions"
-msgstr "Rakenda valideerimiserandeid"
-
-msgid "Add an appendix of unused validation exceptions"
-msgstr "Lisa aruande lõppu kasutamata valideerimiserandite loend"
-
-msgid "The address the patient links point to could not be loaded."
-msgstr "Aadressi, millele patsiendilingid viitavad, ei õnnestunud laadida."
-
-msgid "Patient links in the report point to {{address}}."
-msgstr "Aruande patsiendilingid viitavad aadressile {{address}}."
-
-msgid "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
-msgstr "Aruande patsiendilingid viitavad aadressile {{address}}. Sellelt DHIS2 aadressilt loeb aruandlusteenus andmeid; seda kasutatakse, sest avalikku DHIS2 aadressi ei ole seadistatud."
-
-msgid "Partner Report"
-msgstr "Partneriaruanne"
-
-msgid "Reference Report"
-msgstr "Võrdlusaruanne"
-
-msgid "Validation Report"
-msgstr "Valideerimisaruanne"
-
-msgid "Rendering report…"
-msgstr "Aruannet koostatakse…"
-
-msgid "The report is ready."
-msgstr "Aruanne on valmis."
-
-msgid "The download has started."
-msgstr "Allalaadimine on alanud."
-
-msgid "Report rendering failed"
-msgstr "Aruande koostamine ebaõnnestus"
-
-msgid "elapsed {{seconds}}s"
-msgstr "möödunud {{seconds}} s"
-
-msgid "No NeoIPC access"
-msgstr "Juurdepääs NeoIPC-le puudub"
-
-msgid "Open navigation menu"
-msgstr "Ava navigeerimismenüü"
-
-msgctxt "Application title"
-msgid "__MANIFEST_APP_TITLE"
-msgstr "NeoIPC"
+msgid "{{number}} organisation unit(s) missing a code and not selectable"
+msgstr "Organisatsiooniüksused, millel puudub kood ja mida ei saa valida: {{number}}"
 
 msgctxt "Application description"
 msgid "__MANIFEST_APP_DESCRIPTION"
 msgstr "NeoIPC aruannete koostamine ja haldamine"
+
+msgctxt "Application title"
+msgid "__MANIFEST_APP_TITLE"
+msgstr "NeoIPC"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Partner Report"
@@ -590,12 +605,12 @@ msgid "__MANIFEST_SHORTCUT_Reference Report"
 msgstr "Võrdlusaruanne"
 
 msgctxt "Title for shortcut used by command palette"
-msgid "__MANIFEST_SHORTCUT_Validation Report"
-msgstr "Valideerimisaruanne"
-
-msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Reference data"
 msgstr "Võrdlusandmed"
+
+msgctxt "Title for shortcut used by command palette"
+msgid "__MANIFEST_SHORTCUT_Validation Report"
+msgstr "Valideerimisaruanne"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Validation exceptions"

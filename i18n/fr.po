@@ -2,12 +2,12 @@
 # Copyright (C) Charité – Universitätsmedizin Berlin
 # This file is distributed under the MIT license
 #
-# Brar Piening <brar@users.noreply.hosted.weblate.org>, 2026.
+# Brar Piening <brar@users.noreply.hosted.weblate.org>, 2026, 2027.
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: NeoIPC-Support@charite.de\n"
-"POT-Creation-Date: 2026-12-26T09:53:29.334Z\n"
-"PO-Revision-Date: 2026-12-29 14:54+0000\n"
+"POT-Creation-Date: 2027-01-01T11:51:43.791Z\n"
+"PO-Revision-Date: 2027-01-02 09:36+0000\n"
 "Language-Team: French <https://hosted.weblate.org/projects/neoipc/neoipc-app/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -15,326 +15,179 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 
-msgid "Upload"
-msgstr "Importer"
-
-msgid "Action failed"
-msgstr "Échec de l’opération"
-
-msgid "The file has been uploaded."
-msgstr "Le fichier a été importé."
-
-msgid "Display name"
-msgstr "Nom affiché"
-
-msgid "Optional; blank uses a timestamp-based default."
-msgstr "Facultatif ; si le champ est vide, un nom par défaut avec horodatage est attribué."
-
-msgid "Choose file"
-msgstr "Choisir un fichier"
-
-msgid "Failed to load list"
-msgstr "Impossible de charger la liste"
-
-msgid "The entry has been deleted."
-msgstr "L’entrée a été supprimée."
-
-msgid "No items."
-msgstr "Aucun élément."
-
-msgid "ID"
-msgstr "ID"
-
-msgid "Size"
-msgstr "Taille"
-
-msgid "Uploaded"
-msgstr "Importé le"
-
-msgid "Actions"
-msgstr "Actions"
-
-msgid "Delete"
-msgstr "Supprimer"
-
-msgid "..."
-msgstr "…"
-
-msgid "Current file"
-msgstr "Fichier actuel"
-
-msgid "Failed to load"
-msgstr "Échec du chargement"
-
-msgid "The file has been removed."
-msgstr "Le fichier a été retiré."
-
-msgid "No {{singular}} uploaded."
-msgstr "Aucun {{singular}} importé."
-
-msgid "uploaded {{when}}"
-msgstr "importé le {{when}}"
-
-msgid "Remove"
-msgstr "Retirer"
-
-msgid "Replace"
-msgstr "Remplacer"
-
-msgid "Reference data"
-msgstr "Données de référence"
-
-msgid "reference dataset"
-msgstr "jeu de données de référence"
-
-msgid "Reference datasets"
-msgstr "Jeux de données de référence"
-
-msgid "Operator-facing label that appears in the picker on the Reference Report form."
-msgstr "Nom sous lequel le jeu de données apparaît dans la liste de sélection du formulaire « Rapport de référence »."
-
-msgid "Reporting period"
-msgstr "Période couverte par le rapport"
-
-msgid "Countries"
-msgstr "Pays"
-
 msgid "(any)"
 msgstr "(tous)"
-
-msgid "Validation exceptions"
-msgstr "Exceptions de validation"
-
-msgid "validation exception file"
-msgstr "fichier d’exceptions de validation"
-
-msgid "Validation exception files"
-msgstr "Fichiers d’exceptions de validation"
-
-msgid "A label for administrators. The reports apply the stored list without showing its name."
-msgstr "Un nom destiné aux administrateurs. Les rapports appliquent la liste enregistrée sans afficher ce nom."
-
-msgid "The validation exception list was not stored —"
-msgstr "La liste des exceptions de validation n’a pas été enregistrée –"
-
-msgid "The validation exception list was not stored, because it is not valid."
-msgstr "La liste des exceptions de validation n’a pas été enregistrée, car elle n’est pas valide."
-
-msgid "Your DHIS2 session has ended. Reload the page to sign in again."
-msgstr "Votre session DHIS2 est terminée. Rechargez la page pour vous reconnecter."
-
-msgid "Select at least one department."
-msgstr "Sélectionnez au moins un service."
-
-msgid "Choose a data file to upload."
-msgstr "Choisissez un fichier de données à importer."
-
-msgid "The selected confidence-interval option is not valid."
-msgstr "L’option sélectionnée pour les intervalles de confiance n’est pas valide."
-
-msgid "The selected benchmark dataset is no longer available — choose another."
-msgstr "Le jeu de données de comparaison sélectionné n’est plus disponible – choisissez-en un autre."
-
-msgid "The selected report language is not available."
-msgstr "La langue sélectionnée pour le rapport n’est pas disponible."
-
-msgid "A saved reference dataset and live-fetch filters cannot be combined — clear one of them."
-msgstr "Un jeu de données de référence enregistré et les filtres pour les données actuelles ne peuvent pas être combinés – désélectionnez le jeu de données ou effacez les filtres."
-
-msgid "The uploaded data file already determines the department, so a department cannot be chosen as well."
-msgstr "Le fichier de données importé détermine déjà le service ; il n’est donc pas possible d’en choisir un en plus."
-
-msgid "One of the values contains characters that are not allowed."
-msgstr "L’une des valeurs contient des caractères non autorisés."
-
-msgid "A validation rule you selected is no longer available. Reload the page to see the current rules."
-msgstr "Une règle de validation que vous avez sélectionnée n’est plus disponible. Rechargez la page pour voir les règles actuelles."
-
-msgid "The uploaded file is not a valid reference dataset."
-msgstr "Le fichier importé n’est pas un jeu de données de référence valide."
-
-msgid "The uploaded file type is not supported."
-msgstr "Le type du fichier importé n’est pas pris en charge."
-
-msgid "The requested item no longer exists."
-msgstr "L’élément demandé n’existe plus."
-
-msgid "You do not have permission to perform this action."
-msgstr "Vous n’êtes pas autorisé à effectuer cette action."
-
-msgid "The request was not valid."
-msgstr "La demande n’était pas valide."
-
-msgid "Something went wrong while generating the report. Please try again."
-msgstr "Une erreur s’est produite lors de la création du rapport. Veuillez réessayer."
-
-msgid "The report is not available in the requested format or language."
-msgstr "Le rapport n’est pas disponible dans le format ou la langue demandés."
-
-msgid "The request could not be completed."
-msgstr "La demande n’a pas pu être traitée."
-
-msgid "Select at least one validation rule."
-msgstr "Sélectionnez au moins une règle de validation."
-
-msgid "Please select a data file before submitting."
-msgstr "Sélectionnez un fichier de données avant de lancer la création du rapport."
-
-msgid "Failed to load NeoIPC app data"
-msgstr "Impossible de charger les données de l’application NeoIPC"
-
-msgid "Unknown error"
-msgstr "Erreur inconnue"
-
-msgid "All"
-msgstr "Tous"
-
-msgid "Rate"
-msgstr "Taux uniquement"
-
-msgid "None"
-msgstr "Aucun"
-
-msgid "Data validation summary table"
-msgstr "Tableau récapitulatif de la validation des données"
-
-msgid "Birth weight figure"
-msgstr "Figure sur le poids de naissance"
-
-msgid "Gestational age figure"
-msgstr "Figure sur l’âge gestationnel"
-
-msgid "Incidence density table"
-msgstr "Tableau des densités d’incidence"
-
-msgid "Device-associated incidence density table"
-msgstr "Tableau des densités d’incidence des infections associées à un dispositif"
-
-msgid "Agent per infection rate table"
-msgstr "Tableau du nombre d’agents infectieux pour 100 infections"
-
-msgid "Infectious agent detection rate table"
-msgstr "Tableau des proportions d’infections avec agent infectieux identifié"
-
-msgid "Risk density rate table"
-msgstr "Tableau des densités d’exposition"
-
-msgid "Antibiotic utilization table"
-msgstr "Tableau de l’utilisation des antibiotiques"
-
-msgid "Surgical procedure rate table"
-msgstr "Tableau des taux d’interventions chirurgicales"
-
-msgid "Resistant pathogen infection rate table"
-msgstr "Tableau des taux d’infections à agents infectieux résistants"
-
-msgid "Organism resistance rate table"
-msgstr "Tableau des taux de résistance par agent infectieux"
-
-msgid "Antibiotic resistance test rate table"
-msgstr "Tableau des taux de réalisation des tests de résistance aux antibiotiques"
-
-msgid "Secondary BSI rate table"
-msgstr "Tableau des proportions d’infections avec bactériémie secondaire"
-
-msgid "From"
-msgstr "De"
-
-msgid "To"
-msgstr "À"
-
-msgid "These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports."
-msgstr "Ces unités d’organisation ne peuvent pas être sélectionnées, car aucun `code` n’est défini pour elles dans les métadonnées DHIS2. Demandez aux responsables des métadonnées NeoIPC d’ajouter un code afin qu’elles puissent être incluses dans les rapports."
-
-msgid "Failed to load organisation units —"
-msgstr "Impossible de charger les unités d’organisation –"
-
-msgid "Clear"
-msgstr "Effacer"
-
-msgid "Search"
-msgstr "Rechercher"
-
-msgid "No match"
-msgstr "Aucun résultat"
-
-msgid "Patient population filters"
-msgstr "Filtres de la population de patients"
-
-msgid "Birth weight (g)"
-msgstr "Poids de naissance (g)"
-
-msgid "Gestational age (weeks)"
-msgstr "Âge gestationnel (semaines d’aménorrhée)"
-
-msgid "Include non-core patients"
-msgstr "Inclure les patients ne relevant pas du module principal"
-
-msgid "Benchmark dataset"
-msgstr "Jeu de données de comparaison"
-
-msgid "Reference dataset to compare against"
-msgstr "Jeu de données de référence à utiliser pour la comparaison"
-
-msgid "Automatic — best match for these settings"
-msgstr "Automatique – jeu de données correspondant le mieux à ces paramètres"
-
-msgid "Choose a dataset manually"
-msgstr "Choisir un jeu de données manuellement"
-
-msgid "None — show only your data"
-msgstr "Aucun – afficher uniquement vos données"
-
-msgid "No benchmark"
-msgstr "Aucune comparaison"
-
-msgid "No benchmark selected"
-msgstr "Aucun jeu de données de comparaison sélectionné"
-
-msgid "Approximate match"
-msgstr "Correspondance approximative"
-
-msgid "No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override."
-msgstr "Aucun jeu de données ne correspond exactement à votre cohorte et à votre pays ; le plus proche parmi ceux disponibles a été choisi. Pour en utiliser un autre, passez à la sélection manuelle."
-
-msgid "No reference datasets"
-msgstr "Aucun jeu de données de référence"
-
-msgid "No saved reference datasets are available yet."
-msgstr "Aucun jeu de données de référence enregistré n’est encore disponible."
-
-msgid "Confidence intervals"
-msgstr "Intervalles de confiance"
-
-msgid "Backend default if unset."
-msgstr "Sans sélection, le réglage par défaut du serveur s’applique."
 
 msgid "(backend default)"
 msgstr "(réglage par défaut du serveur)"
 
-msgid "Include introduction texts"
-msgstr "Inclure les textes d’introduction"
+msgid "(none)"
+msgstr "(aucun)"
 
-msgid "Include methods texts"
-msgstr "Inclure les textes sur les méthodes"
+msgid "(this app's language if available, otherwise English)"
+msgstr "(langue de cette application si disponible, sinon anglais)"
 
-msgid "Report language"
-msgstr "Langue du rapport"
+msgid "..."
+msgstr "…"
 
-msgid "Leave blank to use your DHIS2 interface language if the report is available in it, and English otherwise."
-msgstr "Sans sélection, le rapport est créé dans la langue de votre interface DHIS2 si cette langue est disponible pour le rapport, sinon en anglais."
+msgid "A label for administrators. The reports apply the stored list without showing its name."
+msgstr "Un nom destiné aux administrateurs. Les rapports appliquent la liste enregistrée sans afficher ce nom."
 
-msgid "(interface language if available, otherwise English)"
-msgstr "(langue de l’interface si disponible, sinon anglais)"
+msgid "A preset fills the content options below. Choose \"Custom\" to edit each one yourself."
+msgstr "Un modèle définit les options de contenu ci-dessous. Choisissez « Personnalisé » pour régler vous-même chacune d’elles."
 
-msgid "Upload partner data file (JSON)"
-msgstr "Importer un fichier de données du partenaire (JSON)"
+msgid "A saved reference dataset and live-fetch filters cannot be combined — clear one of them."
+msgstr "Un jeu de données de référence enregistré et les filtres pour les données actuelles ne peuvent pas être combinés – désélectionnez le jeu de données ou effacez les filtres."
 
-msgid "Output format"
-msgstr "Format de sortie"
+msgid "A validation rule you selected is no longer available. Reload the page to see the current rules."
+msgstr "Une règle de validation que vous avez sélectionnée n’est plus disponible. Rechargez la page pour voir les règles actuelles."
 
-msgid "View as HTML"
-msgstr "Afficher en HTML"
+msgid "Action failed"
+msgstr "Échec de l’opération"
+
+msgid "Actions"
+msgstr "Actions"
+
+msgid "Add an appendix of unused validation exceptions"
+msgstr "Ajouter une annexe avec les exceptions de validation non utilisées"
+
+msgid "Advanced (admins only)"
+msgstr "Paramètres avancés (administrateurs uniquement)"
+
+msgid "Agent per infection rate table"
+msgstr "Tableau du nombre d’agents infectieux pour 100 infections"
+
+msgid "All"
+msgstr "Tous"
+
+msgid "All countries"
+msgstr "Tous les pays"
+
+msgid "All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data."
+msgstr "Tous les services auxquels vous avez accès sont des services de test, qui sont exclus des rapports. Demandez à un administrateur d’inclure les données de test."
+
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under Advanced to select them."
+msgstr "Tous les services auxquels vous avez accès sont des services de test. Pour pouvoir les sélectionner, activez « Inclure les données de test » sous « Paramètres avancés »."
+
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
+msgstr "Tous les services auxquels vous avez accès sont des services de test. Pour pouvoir les sélectionner, activez « Inclure les données de test » sous « Plus d’options »."
+
+msgid "All periods"
+msgstr "Toutes les périodes"
+
+msgid "An uploaded file already is this data."
+msgstr "Un fichier importé contient déjà ces données."
+
+msgid "Antibiotic resistance test rate table"
+msgstr "Tableau des taux de réalisation des tests de résistance aux antibiotiques"
+
+msgid "Antibiotic utilization table"
+msgstr "Tableau de l’utilisation des antibiotiques"
+
+msgid "Any"
+msgstr "Sans restriction"
+
+msgid "Apply"
+msgstr "Appliquer"
+
+msgid "Apply the validation exceptions"
+msgstr "Appliquer les exceptions de validation"
+
+msgid "Approximate match"
+msgstr "Correspondance approximative"
+
+msgid "Automatic — best match for these settings"
+msgstr "Automatique – jeu de données correspondant le mieux à ces paramètres"
+
+msgid "BW {{range}}"
+msgstr "PN {{range}}"
+
+msgid "Backend default if unset."
+msgstr "Sans sélection, le réglage par défaut du serveur s’applique."
+
+msgid "Benchmark"
+msgstr "Comparaison avec des données de référence"
+
+msgid "Benchmark dataset"
+msgstr "Jeu de données de comparaison"
+
+msgid "Birth weight"
+msgstr "Poids de naissance"
+
+msgid "Birth weight (g)"
+msgstr "Poids de naissance (g)"
+
+msgid "Birth weight figure"
+msgstr "Figure sur le poids de naissance"
+
+msgid "Choose a data file to upload."
+msgstr "Choisissez un fichier de données à importer."
+
+msgid "Choose a dataset manually"
+msgstr "Choisir un jeu de données manuellement"
+
+msgid "Choose file"
+msgstr "Choisir un fichier"
+
+msgid "Clear"
+msgstr "Effacer"
+
+msgid "Clear all"
+msgstr "Tout désélectionner"
+
+msgid "Cohort"
+msgstr "Cohorte"
+
+msgid "Confidence intervals"
+msgstr "Intervalles de confiance"
+
+msgid "Content"
+msgstr "Contenu"
+
+msgid "Content preset"
+msgstr "Modèle de contenu"
+
+msgid "Countries"
+msgstr "Pays"
+
+msgid "Country"
+msgstr "Pays"
+
+msgid "Current file"
+msgstr "Fichier actuel"
+
+msgid "Custom"
+msgstr "Personnalisé"
+
+msgid "Data source"
+msgstr "Source des données"
+
+msgid "Data validation summary table"
+msgstr "Tableau récapitulatif de la validation des données"
+
+msgid "Default"
+msgstr "Par défaut"
+
+msgid "Default patient filter"
+msgstr "Filtre par défaut des patients"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Department"
+msgstr "Service"
+
+msgid "Departments"
+msgstr "Services"
+
+msgid "Device-associated incidence density table"
+msgstr "Tableau des densités d’incidence des infections associées à un dispositif"
+
+msgid "Disabled — a saved dataset is selected above."
+msgstr "Désactivés – un jeu de données enregistré est sélectionné ci-dessus."
+
+msgid "Display name"
+msgstr "Nom affiché"
 
 msgid "Download as PDF"
 msgstr "Télécharger en PDF"
@@ -342,107 +195,359 @@ msgstr "Télécharger en PDF"
 msgid "Download report data as JSON"
 msgstr "Télécharger les données du rapport en JSON"
 
-msgid "Data source"
-msgstr "Source des données"
+msgid "Failed to load"
+msgstr "Échec du chargement"
 
-msgid "Online — pull current DHIS2 data"
-msgstr "En ligne – récupérer les données actuelles de DHIS2"
+msgid "Failed to load NeoIPC app data"
+msgstr "Impossible de charger les données de l’application NeoIPC"
 
-msgid "An uploaded file already is this data."
-msgstr "Un fichier importé contient déjà ces données."
+msgid "Failed to load list"
+msgstr "Impossible de charger la liste"
 
-msgid "Departments"
-msgstr "Services"
+msgid "Failed to load organisation units —"
+msgstr "Impossible de charger les unités d’organisation –"
 
-msgid "No selectable departments"
-msgstr "Aucun service sélectionnable"
-
-msgid "All departments in your scope are test units. Turn on \"Include test data\" under Advanced to select them."
-msgstr "Tous les services auxquels vous avez accès sont des services de test. Pour pouvoir les sélectionner, activez « Inclure les données de test » sous « Paramètres avancés »."
-
-msgid "All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data."
-msgstr "Tous les services auxquels vous avez accès sont des services de test, qui sont exclus des rapports. Demandez à un administrateur d’inclure les données de test."
-
-msgid "Department"
-msgstr "Service"
-
-msgid "More options"
-msgstr "Plus d’options"
-
-msgid "Benchmark"
-msgstr "Comparaison avec des données de référence"
-
-msgid "Content"
-msgstr "Contenu"
-
-msgid "Language"
-msgstr "Langue"
-
-msgid "Advanced (admins only)"
-msgstr "Paramètres avancés (administrateurs uniquement)"
-
-msgid "Include test data"
-msgstr "Inclure les données de test"
-
-msgid "Include outlier interpretation"
-msgstr "Inclure l’interprétation des valeurs atypiques"
-
-msgid "Please correct the highlighted fields"
-msgstr "Veuillez corriger les champs signalés"
-
-msgid "Generate"
-msgstr "Créer le rapport"
-
-msgid "Default"
-msgstr "Par défaut"
-
-msgid "Minimal"
-msgstr "Minimal"
+msgid "From"
+msgstr "De"
 
 msgid "Full"
 msgstr "Complet"
 
-msgid "Custom"
-msgstr "Personnalisé"
+msgid "GA {{range}}"
+msgstr "AG {{range}}"
 
-msgid "Content preset"
-msgstr "Modèle de contenu"
-
-msgid "A preset fills the content options below. Choose \"Custom\" to edit each one yourself."
-msgstr "Un modèle définit les options de contenu ci-dessous. Choisissez « Personnalisé » pour régler vous-même chacune d’elles."
-
-msgid "The content presets could not be loaded; each content option below can be set by hand."
-msgstr "Impossible de charger les modèles de contenu ; chaque option de contenu ci-dessous peut être réglée à la main."
-
-msgid "Period"
-msgstr "Période"
-
-msgid "Birth weight"
-msgstr "Poids de naissance"
-
-msgid "g"
-msgstr "g"
-
-msgid "Any"
-msgstr "Sans restriction"
+msgid "Generate"
+msgstr "Créer le rapport"
 
 msgid "Gestational age"
 msgstr "Âge gestationnel"
 
-msgid "w"
-msgstr "SA"
+msgid "Gestational age (weeks)"
+msgstr "Âge gestationnel (semaines d’aménorrhée)"
 
-msgid "Cohort"
-msgstr "Cohorte"
+msgid "Gestational age figure"
+msgstr "Figure sur l’âge gestationnel"
 
-msgid "from {{from}}"
-msgstr "à partir du {{from}}"
+msgid "ID"
+msgstr "ID"
 
-msgid "until {{to}}"
-msgstr "jusqu’au {{to}}"
+msgid "Incidence density table"
+msgstr "Tableau des densités d’incidence"
 
-msgid "All periods"
-msgstr "Toutes les périodes"
+msgid "Include introduction texts"
+msgstr "Inclure les textes d’introduction"
+
+msgid "Include methods texts"
+msgstr "Inclure les textes sur les méthodes"
+
+msgid "Include non-core patients"
+msgstr "Inclure les patients ne relevant pas du module principal"
+
+msgid "Include outlier interpretation"
+msgstr "Inclure l’interprétation des valeurs atypiques"
+
+msgid "Include test data"
+msgstr "Inclure les données de test"
+
+msgid "Infectious agent detection rate table"
+msgstr "Tableau des proportions d’infections avec agent infectieux identifié"
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Leave blank to use this app's language if the report is available in it, and English otherwise."
+msgstr "Sans sélection, le rapport est créé dans la langue de cette application si cette langue est disponible pour le rapport, sinon en anglais."
+
+msgid "Leave empty to validate every department you can see."
+msgstr "Laissez ce champ vide pour valider tous les services que vous pouvez voir."
+
+msgid "Live-fetch filters (admins only)"
+msgstr "Filtres pour les données actuelles (administrateurs uniquement)"
+
+msgid "Loading the validation rules"
+msgstr "Chargement des règles de validation"
+
+msgid "Minimal"
+msgstr "Minimal"
+
+msgid "More options"
+msgstr "Plus d’options"
+
+msgid "No NeoIPC access"
+msgstr "Pas d’accès à NeoIPC"
+
+msgid "No benchmark"
+msgstr "Aucune comparaison"
+
+msgid "No benchmark selected"
+msgstr "Aucun jeu de données de comparaison sélectionné"
+
+msgid "No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override."
+msgstr "Aucun jeu de données ne correspond exactement à votre cohorte et à votre pays ; le plus proche parmi ceux disponibles a été choisi. Pour en utiliser un autre, passez à la sélection manuelle."
+
+msgid "No department is selected now, so the report covers all of them."
+msgstr "Aucun service n’est sélectionné à présent, le rapport couvre donc tous les services."
+
+msgid "No items."
+msgstr "Aucun élément."
+
+msgid "No longer selected, because no longer available: {{departments}}"
+msgstr "Services qui ne sont plus sélectionnés, car ils ne sont plus disponibles : {{departments}}"
+
+msgid "No longer selected, because test data are not included: {{departments}}"
+msgstr "Services qui ne sont plus sélectionnés, car les données de test ne sont pas incluses : {{departments}}"
+
+msgid "No match"
+msgstr "Aucun résultat"
+
+msgid "No reference datasets"
+msgstr "Aucun jeu de données de référence"
+
+msgid "No saved reference datasets are available yet."
+msgstr "Aucun jeu de données de référence enregistré n’est encore disponible."
+
+msgid "No selectable departments"
+msgstr "Aucun service sélectionnable"
+
+msgid "No {{singular}} uploaded."
+msgstr "Aucun {{singular}} importé."
+
+msgid "None"
+msgstr "Aucun"
+
+msgid "None — show only your data"
+msgstr "Aucun – afficher uniquement vos données"
+
+msgid "One of the values contains characters that are not allowed."
+msgstr "L’une des valeurs contient des caractères non autorisés."
+
+msgid "Online — pull current DHIS2 data"
+msgstr "En ligne – récupérer les données actuelles de DHIS2"
+
+msgid "Open navigation menu"
+msgstr "Ouvrir le menu de navigation"
+
+msgid "Operator-facing label that appears in the picker on the Reference Report form."
+msgstr "Nom sous lequel le jeu de données apparaît dans la liste de sélection du formulaire « Rapport de référence »."
+
+msgid "Optional; blank uses a timestamp-based default."
+msgstr "Facultatif ; si le champ est vide, un nom par défaut avec horodatage est attribué."
+
+msgid "Organism resistance rate table"
+msgstr "Tableau des taux de résistance par agent infectieux"
+
+msgid "Output format"
+msgstr "Format de sortie"
+
+msgid "Partner Report"
+msgstr "Rapport destiné aux partenaires"
+
+msgid "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
+msgstr "Dans le rapport, les liens vers les patients pointent vers {{address}}, l’adresse DHIS2 à laquelle le serveur des rapports lit les données, car aucune adresse DHIS2 publique n’est configurée."
+
+msgid "Patient links in the report point to {{address}}."
+msgstr "Dans le rapport, les liens vers les patients pointent vers {{address}}."
+
+msgid "Patient population filters"
+msgstr "Filtres de la population de patients"
+
+msgid "Period"
+msgstr "Période"
+
+msgid "Pick a pre-computed reference dataset to render."
+msgstr "Choisissez un jeu de données de référence déjà calculé à partir duquel créer le rapport."
+
+msgid "Please correct the highlighted fields"
+msgstr "Veuillez corriger les champs signalés"
+
+msgid "Please select a data file before submitting."
+msgstr "Sélectionnez un fichier de données avant de lancer la création du rapport."
+
+msgid "Rate"
+msgstr "Taux uniquement"
+
+msgid "Reference Report"
+msgstr "Rapport de référence"
+
+msgid "Reference data"
+msgstr "Données de référence"
+
+msgid "Reference dataset"
+msgstr "Jeu de données de référence"
+
+msgid "Reference dataset to compare against"
+msgstr "Jeu de données de référence à utiliser pour la comparaison"
+
+msgid "Reference datasets"
+msgstr "Jeux de données de référence"
+
+msgid "Remove"
+msgstr "Retirer"
+
+msgid "Rendering report…"
+msgstr "Création du rapport en cours…"
+
+msgid "Replace"
+msgstr "Remplacer"
+
+msgid "Report language"
+msgstr "Langue du rapport"
+
+msgid "Report rendering failed"
+msgstr "Échec de la création du rapport"
+
+msgid "Reporting period"
+msgstr "Période couverte par le rapport"
+
+msgid "Resistant pathogen infection rate table"
+msgstr "Tableau des taux d’infections à agents infectieux résistants"
+
+msgid "Risk density rate table"
+msgstr "Tableau des densités d’exposition"
+
+msgid "Rule {{id}}"
+msgstr "Règle {{id}}"
+
+msgid "Search"
+msgstr "Rechercher"
+
+msgid "Secondary BSI rate table"
+msgstr "Tableau des proportions d’infections avec bactériémie secondaire"
+
+msgid "Select all"
+msgstr "Tout sélectionner"
+
+msgid "Select at least one department."
+msgstr "Sélectionnez au moins un service."
+
+msgid "Select at least one validation rule."
+msgstr "Sélectionnez au moins une règle de validation."
+
+msgid "Size"
+msgstr "Taille"
+
+msgid "Skip"
+msgstr "Ne pas appliquer"
+
+msgid "Something went wrong while generating the report. Please try again."
+msgstr "Une erreur s’est produite lors de la création du rapport. Veuillez réessayer."
+
+msgid "Surgical procedure rate table"
+msgstr "Tableau des taux d’interventions chirurgicales"
+
+msgid "The \"from\" value must not exceed the \"to\" value."
+msgstr "La valeur « De » ne doit pas être supérieure à la valeur « À »."
+
+msgid "The address the patient links point to could not be loaded."
+msgstr "Impossible de charger l’adresse vers laquelle pointent les liens vers les patients."
+
+msgid "The content presets could not be loaded; each content option below can be set by hand."
+msgstr "Impossible de charger les modèles de contenu ; chaque option de contenu ci-dessous peut être réglée à la main."
+
+msgid "The download has started."
+msgstr "Le téléchargement a commencé."
+
+msgid "The entry has been deleted."
+msgstr "L’entrée a été supprimée."
+
+msgid "The file has been removed."
+msgstr "Le fichier a été retiré."
+
+msgid "The file has been uploaded."
+msgstr "Le fichier a été importé."
+
+msgid "The report applies every rule."
+msgstr "Le rapport applique toutes les règles."
+
+msgid "The report is not available in the requested format or language."
+msgstr "Le rapport n’est pas disponible dans le format ou la langue demandés."
+
+msgid "The report is ready."
+msgstr "Le rapport est prêt."
+
+msgid "The request could not be completed."
+msgstr "La demande n’a pas pu être traitée."
+
+msgid "The request was not valid."
+msgstr "La demande n’était pas valide."
+
+msgid "The requested item no longer exists."
+msgstr "L’élément demandé n’existe plus."
+
+msgid "The rule list could not be loaded"
+msgstr "Impossible de charger la liste des règles"
+
+msgid "The selected benchmark dataset is no longer available — choose another."
+msgstr "Le jeu de données de comparaison sélectionné n’est plus disponible – choisissez-en un autre."
+
+msgid "The selected confidence-interval option is not valid."
+msgstr "L’option sélectionnée pour les intervalles de confiance n’est pas valide."
+
+msgid "The selected report language is not available."
+msgstr "La langue sélectionnée pour le rapport n’est pas disponible."
+
+msgid "The start date must not be after the end date."
+msgstr "La date de début ne doit pas être postérieure à la date de fin."
+
+msgid "The uploaded data file already determines the department, so a department cannot be chosen as well."
+msgstr "Le fichier de données importé détermine déjà le service ; il n’est donc pas possible d’en choisir un en plus."
+
+msgid "The uploaded file is not a valid reference dataset."
+msgstr "Le fichier importé n’est pas un jeu de données de référence valide."
+
+msgid "The uploaded file type is not supported."
+msgstr "Le type du fichier importé n’est pas pris en charge."
+
+msgid "The validation exception list was not stored —"
+msgstr "La liste des exceptions de validation n’a pas été enregistrée –"
+
+msgid "The validation exception list was not stored, because it is not valid."
+msgstr "La liste des exceptions de validation n’a pas été enregistrée, car elle n’est pas valide."
+
+msgid "These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports."
+msgstr "Ces unités d’organisation ne peuvent pas être sélectionnées, car aucun `code` n’est défini pour elles dans les métadonnées DHIS2. Demandez aux responsables des métadonnées NeoIPC d’ajouter un code afin qu’elles puissent être incluses dans les rapports."
+
+msgid "To"
+msgstr "À"
+
+msgid "Unknown error"
+msgstr "Erreur inconnue"
+
+msgid "Upload"
+msgstr "Importer"
+
+msgid "Upload partner data file (JSON)"
+msgstr "Importer un fichier de données du partenaire (JSON)"
+
+msgid "Uploaded"
+msgstr "Importé le"
+
+msgid "Used when no saved reference dataset is selected."
+msgstr "Utilisés lorsqu’aucun jeu de données de référence enregistré n’est sélectionné."
+
+msgid "Validation Report"
+msgstr "Rapport de validation"
+
+msgid "Validation exception files"
+msgstr "Fichiers d’exceptions de validation"
+
+msgid "Validation exceptions"
+msgstr "Exceptions de validation"
+
+msgid "Validation rules"
+msgstr "Règles de validation"
+
+msgid "View as HTML"
+msgstr "Afficher en HTML"
+
+msgid "You do not have permission to perform this action."
+msgstr "Vous n’êtes pas autorisé à effectuer cette action."
+
+msgid "Your DHIS2 session has ended. Reload the page to sign in again."
+msgstr "Votre session DHIS2 est terminée. Rechargez la page pour vous reconnecter."
+
+msgid "Your account has no organisation unit assigned, so there is nothing to choose from. Please ask the NeoIPC Surveillance support team to assign one."
+msgstr "Aucune unité d’organisation n’est attribuée à votre compte, il n’y a donc rien à sélectionner. Demandez à l’équipe de soutien de la NeoIPC Surveillance de vous en attribuer une."
 
 msgid "all patients"
 msgstr "tous les patients"
@@ -450,136 +555,46 @@ msgstr "tous les patients"
 msgid "core only"
 msgstr "module principal uniquement"
 
+msgid "elapsed {{seconds}}s"
+msgstr "temps écoulé : {{seconds}} s"
+
+msgid "from {{from}}"
+msgstr "à partir du {{from}}"
+
+msgid "g"
+msgstr "g"
+
 msgid "incl. test units"
 msgstr "services de test inclus"
 
 msgid "no test units"
 msgstr "sans services de test"
 
-msgid "BW {{range}}"
-msgstr "PN {{range}}"
+msgid "reference dataset"
+msgstr "jeu de données de référence"
 
-msgid "GA {{range}}"
-msgstr "AG {{range}}"
+msgid "until {{to}}"
+msgstr "jusqu’au {{to}}"
 
-msgid "All countries"
-msgstr "Tous les pays"
+msgid "uploaded {{when}}"
+msgstr "importé le {{when}}"
 
-msgid "Country"
-msgstr "Pays"
+msgid "validation exception file"
+msgstr "fichier d’exceptions de validation"
 
-msgid "Reference dataset"
-msgstr "Jeu de données de référence"
+msgid "w"
+msgstr "SA"
 
-msgid "(none)"
-msgstr "(aucun)"
-
-msgid "Pick a pre-computed reference dataset to render."
-msgstr "Choisissez un jeu de données de référence déjà calculé à partir duquel créer le rapport."
-
-msgid "Live-fetch filters (admins only)"
-msgstr "Filtres pour les données actuelles (administrateurs uniquement)"
-
-msgid "Disabled — a saved dataset is selected above."
-msgstr "Désactivés – un jeu de données enregistré est sélectionné ci-dessus."
-
-msgid "Used when no saved reference dataset is selected."
-msgstr "Utilisés lorsqu’aucun jeu de données de référence enregistré n’est sélectionné."
-
-msgid "Default patient filter"
-msgstr "Filtre par défaut des patients"
-
-msgid "Apply"
-msgstr "Appliquer"
-
-msgid "Skip"
-msgstr "Ne pas appliquer"
-
-msgid "The \"from\" value must not exceed the \"to\" value."
-msgstr "La valeur « De » ne doit pas être supérieure à la valeur « À »."
-
-msgid "The start date must not be after the end date."
-msgstr "La date de début ne doit pas être postérieure à la date de fin."
-
-msgid "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
-msgstr "Tous les services auxquels vous avez accès sont des services de test. Pour pouvoir les sélectionner, activez « Inclure les données de test » sous « Plus d’options »."
-
-msgid "Leave empty to validate every department you can see."
-msgstr "Laissez ce champ vide pour valider tous les services que vous pouvez voir."
-
-msgid "Validation rules"
-msgstr "Règles de validation"
-
-msgid "The rule list could not be loaded"
-msgstr "Impossible de charger la liste des règles"
-
-msgid "The report applies every rule."
-msgstr "Le rapport applique toutes les règles."
-
-msgid "Loading the validation rules"
-msgstr "Chargement des règles de validation"
-
-msgid "Select all"
-msgstr "Tout sélectionner"
-
-msgid "Clear all"
-msgstr "Tout désélectionner"
-
-msgid "Rule {{id}}"
-msgstr "Règle {{id}}"
-
-msgid "Apply the validation exceptions"
-msgstr "Appliquer les exceptions de validation"
-
-msgid "Add an appendix of unused validation exceptions"
-msgstr "Ajouter une annexe avec les exceptions de validation non utilisées"
-
-msgid "The address the patient links point to could not be loaded."
-msgstr "Impossible de charger l’adresse vers laquelle pointent les liens vers les patients."
-
-msgid "Patient links in the report point to {{address}}."
-msgstr "Dans le rapport, les liens vers les patients pointent vers {{address}}."
-
-msgid "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
-msgstr "Dans le rapport, les liens vers les patients pointent vers {{address}}, l’adresse DHIS2 à laquelle le serveur des rapports lit les données, car aucune adresse DHIS2 publique n’est configurée."
-
-msgid "Partner Report"
-msgstr "Rapport destiné aux partenaires"
-
-msgid "Reference Report"
-msgstr "Rapport de référence"
-
-msgid "Validation Report"
-msgstr "Rapport de validation"
-
-msgid "Rendering report…"
-msgstr "Création du rapport en cours…"
-
-msgid "The report is ready."
-msgstr "Le rapport est prêt."
-
-msgid "The download has started."
-msgstr "Le téléchargement a commencé."
-
-msgid "Report rendering failed"
-msgstr "Échec de la création du rapport"
-
-msgid "elapsed {{seconds}}s"
-msgstr "temps écoulé : {{seconds}} s"
-
-msgid "No NeoIPC access"
-msgstr "Pas d’accès à NeoIPC"
-
-msgid "Open navigation menu"
-msgstr "Ouvrir le menu de navigation"
-
-msgctxt "Application title"
-msgid "__MANIFEST_APP_TITLE"
-msgstr "NeoIPC"
+msgid "{{number}} organisation unit(s) missing a code and not selectable"
+msgstr "Unités d’organisation sans code, qui ne peuvent pas être sélectionnées : {{number}}"
 
 msgctxt "Application description"
 msgid "__MANIFEST_APP_DESCRIPTION"
 msgstr "Création de rapports NeoIPC et administration"
+
+msgctxt "Application title"
+msgid "__MANIFEST_APP_TITLE"
+msgstr "NeoIPC"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Partner Report"
@@ -590,12 +605,12 @@ msgid "__MANIFEST_SHORTCUT_Reference Report"
 msgstr "Rapport de référence"
 
 msgctxt "Title for shortcut used by command palette"
-msgid "__MANIFEST_SHORTCUT_Validation Report"
-msgstr "Rapport de validation"
-
-msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Reference data"
 msgstr "Données de référence"
+
+msgctxt "Title for shortcut used by command palette"
+msgid "__MANIFEST_SHORTCUT_Validation Report"
+msgstr "Rapport de validation"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Validation exceptions"

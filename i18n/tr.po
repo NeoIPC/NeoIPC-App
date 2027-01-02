@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: NeoIPC-Support@charite.de\n"
-"POT-Creation-Date: 2026-12-26T09:53:29.334Z\n"
-"PO-Revision-Date: 2027-01-01 08:02+0000\n"
+"POT-Creation-Date: 2027-01-01T11:51:43.791Z\n"
+"PO-Revision-Date: 2027-01-02 09:37+0000\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/neoipc/neoipc-app/tr/>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
@@ -15,326 +15,179 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-msgid "Upload"
-msgstr "Yükle"
-
-msgid "Action failed"
-msgstr "İşlem başarısız oldu"
-
-msgid "The file has been uploaded."
-msgstr "Dosya yüklendi."
-
-msgid "Display name"
-msgstr "Görünen ad"
-
-msgid "Optional; blank uses a timestamp-based default."
-msgstr "İsteğe bağlı; boş bırakılırsa tarih ve saatten oluşan varsayılan bir ad kullanılır."
-
-msgid "Choose file"
-msgstr "Dosya seç"
-
-msgid "Failed to load list"
-msgstr "Liste alınamadı"
-
-msgid "The entry has been deleted."
-msgstr "Kayıt silindi."
-
-msgid "No items."
-msgstr "Kayıt yok."
-
-msgid "ID"
-msgstr "Kimlik"
-
-msgid "Size"
-msgstr "Boyut"
-
-msgid "Uploaded"
-msgstr "Yüklenme tarihi"
-
-msgid "Actions"
-msgstr "İşlemler"
-
-msgid "Delete"
-msgstr "Sil"
-
-msgid "..."
-msgstr "..."
-
-msgid "Current file"
-msgstr "Geçerli dosya"
-
-msgid "Failed to load"
-msgstr "Bilgiler alınamadı"
-
-msgid "The file has been removed."
-msgstr "Dosya kaldırıldı."
-
-msgid "No {{singular}} uploaded."
-msgstr "Yüklenmiş {{singular}} yok."
-
-msgid "uploaded {{when}}"
-msgstr "yüklenme tarihi: {{when}}"
-
-msgid "Remove"
-msgstr "Kaldır"
-
-msgid "Replace"
-msgstr "Değiştir"
-
-msgid "Reference data"
-msgstr "Referans verileri"
-
-msgid "reference dataset"
-msgstr "referans veri seti"
-
-msgid "Reference datasets"
-msgstr "Referans veri setleri"
-
-msgid "Operator-facing label that appears in the picker on the Reference Report form."
-msgstr "Raporu oluşturanların Referans Raporu formundaki seçim listesinde gördüğü ad."
-
-msgid "Reporting period"
-msgstr "Raporlama dönemi"
-
-msgid "Countries"
-msgstr "Ülkeler"
-
 msgid "(any)"
 msgstr "(tümü)"
-
-msgid "Validation exceptions"
-msgstr "Doğrulama istisnaları"
-
-msgid "validation exception file"
-msgstr "doğrulama istisnaları dosyası"
-
-msgid "Validation exception files"
-msgstr "Doğrulama istisnaları dosyaları"
-
-msgid "A label for administrators. The reports apply the stored list without showing its name."
-msgstr "Yöneticiler için bir ad. Raporlar kayıtlı listeyi uygular, ancak adını göstermez."
-
-msgid "The validation exception list was not stored —"
-msgstr "Doğrulama istisnaları listesi kaydedilmedi –"
-
-msgid "The validation exception list was not stored, because it is not valid."
-msgstr "Doğrulama istisnaları listesi geçerli olmadığı için kaydedilmedi."
-
-msgid "Your DHIS2 session has ended. Reload the page to sign in again."
-msgstr "DHIS2 oturumunuz sona erdi. Yeniden oturum açmak için sayfayı yenileyin."
-
-msgid "Select at least one department."
-msgstr "En az bir ünite seçin."
-
-msgid "Choose a data file to upload."
-msgstr "Yüklenecek veri dosyasını seçin."
-
-msgid "The selected confidence-interval option is not valid."
-msgstr "Güven aralıkları için seçilen değer geçerli değil."
-
-msgid "The selected benchmark dataset is no longer available — choose another."
-msgstr "Seçilen karşılaştırma veri seti artık mevcut değil – başka bir veri seti seçin."
-
-msgid "The selected report language is not available."
-msgstr "Seçilen rapor dili mevcut değil."
-
-msgid "A saved reference dataset and live-fetch filters cannot be combined — clear one of them."
-msgstr "Kayıtlı bir referans veri seti ile güncel veri filtreleri birlikte kullanılamaz – ikisinden birini temizleyin."
-
-msgid "The uploaded data file already determines the department, so a department cannot be chosen as well."
-msgstr "Yüklenen veri dosyası üniteyi zaten belirliyor; bu nedenle ayrıca ünite seçilemez."
-
-msgid "One of the values contains characters that are not allowed."
-msgstr "Değerlerden biri izin verilmeyen karakterler içeriyor."
-
-msgid "A validation rule you selected is no longer available. Reload the page to see the current rules."
-msgstr "Seçtiğiniz bir doğrulama kuralı artık mevcut değil. Güncel kuralları görmek için sayfayı yenileyin."
-
-msgid "The uploaded file is not a valid reference dataset."
-msgstr "Yüklenen dosya geçerli bir referans veri seti değil."
-
-msgid "The uploaded file type is not supported."
-msgstr "Yüklenen dosyanın türü desteklenmiyor."
-
-msgid "The requested item no longer exists."
-msgstr "İstenen kayıt artık yok."
-
-msgid "You do not have permission to perform this action."
-msgstr "Bu işlemi yapma yetkiniz yok."
-
-msgid "The request was not valid."
-msgstr "İstek geçerli değildi."
-
-msgid "Something went wrong while generating the report. Please try again."
-msgstr "Rapor oluşturulurken bir hata oluştu. Lütfen yeniden deneyin."
-
-msgid "The report is not available in the requested format or language."
-msgstr "Rapor, istenen biçimde veya dilde mevcut değil."
-
-msgid "The request could not be completed."
-msgstr "İstek tamamlanamadı."
-
-msgid "Select at least one validation rule."
-msgstr "En az bir doğrulama kuralı seçin."
-
-msgid "Please select a data file before submitting."
-msgstr "Göndermeden önce lütfen bir veri dosyası seçin."
-
-msgid "Failed to load NeoIPC app data"
-msgstr "NeoIPC uygulamasının verileri alınamadı"
-
-msgid "Unknown error"
-msgstr "Bilinmeyen hata"
-
-msgid "All"
-msgstr "Tümü"
-
-msgid "Rate"
-msgstr "Yalnızca hız için"
-
-msgid "None"
-msgstr "Hiçbiri"
-
-msgid "Data validation summary table"
-msgstr "Veri doğrulama özet tablosu"
-
-msgid "Birth weight figure"
-msgstr "Doğum ağırlığı grafiği"
-
-msgid "Gestational age figure"
-msgstr "Gebelik yaşı grafiği"
-
-msgid "Incidence density table"
-msgstr "İnsidans dansitesi tablosu"
-
-msgid "Device-associated incidence density table"
-msgstr "Tıbbi araç ilişkili insidans dansitesi tablosu"
-
-msgid "Agent per infection rate table"
-msgstr "Enfeksiyon başına etken sayısı tablosu"
-
-msgid "Infectious agent detection rate table"
-msgstr "Etken saptanma oranı tablosu"
-
-msgid "Risk density rate table"
-msgstr "Risk faktörleri ve koruyucu faktörler tablosu"
-
-msgid "Antibiotic utilization table"
-msgstr "Antibiyotik kullanımı tablosu"
-
-msgid "Surgical procedure rate table"
-msgstr "Cerrahi prosedür hızı tablosu"
-
-msgid "Resistant pathogen infection rate table"
-msgstr "Dirençli etkenlere bağlı enfeksiyon oranı tablosu"
-
-msgid "Organism resistance rate table"
-msgstr "Etkenlere göre direnç oranı tablosu"
-
-msgid "Antibiotic resistance test rate table"
-msgstr "Antibiyotik direnç testi kayıt oranı tablosu"
-
-msgid "Secondary BSI rate table"
-msgstr "Sekonder KDE oranı tablosu"
-
-msgid "From"
-msgstr "Başlangıç"
-
-msgid "To"
-msgstr "Bitiş"
-
-msgid "These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports."
-msgstr "DHIS2 meta verilerinde `code` değeri tanımlı olmadığı için bu organizasyon birimleri seçilemez. Raporlara dahil edilebilmeleri için NeoIPC meta verilerinden sorumlu kişilerden bir kod eklemelerini isteyin."
-
-msgid "Failed to load organisation units —"
-msgstr "Organizasyon birimleri alınamadı –"
-
-msgid "Clear"
-msgstr "Temizle"
-
-msgid "Search"
-msgstr "Ara"
-
-msgid "No match"
-msgstr "Sonuç bulunamadı"
-
-msgid "Patient population filters"
-msgstr "Hasta popülasyonu filtreleri"
-
-msgid "Birth weight (g)"
-msgstr "Doğum ağırlığı (g)"
-
-msgid "Gestational age (weeks)"
-msgstr "Gebelik yaşı (hafta)"
-
-msgid "Include non-core patients"
-msgstr "Temel modül dışındaki hastaları dahil et"
-
-msgid "Benchmark dataset"
-msgstr "Karşılaştırma veri seti"
-
-msgid "Reference dataset to compare against"
-msgstr "Karşılaştırmada kullanılacak referans veri seti"
-
-msgid "Automatic — best match for these settings"
-msgstr "Otomatik – bu ayarlara en uygun veri seti"
-
-msgid "Choose a dataset manually"
-msgstr "Veri setini elle seç"
-
-msgid "None — show only your data"
-msgstr "Yok – yalnızca sizin verileriniz gösterilir"
-
-msgid "No benchmark"
-msgstr "Karşılaştırma yok"
-
-msgid "No benchmark selected"
-msgstr "Karşılaştırma veri seti seçilmedi"
-
-msgid "Approximate match"
-msgstr "Yaklaşık eşleşme"
-
-msgid "No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override."
-msgstr "Kohortunuza ve ülkenize tam olarak uyan bir veri seti bulunamadı; mevcut olanların en yakını seçildi. Başka bir veri seti kullanmak için “Veri setini elle seç” seçeneğine geçin."
-
-msgid "No reference datasets"
-msgstr "Referans veri seti yok"
-
-msgid "No saved reference datasets are available yet."
-msgstr "Henüz kayıtlı bir referans veri seti yok."
-
-msgid "Confidence intervals"
-msgstr "Güven aralıkları"
-
-msgid "Backend default if unset."
-msgstr "Seçim yapılmazsa sunucunun varsayılan ayarı kullanılır."
 
 msgid "(backend default)"
 msgstr "(sunucunun varsayılan ayarı)"
 
-msgid "Include introduction texts"
-msgstr "Giriş metinlerini dahil et"
+msgid "(none)"
+msgstr "(yok)"
 
-msgid "Include methods texts"
-msgstr "Yöntem metinlerini dahil et"
+msgid "(this app's language if available, otherwise English)"
+msgstr "(mevcutsa bu uygulamanın dili, değilse İngilizce)"
 
-msgid "Report language"
-msgstr "Rapor dili"
+msgid "..."
+msgstr "..."
 
-msgid "Leave blank to use your DHIS2 interface language if the report is available in it, and English otherwise."
-msgstr "Boş bırakırsanız DHIS2 arayüzünüzün dili kullanılır; rapor bu dilde mevcut değilse İngilizce hazırlanır."
+msgid "A label for administrators. The reports apply the stored list without showing its name."
+msgstr "Yöneticiler için bir ad. Raporlar kayıtlı listeyi uygular, ancak adını göstermez."
 
-msgid "(interface language if available, otherwise English)"
-msgstr "(mevcutsa arayüz dili, değilse İngilizce)"
+msgid "A preset fills the content options below. Choose \"Custom\" to edit each one yourself."
+msgstr "Seçtiğiniz ön ayar, aşağıdaki içerik seçeneklerini belirler. Her birini kendiniz ayarlamak için “Özel” ön ayarını seçin."
 
-msgid "Upload partner data file (JSON)"
-msgstr "Katılımcı veri dosyasını yükle (JSON)"
+msgid "A saved reference dataset and live-fetch filters cannot be combined — clear one of them."
+msgstr "Kayıtlı bir referans veri seti ile güncel veri filtreleri birlikte kullanılamaz – ikisinden birini temizleyin."
 
-msgid "Output format"
-msgstr "Çıktı biçimi"
+msgid "A validation rule you selected is no longer available. Reload the page to see the current rules."
+msgstr "Seçtiğiniz bir doğrulama kuralı artık mevcut değil. Güncel kuralları görmek için sayfayı yenileyin."
 
-msgid "View as HTML"
-msgstr "HTML olarak görüntüle"
+msgid "Action failed"
+msgstr "İşlem başarısız oldu"
+
+msgid "Actions"
+msgstr "İşlemler"
+
+msgid "Add an appendix of unused validation exceptions"
+msgstr "Kullanılmayan doğrulama istisnalarını raporun ekinde listele"
+
+msgid "Advanced (admins only)"
+msgstr "Gelişmiş (yalnızca yöneticiler)"
+
+msgid "Agent per infection rate table"
+msgstr "Enfeksiyon başına etken sayısı tablosu"
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "All countries"
+msgstr "Tüm ülkeler"
+
+msgid "All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data."
+msgstr "Erişebildiğiniz ünitelerin tümü test ünitesi; test üniteleri ise raporlara dahil edilmez. Bir yöneticiden test verilerini dahil etmesini isteyin."
+
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under Advanced to select them."
+msgstr "Erişebildiğiniz ünitelerin tümü test ünitesi. Bunları seçebilmek için “Gelişmiş” bölümündeki “Test verilerini dahil et” seçeneğini açın."
+
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
+msgstr "Erişebildiğiniz ünitelerin tümü test ünitesi. Bunları seçebilmek için “Diğer seçenekler” bölümündeki “Test verilerini dahil et” seçeneğini açın."
+
+msgid "All periods"
+msgstr "Tüm dönemler"
+
+msgid "An uploaded file already is this data."
+msgstr "Yüklenen dosya zaten bu verilerden oluşuyor."
+
+msgid "Antibiotic resistance test rate table"
+msgstr "Antibiyotik direnç testi kayıt oranı tablosu"
+
+msgid "Antibiotic utilization table"
+msgstr "Antibiyotik kullanımı tablosu"
+
+msgid "Any"
+msgstr "Tümü"
+
+msgid "Apply"
+msgstr "Uygula"
+
+msgid "Apply the validation exceptions"
+msgstr "Doğrulama istisnalarını uygula"
+
+msgid "Approximate match"
+msgstr "Yaklaşık eşleşme"
+
+msgid "Automatic — best match for these settings"
+msgstr "Otomatik – bu ayarlara en uygun veri seti"
+
+msgid "BW {{range}}"
+msgstr "Doğum ağırlığı {{range}}"
+
+msgid "Backend default if unset."
+msgstr "Seçim yapılmazsa sunucunun varsayılan ayarı kullanılır."
+
+msgid "Benchmark"
+msgstr "Karşılaştırma"
+
+msgid "Benchmark dataset"
+msgstr "Karşılaştırma veri seti"
+
+msgid "Birth weight"
+msgstr "Doğum ağırlığı"
+
+msgid "Birth weight (g)"
+msgstr "Doğum ağırlığı (g)"
+
+msgid "Birth weight figure"
+msgstr "Doğum ağırlığı grafiği"
+
+msgid "Choose a data file to upload."
+msgstr "Yüklenecek veri dosyasını seçin."
+
+msgid "Choose a dataset manually"
+msgstr "Veri setini elle seç"
+
+msgid "Choose file"
+msgstr "Dosya seç"
+
+msgid "Clear"
+msgstr "Temizle"
+
+msgid "Clear all"
+msgstr "Tüm seçimleri kaldır"
+
+msgid "Cohort"
+msgstr "Kohort"
+
+msgid "Confidence intervals"
+msgstr "Güven aralıkları"
+
+msgid "Content"
+msgstr "İçerik"
+
+msgid "Content preset"
+msgstr "İçerik ön ayarı"
+
+msgid "Countries"
+msgstr "Ülkeler"
+
+msgid "Country"
+msgstr "Ülke"
+
+msgid "Current file"
+msgstr "Geçerli dosya"
+
+msgid "Custom"
+msgstr "Özel"
+
+msgid "Data source"
+msgstr "Veri kaynağı"
+
+msgid "Data validation summary table"
+msgstr "Veri doğrulama özet tablosu"
+
+msgid "Default"
+msgstr "Varsayılan"
+
+msgid "Default patient filter"
+msgstr "Varsayılan hasta filtresi"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Department"
+msgstr "Ünite"
+
+msgid "Departments"
+msgstr "Üniteler"
+
+msgid "Device-associated incidence density table"
+msgstr "Tıbbi araç ilişkili insidans dansitesi tablosu"
+
+msgid "Disabled — a saved dataset is selected above."
+msgstr "Devre dışı – yukarıda kayıtlı bir veri seti seçili."
+
+msgid "Display name"
+msgstr "Görünen ad"
 
 msgid "Download as PDF"
 msgstr "PDF olarak indir"
@@ -342,107 +195,359 @@ msgstr "PDF olarak indir"
 msgid "Download report data as JSON"
 msgstr "Rapor verilerini JSON olarak indir"
 
-msgid "Data source"
-msgstr "Veri kaynağı"
+msgid "Failed to load"
+msgstr "Bilgiler alınamadı"
 
-msgid "Online — pull current DHIS2 data"
-msgstr "Çevrim içi – DHIS2’deki güncel verileri al"
+msgid "Failed to load NeoIPC app data"
+msgstr "NeoIPC uygulamasının verileri alınamadı"
 
-msgid "An uploaded file already is this data."
-msgstr "Yüklenen dosya zaten bu verilerden oluşuyor."
+msgid "Failed to load list"
+msgstr "Liste alınamadı"
 
-msgid "Departments"
-msgstr "Üniteler"
+msgid "Failed to load organisation units —"
+msgstr "Organizasyon birimleri alınamadı –"
 
-msgid "No selectable departments"
-msgstr "Seçilebilecek ünite yok"
-
-msgid "All departments in your scope are test units. Turn on \"Include test data\" under Advanced to select them."
-msgstr "Erişebildiğiniz ünitelerin tümü test ünitesi. Bunları seçebilmek için “Gelişmiş” bölümündeki “Test verilerini dahil et” seçeneğini açın."
-
-msgid "All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data."
-msgstr "Erişebildiğiniz ünitelerin tümü test ünitesi; test üniteleri ise raporlara dahil edilmez. Bir yöneticiden test verilerini dahil etmesini isteyin."
-
-msgid "Department"
-msgstr "Ünite"
-
-msgid "More options"
-msgstr "Diğer seçenekler"
-
-msgid "Benchmark"
-msgstr "Karşılaştırma"
-
-msgid "Content"
-msgstr "İçerik"
-
-msgid "Language"
-msgstr "Dil"
-
-msgid "Advanced (admins only)"
-msgstr "Gelişmiş (yalnızca yöneticiler)"
-
-msgid "Include test data"
-msgstr "Test verilerini dahil et"
-
-msgid "Include outlier interpretation"
-msgstr "Aykırı değerlerin yorumunu dahil et"
-
-msgid "Please correct the highlighted fields"
-msgstr "Lütfen işaretli alanları düzeltin"
-
-msgid "Generate"
-msgstr "Oluştur"
-
-msgid "Default"
-msgstr "Varsayılan"
-
-msgid "Minimal"
-msgstr "Asgari"
+msgid "From"
+msgstr "Başlangıç"
 
 msgid "Full"
 msgstr "Tam"
 
-msgid "Custom"
-msgstr "Özel"
+msgid "GA {{range}}"
+msgstr "Gebelik yaşı {{range}}"
 
-msgid "Content preset"
-msgstr "İçerik ön ayarı"
-
-msgid "A preset fills the content options below. Choose \"Custom\" to edit each one yourself."
-msgstr "Seçtiğiniz ön ayar, aşağıdaki içerik seçeneklerini belirler. Her birini kendiniz ayarlamak için “Özel” ön ayarını seçin."
-
-msgid "The content presets could not be loaded; each content option below can be set by hand."
-msgstr "İçerik ön ayarları alınamadı; aşağıdaki içerik seçeneklerinin her birini elle ayarlayabilirsiniz."
-
-msgid "Period"
-msgstr "Dönem"
-
-msgid "Birth weight"
-msgstr "Doğum ağırlığı"
-
-msgid "g"
-msgstr "g"
-
-msgid "Any"
-msgstr "Tümü"
+msgid "Generate"
+msgstr "Oluştur"
 
 msgid "Gestational age"
 msgstr "Gebelik yaşı"
 
-msgid "w"
-msgstr "hafta"
+msgid "Gestational age (weeks)"
+msgstr "Gebelik yaşı (hafta)"
 
-msgid "Cohort"
-msgstr "Kohort"
+msgid "Gestational age figure"
+msgstr "Gebelik yaşı grafiği"
 
-msgid "from {{from}}"
-msgstr "{{from}} tarihinden itibaren"
+msgid "ID"
+msgstr "Kimlik"
 
-msgid "until {{to}}"
-msgstr "{{to}} tarihine kadar"
+msgid "Incidence density table"
+msgstr "İnsidans dansitesi tablosu"
 
-msgid "All periods"
-msgstr "Tüm dönemler"
+msgid "Include introduction texts"
+msgstr "Giriş metinlerini dahil et"
+
+msgid "Include methods texts"
+msgstr "Yöntem metinlerini dahil et"
+
+msgid "Include non-core patients"
+msgstr "Temel modül dışındaki hastaları dahil et"
+
+msgid "Include outlier interpretation"
+msgstr "Aykırı değerlerin yorumunu dahil et"
+
+msgid "Include test data"
+msgstr "Test verilerini dahil et"
+
+msgid "Infectious agent detection rate table"
+msgstr "Etken saptanma oranı tablosu"
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Leave blank to use this app's language if the report is available in it, and English otherwise."
+msgstr "Boş bırakırsanız bu uygulamanın dili kullanılır; rapor bu dilde mevcut değilse İngilizce hazırlanır."
+
+msgid "Leave empty to validate every department you can see."
+msgstr "Görebildiğiniz tüm ünitelerin verilerini doğrulamak için boş bırakın."
+
+msgid "Live-fetch filters (admins only)"
+msgstr "Güncel veri filtreleri (yalnızca yöneticiler)"
+
+msgid "Loading the validation rules"
+msgstr "Doğrulama kuralları alınıyor"
+
+msgid "Minimal"
+msgstr "Asgari"
+
+msgid "More options"
+msgstr "Diğer seçenekler"
+
+msgid "No NeoIPC access"
+msgstr "NeoIPC erişiminiz yok"
+
+msgid "No benchmark"
+msgstr "Karşılaştırma yok"
+
+msgid "No benchmark selected"
+msgstr "Karşılaştırma veri seti seçilmedi"
+
+msgid "No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override."
+msgstr "Kohortunuza ve ülkenize tam olarak uyan bir veri seti bulunamadı; mevcut olanların en yakını seçildi. Başka bir veri seti kullanmak için “Veri setini elle seç” seçeneğine geçin."
+
+msgid "No department is selected now, so the report covers all of them."
+msgstr "Şu anda hiçbir ünite seçili değil, bu nedenle rapor tüm üniteleri kapsar."
+
+msgid "No items."
+msgstr "Kayıt yok."
+
+msgid "No longer selected, because no longer available: {{departments}}"
+msgstr "Artık mevcut olmadığı için seçimden çıkan üniteler: {{departments}}"
+
+msgid "No longer selected, because test data are not included: {{departments}}"
+msgstr "Test verileri dahil edilmediği için seçimden çıkan üniteler: {{departments}}"
+
+msgid "No match"
+msgstr "Sonuç bulunamadı"
+
+msgid "No reference datasets"
+msgstr "Referans veri seti yok"
+
+msgid "No saved reference datasets are available yet."
+msgstr "Henüz kayıtlı bir referans veri seti yok."
+
+msgid "No selectable departments"
+msgstr "Seçilebilecek ünite yok"
+
+msgid "No {{singular}} uploaded."
+msgstr "Yüklenmiş {{singular}} yok."
+
+msgid "None"
+msgstr "Hiçbiri"
+
+msgid "None — show only your data"
+msgstr "Yok – yalnızca sizin verileriniz gösterilir"
+
+msgid "One of the values contains characters that are not allowed."
+msgstr "Değerlerden biri izin verilmeyen karakterler içeriyor."
+
+msgid "Online — pull current DHIS2 data"
+msgstr "Çevrim içi – DHIS2’deki güncel verileri al"
+
+msgid "Open navigation menu"
+msgstr "Gezinme menüsünü aç"
+
+msgid "Operator-facing label that appears in the picker on the Reference Report form."
+msgstr "Raporu oluşturanların Referans Raporu formundaki seçim listesinde gördüğü ad."
+
+msgid "Optional; blank uses a timestamp-based default."
+msgstr "İsteğe bağlı; boş bırakılırsa tarih ve saatten oluşan varsayılan bir ad kullanılır."
+
+msgid "Organism resistance rate table"
+msgstr "Etkenlere göre direnç oranı tablosu"
+
+msgid "Output format"
+msgstr "Çıktı biçimi"
+
+msgid "Partner Report"
+msgstr "Katılımcı Raporu"
+
+msgid "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
+msgstr "Rapordaki hasta bağlantıları {{address}} adresine yönlendirir. Herkese açık bir DHIS2 adresi tanımlanmadığı için raporlama hizmetinin verileri okuduğu DHIS2 adresi kullanılır."
+
+msgid "Patient links in the report point to {{address}}."
+msgstr "Rapordaki hasta bağlantıları {{address}} adresine yönlendirir."
+
+msgid "Patient population filters"
+msgstr "Hasta popülasyonu filtreleri"
+
+msgid "Period"
+msgstr "Dönem"
+
+msgid "Pick a pre-computed reference dataset to render."
+msgstr "Rapor için önceden hesaplanmış bir referans veri seti seçin."
+
+msgid "Please correct the highlighted fields"
+msgstr "Lütfen işaretli alanları düzeltin"
+
+msgid "Please select a data file before submitting."
+msgstr "Göndermeden önce lütfen bir veri dosyası seçin."
+
+msgid "Rate"
+msgstr "Yalnızca hız için"
+
+msgid "Reference Report"
+msgstr "Referans Raporu"
+
+msgid "Reference data"
+msgstr "Referans verileri"
+
+msgid "Reference dataset"
+msgstr "Referans veri seti"
+
+msgid "Reference dataset to compare against"
+msgstr "Karşılaştırmada kullanılacak referans veri seti"
+
+msgid "Reference datasets"
+msgstr "Referans veri setleri"
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "Rendering report…"
+msgstr "Rapor oluşturuluyor…"
+
+msgid "Replace"
+msgstr "Değiştir"
+
+msgid "Report language"
+msgstr "Rapor dili"
+
+msgid "Report rendering failed"
+msgstr "Rapor oluşturulamadı"
+
+msgid "Reporting period"
+msgstr "Raporlama dönemi"
+
+msgid "Resistant pathogen infection rate table"
+msgstr "Dirençli etkenlere bağlı enfeksiyon oranı tablosu"
+
+msgid "Risk density rate table"
+msgstr "Risk faktörleri ve koruyucu faktörler tablosu"
+
+msgid "Rule {{id}}"
+msgstr "Kural {{id}}"
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "Secondary BSI rate table"
+msgstr "Sekonder KDE oranı tablosu"
+
+msgid "Select all"
+msgstr "Tümünü seç"
+
+msgid "Select at least one department."
+msgstr "En az bir ünite seçin."
+
+msgid "Select at least one validation rule."
+msgstr "En az bir doğrulama kuralı seçin."
+
+msgid "Size"
+msgstr "Boyut"
+
+msgid "Skip"
+msgstr "Atla"
+
+msgid "Something went wrong while generating the report. Please try again."
+msgstr "Rapor oluşturulurken bir hata oluştu. Lütfen yeniden deneyin."
+
+msgid "Surgical procedure rate table"
+msgstr "Cerrahi prosedür hızı tablosu"
+
+msgid "The \"from\" value must not exceed the \"to\" value."
+msgstr "“Başlangıç” değeri “Bitiş” değerinden büyük olmamalıdır."
+
+msgid "The address the patient links point to could not be loaded."
+msgstr "Hasta bağlantılarının yönlendirdiği adres alınamadı."
+
+msgid "The content presets could not be loaded; each content option below can be set by hand."
+msgstr "İçerik ön ayarları alınamadı; aşağıdaki içerik seçeneklerinin her birini elle ayarlayabilirsiniz."
+
+msgid "The download has started."
+msgstr "İndirme başladı."
+
+msgid "The entry has been deleted."
+msgstr "Kayıt silindi."
+
+msgid "The file has been removed."
+msgstr "Dosya kaldırıldı."
+
+msgid "The file has been uploaded."
+msgstr "Dosya yüklendi."
+
+msgid "The report applies every rule."
+msgstr "Rapor tüm kuralları uygular."
+
+msgid "The report is not available in the requested format or language."
+msgstr "Rapor, istenen biçimde veya dilde mevcut değil."
+
+msgid "The report is ready."
+msgstr "Rapor hazır."
+
+msgid "The request could not be completed."
+msgstr "İstek tamamlanamadı."
+
+msgid "The request was not valid."
+msgstr "İstek geçerli değildi."
+
+msgid "The requested item no longer exists."
+msgstr "İstenen kayıt artık yok."
+
+msgid "The rule list could not be loaded"
+msgstr "Kural listesi alınamadı"
+
+msgid "The selected benchmark dataset is no longer available — choose another."
+msgstr "Seçilen karşılaştırma veri seti artık mevcut değil – başka bir veri seti seçin."
+
+msgid "The selected confidence-interval option is not valid."
+msgstr "Güven aralıkları için seçilen değer geçerli değil."
+
+msgid "The selected report language is not available."
+msgstr "Seçilen rapor dili mevcut değil."
+
+msgid "The start date must not be after the end date."
+msgstr "Başlangıç tarihi bitiş tarihinden sonra olmamalıdır."
+
+msgid "The uploaded data file already determines the department, so a department cannot be chosen as well."
+msgstr "Yüklenen veri dosyası üniteyi zaten belirliyor; bu nedenle ayrıca ünite seçilemez."
+
+msgid "The uploaded file is not a valid reference dataset."
+msgstr "Yüklenen dosya geçerli bir referans veri seti değil."
+
+msgid "The uploaded file type is not supported."
+msgstr "Yüklenen dosyanın türü desteklenmiyor."
+
+msgid "The validation exception list was not stored —"
+msgstr "Doğrulama istisnaları listesi kaydedilmedi –"
+
+msgid "The validation exception list was not stored, because it is not valid."
+msgstr "Doğrulama istisnaları listesi geçerli olmadığı için kaydedilmedi."
+
+msgid "These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports."
+msgstr "DHIS2 meta verilerinde `code` değeri tanımlı olmadığı için bu organizasyon birimleri seçilemez. Raporlara dahil edilebilmeleri için NeoIPC meta verilerinden sorumlu kişilerden bir kod eklemelerini isteyin."
+
+msgid "To"
+msgstr "Bitiş"
+
+msgid "Unknown error"
+msgstr "Bilinmeyen hata"
+
+msgid "Upload"
+msgstr "Yükle"
+
+msgid "Upload partner data file (JSON)"
+msgstr "Katılımcı veri dosyasını yükle (JSON)"
+
+msgid "Uploaded"
+msgstr "Yüklenme tarihi"
+
+msgid "Used when no saved reference dataset is selected."
+msgstr "Kayıtlı bir referans veri seti seçilmediğinde kullanılır."
+
+msgid "Validation Report"
+msgstr "Doğrulama Raporu"
+
+msgid "Validation exception files"
+msgstr "Doğrulama istisnaları dosyaları"
+
+msgid "Validation exceptions"
+msgstr "Doğrulama istisnaları"
+
+msgid "Validation rules"
+msgstr "Doğrulama kuralları"
+
+msgid "View as HTML"
+msgstr "HTML olarak görüntüle"
+
+msgid "You do not have permission to perform this action."
+msgstr "Bu işlemi yapma yetkiniz yok."
+
+msgid "Your DHIS2 session has ended. Reload the page to sign in again."
+msgstr "DHIS2 oturumunuz sona erdi. Yeniden oturum açmak için sayfayı yenileyin."
+
+msgid "Your account has no organisation unit assigned, so there is nothing to choose from. Please ask the NeoIPC Surveillance support team to assign one."
+msgstr "Hesabınıza atanmış bir organizasyon birimi yok, bu nedenle seçilebilecek bir şey de yok. Lütfen NeoIPC Surveillance destek ekibinden bir birim atamasını isteyin."
 
 msgid "all patients"
 msgstr "tüm hastalar"
@@ -450,136 +555,46 @@ msgstr "tüm hastalar"
 msgid "core only"
 msgstr "yalnızca temel modül"
 
+msgid "elapsed {{seconds}}s"
+msgstr "{{seconds}} sn geçti"
+
+msgid "from {{from}}"
+msgstr "{{from}} tarihinden itibaren"
+
+msgid "g"
+msgstr "g"
+
 msgid "incl. test units"
 msgstr "test üniteleri dahil"
 
 msgid "no test units"
 msgstr "test üniteleri hariç"
 
-msgid "BW {{range}}"
-msgstr "Doğum ağırlığı {{range}}"
+msgid "reference dataset"
+msgstr "referans veri seti"
 
-msgid "GA {{range}}"
-msgstr "Gebelik yaşı {{range}}"
+msgid "until {{to}}"
+msgstr "{{to}} tarihine kadar"
 
-msgid "All countries"
-msgstr "Tüm ülkeler"
+msgid "uploaded {{when}}"
+msgstr "yüklenme tarihi: {{when}}"
 
-msgid "Country"
-msgstr "Ülke"
+msgid "validation exception file"
+msgstr "doğrulama istisnaları dosyası"
 
-msgid "Reference dataset"
-msgstr "Referans veri seti"
+msgid "w"
+msgstr "hafta"
 
-msgid "(none)"
-msgstr "(yok)"
-
-msgid "Pick a pre-computed reference dataset to render."
-msgstr "Rapor için önceden hesaplanmış bir referans veri seti seçin."
-
-msgid "Live-fetch filters (admins only)"
-msgstr "Güncel veri filtreleri (yalnızca yöneticiler)"
-
-msgid "Disabled — a saved dataset is selected above."
-msgstr "Devre dışı – yukarıda kayıtlı bir veri seti seçili."
-
-msgid "Used when no saved reference dataset is selected."
-msgstr "Kayıtlı bir referans veri seti seçilmediğinde kullanılır."
-
-msgid "Default patient filter"
-msgstr "Varsayılan hasta filtresi"
-
-msgid "Apply"
-msgstr "Uygula"
-
-msgid "Skip"
-msgstr "Atla"
-
-msgid "The \"from\" value must not exceed the \"to\" value."
-msgstr "“Başlangıç” değeri “Bitiş” değerinden büyük olmamalıdır."
-
-msgid "The start date must not be after the end date."
-msgstr "Başlangıç tarihi bitiş tarihinden sonra olmamalıdır."
-
-msgid "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
-msgstr "Erişebildiğiniz ünitelerin tümü test ünitesi. Bunları seçebilmek için “Diğer seçenekler” bölümündeki “Test verilerini dahil et” seçeneğini açın."
-
-msgid "Leave empty to validate every department you can see."
-msgstr "Görebildiğiniz tüm ünitelerin verilerini doğrulamak için boş bırakın."
-
-msgid "Validation rules"
-msgstr "Doğrulama kuralları"
-
-msgid "The rule list could not be loaded"
-msgstr "Kural listesi alınamadı"
-
-msgid "The report applies every rule."
-msgstr "Rapor tüm kuralları uygular."
-
-msgid "Loading the validation rules"
-msgstr "Doğrulama kuralları alınıyor"
-
-msgid "Select all"
-msgstr "Tümünü seç"
-
-msgid "Clear all"
-msgstr "Tüm seçimleri kaldır"
-
-msgid "Rule {{id}}"
-msgstr "Kural {{id}}"
-
-msgid "Apply the validation exceptions"
-msgstr "Doğrulama istisnalarını uygula"
-
-msgid "Add an appendix of unused validation exceptions"
-msgstr "Kullanılmayan doğrulama istisnalarını raporun ekinde listele"
-
-msgid "The address the patient links point to could not be loaded."
-msgstr "Hasta bağlantılarının yönlendirdiği adres alınamadı."
-
-msgid "Patient links in the report point to {{address}}."
-msgstr "Rapordaki hasta bağlantıları {{address}} adresine yönlendirir."
-
-msgid "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
-msgstr "Rapordaki hasta bağlantıları {{address}} adresine yönlendirir. Herkese açık bir DHIS2 adresi tanımlanmadığı için raporlama hizmetinin verileri okuduğu DHIS2 adresi kullanılır."
-
-msgid "Partner Report"
-msgstr "Katılımcı Raporu"
-
-msgid "Reference Report"
-msgstr "Referans Raporu"
-
-msgid "Validation Report"
-msgstr "Doğrulama Raporu"
-
-msgid "Rendering report…"
-msgstr "Rapor oluşturuluyor…"
-
-msgid "The report is ready."
-msgstr "Rapor hazır."
-
-msgid "The download has started."
-msgstr "İndirme başladı."
-
-msgid "Report rendering failed"
-msgstr "Rapor oluşturulamadı"
-
-msgid "elapsed {{seconds}}s"
-msgstr "{{seconds}} sn geçti"
-
-msgid "No NeoIPC access"
-msgstr "NeoIPC erişiminiz yok"
-
-msgid "Open navigation menu"
-msgstr "Gezinme menüsünü aç"
-
-msgctxt "Application title"
-msgid "__MANIFEST_APP_TITLE"
-msgstr "NeoIPC"
+msgid "{{number}} organisation unit(s) missing a code and not selectable"
+msgstr "Kodu olmadığı için seçilemeyen organizasyon birimi sayısı: {{number}}"
 
 msgctxt "Application description"
 msgid "__MANIFEST_APP_DESCRIPTION"
 msgstr "NeoIPC raporlarının oluşturulması ve yönetim işlemleri"
+
+msgctxt "Application title"
+msgid "__MANIFEST_APP_TITLE"
+msgstr "NeoIPC"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Partner Report"
@@ -590,12 +605,12 @@ msgid "__MANIFEST_SHORTCUT_Reference Report"
 msgstr "Referans Raporu"
 
 msgctxt "Title for shortcut used by command palette"
-msgid "__MANIFEST_SHORTCUT_Validation Report"
-msgstr "Doğrulama Raporu"
-
-msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Reference data"
 msgstr "Referans verileri"
+
+msgctxt "Title for shortcut used by command palette"
+msgid "__MANIFEST_SHORTCUT_Validation Report"
+msgstr "Doğrulama Raporu"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Validation exceptions"

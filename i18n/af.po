@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: NeoIPC-Support@charite.de\n"
-"POT-Creation-Date: 2026-12-26T09:53:29.334Z\n"
-"PO-Revision-Date: 2027-01-01 08:02+0000\n"
+"POT-Creation-Date: 2027-01-01T11:51:43.791Z\n"
+"PO-Revision-Date: 2027-01-02 09:36+0000\n"
 "Language-Team: Afrikaans <https://hosted.weblate.org/projects/neoipc/neoipc-app/af/>\n"
 "Language: af\n"
 "MIME-Version: 1.0\n"
@@ -15,326 +15,179 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-msgid "Upload"
-msgstr "Laai op"
-
-msgid "Action failed"
-msgstr "Aksie het misluk"
-
-msgid "The file has been uploaded."
-msgstr "Die lêer is opgelaai."
-
-msgid "Display name"
-msgstr "Vertoonnaam"
-
-msgid "Optional; blank uses a timestamp-based default."
-msgstr "Opsioneel; as u niks invul nie, word ’n versteknaam met datum en tyd gebruik."
-
-msgid "Choose file"
-msgstr "Kies lêer"
-
-msgid "Failed to load list"
-msgstr "Kon nie die lys laai nie"
-
-msgid "The entry has been deleted."
-msgstr "Die item is geskrap."
-
-msgid "No items."
-msgstr "Geen items nie."
-
-msgid "ID"
-msgstr "ID"
-
-msgid "Size"
-msgstr "Grootte"
-
-msgid "Uploaded"
-msgstr "Opgelaai op"
-
-msgid "Actions"
-msgstr "Aksies"
-
-msgid "Delete"
-msgstr "Skrap"
-
-msgid "..."
-msgstr "..."
-
-msgid "Current file"
-msgstr "Huidige lêer"
-
-msgid "Failed to load"
-msgstr "Kon nie laai nie"
-
-msgid "The file has been removed."
-msgstr "Die lêer is verwyder."
-
-msgid "No {{singular}} uploaded."
-msgstr "Geen {{singular}} opgelaai nie."
-
-msgid "uploaded {{when}}"
-msgstr "opgelaai op {{when}}"
-
-msgid "Remove"
-msgstr "Verwyder"
-
-msgid "Replace"
-msgstr "Vervang"
-
-msgid "Reference data"
-msgstr "Verwysingsdata"
-
-msgid "reference dataset"
-msgstr "verwysingsdatastel"
-
-msgid "Reference datasets"
-msgstr "Verwysingsdatastelle"
-
-msgid "Operator-facing label that appears in the picker on the Reference Report form."
-msgstr "Die naam wat gebruikers in die keuselys op die vorm vir die Verwysingsverslag sien."
-
-msgid "Reporting period"
-msgstr "Verslagtydperk"
-
-msgid "Countries"
-msgstr "Lande"
-
 msgid "(any)"
 msgstr "(alle)"
-
-msgid "Validation exceptions"
-msgstr "Valideringsuitsonderings"
-
-msgid "validation exception file"
-msgstr "lêer met valideringsuitsonderings"
-
-msgid "Validation exception files"
-msgstr "Lêers met valideringsuitsonderings"
-
-msgid "A label for administrators. The reports apply the stored list without showing its name."
-msgstr "’n Naam vir administrateurs. Die verslae pas die gestoorde lys toe sonder om die naam te wys."
-
-msgid "The validation exception list was not stored —"
-msgstr "Die lys valideringsuitsonderings is nie gestoor nie –"
-
-msgid "The validation exception list was not stored, because it is not valid."
-msgstr "Die lys valideringsuitsonderings is nie gestoor nie, omdat dit nie geldig is nie."
-
-msgid "Your DHIS2 session has ended. Reload the page to sign in again."
-msgstr "U DHIS2-sessie is verby. Herlaai die bladsy om weer aan te meld."
-
-msgid "Select at least one department."
-msgstr "Kies minstens een afdeling."
-
-msgid "Choose a data file to upload."
-msgstr "Kies ’n datalêer om op te laai."
-
-msgid "The selected confidence-interval option is not valid."
-msgstr "Die gekose opsie vir vertrouensintervalle is nie geldig nie."
-
-msgid "The selected benchmark dataset is no longer available — choose another."
-msgstr "Die gekose vergelykingsdatastel is nie meer beskikbaar nie – kies ’n ander een."
-
-msgid "The selected report language is not available."
-msgstr "Die gekose verslagtaal is nie beskikbaar nie."
-
-msgid "A saved reference dataset and live-fetch filters cannot be combined — clear one of them."
-msgstr "’n Gestoorde verwysingsdatastel en filters vir huidige data kan nie saam gebruik word nie – verwyder een van die twee."
-
-msgid "The uploaded data file already determines the department, so a department cannot be chosen as well."
-msgstr "Die opgelaaide datalêer bepaal reeds die afdeling; daarom kan u nie ook ’n afdeling kies nie."
-
-msgid "One of the values contains characters that are not allowed."
-msgstr "Een van die waardes bevat karakters wat nie toegelaat word nie."
-
-msgid "A validation rule you selected is no longer available. Reload the page to see the current rules."
-msgstr "’n Valideringsreël wat u gekies het, is nie meer beskikbaar nie. Herlaai die bladsy om die huidige reëls te sien."
-
-msgid "The uploaded file is not a valid reference dataset."
-msgstr "Die opgelaaide lêer is nie ’n geldige verwysingsdatastel nie."
-
-msgid "The uploaded file type is not supported."
-msgstr "Die opgelaaide lêer se tipe word nie ondersteun nie."
-
-msgid "The requested item no longer exists."
-msgstr "Die item wat u aangevra het, bestaan nie meer nie."
-
-msgid "You do not have permission to perform this action."
-msgstr "U het nie toestemming om hierdie aksie uit te voer nie."
-
-msgid "The request was not valid."
-msgstr "Die versoek was nie geldig nie."
-
-msgid "Something went wrong while generating the report. Please try again."
-msgstr "Iets het verkeerd geloop terwyl die verslag geskep is. Probeer asseblief weer."
-
-msgid "The report is not available in the requested format or language."
-msgstr "Die verslag is nie in die gevraagde formaat of taal beskikbaar nie."
-
-msgid "The request could not be completed."
-msgstr "Die versoek kon nie uitgevoer word nie."
-
-msgid "Select at least one validation rule."
-msgstr "Kies minstens een valideringsreël."
-
-msgid "Please select a data file before submitting."
-msgstr "Kies asseblief ’n datalêer voordat u die vorm indien."
-
-msgid "Failed to load NeoIPC app data"
-msgstr "Kon nie die data van die NeoIPC-toep laai nie"
-
-msgid "Unknown error"
-msgstr "Onbekende fout"
-
-msgid "All"
-msgstr "Alle"
-
-msgid "Rate"
-msgstr "Slegs by die koers"
-
-msgid "None"
-msgstr "Geen"
-
-msgid "Data validation summary table"
-msgstr "Opsommingstabel van die datavalidering"
-
-msgid "Birth weight figure"
-msgstr "Figuur oor geboortemassa"
-
-msgid "Gestational age figure"
-msgstr "Figuur oor gestasie-ouderdom"
-
-msgid "Incidence density table"
-msgstr "Tabel met invalsdigtheid"
-
-msgid "Device-associated incidence density table"
-msgstr "Tabel met invalsdigtheid van toestelgeassosieerde infeksies"
-
-msgid "Agent per infection rate table"
-msgstr "Tabel met die aantal infeksieverwekkers per infeksie"
-
-msgid "Infectious agent detection rate table"
-msgstr "Tabel met aantoonkoerse van infeksieverwekkers"
-
-msgid "Risk density rate table"
-msgstr "Tabel met blootstelling aan risiko- en beskermende faktore"
-
-msgid "Antibiotic utilization table"
-msgstr "Tabel met antibiotikagebruik"
-
-msgid "Surgical procedure rate table"
-msgstr "Tabel met koerse van chirurgiese prosedures"
-
-msgid "Resistant pathogen infection rate table"
-msgstr "Tabel met koerse van infeksies met weerstandige infeksieverwekkers"
-
-msgid "Organism resistance rate table"
-msgstr "Tabel met weerstandigheidskoerse per infeksieverwekker"
-
-msgid "Antibiotic resistance test rate table"
-msgstr "Tabel met toetskoerse vir antibiotikaweerstandigheid"
-
-msgid "Secondary BSI rate table"
-msgstr "Tabel met koerse van sekondêre BSI"
-
-msgid "From"
-msgstr "Van"
-
-msgid "To"
-msgstr "Tot"
-
-msgid "These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports."
-msgstr "Hierdie organisasie-eenhede kan nie gekies word nie, omdat hulle geen `code` in die DHIS2-metadata het nie. Vra die span wat die NeoIPC-metadata onderhou om ’n kode by te voeg, sodat die eenhede in verslae ingesluit kan word."
-
-msgid "Failed to load organisation units —"
-msgstr "Kon nie die organisasie-eenhede laai nie –"
-
-msgid "Clear"
-msgstr "Wis keuse"
-
-msgid "Search"
-msgstr "Soek"
-
-msgid "No match"
-msgstr "Niks gevind nie"
-
-msgid "Patient population filters"
-msgstr "Filters vir die pasiëntpopulasie"
-
-msgid "Birth weight (g)"
-msgstr "Geboortemassa (g)"
-
-msgid "Gestational age (weeks)"
-msgstr "Gestasie-ouderdom (weke)"
-
-msgid "Include non-core patients"
-msgstr "Sluit pasiënte buite die kernkohort in"
-
-msgid "Benchmark dataset"
-msgstr "Vergelykingsdatastel"
-
-msgid "Reference dataset to compare against"
-msgstr "Verwysingsdatastel om mee te vergelyk"
-
-msgid "Automatic — best match for these settings"
-msgstr "Outomaties – die datastel wat die beste by hierdie instellings pas"
-
-msgid "Choose a dataset manually"
-msgstr "Kies self ’n datastel"
-
-msgid "None — show only your data"
-msgstr "Geen – wys slegs u eie data"
-
-msgid "No benchmark"
-msgstr "Geen vergelykingsdata nie"
-
-msgid "No benchmark selected"
-msgstr "Geen vergelykingsdata gekies nie"
-
-msgid "Approximate match"
-msgstr "Stem nie presies ooreen nie"
-
-msgid "No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override."
-msgstr "Geen datastel het presies met u kohort en land ooreengestem nie; die beskikbare een wat die naaste kom, is gekies. Gebruik “Kies self ’n datastel” as u ’n ander een wil hê."
-
-msgid "No reference datasets"
-msgstr "Geen verwysingsdatastelle nie"
-
-msgid "No saved reference datasets are available yet."
-msgstr "Daar is nog geen gestoorde verwysingsdatastelle beskikbaar nie."
-
-msgid "Confidence intervals"
-msgstr "Vertrouensintervalle"
-
-msgid "Backend default if unset."
-msgstr "As u niks kies nie, geld die bediener se verstekinstelling."
 
 msgid "(backend default)"
 msgstr "(verstekinstelling van die bediener)"
 
-msgid "Include introduction texts"
-msgstr "Sluit inleidende tekste in"
+msgid "(none)"
+msgstr "(geen)"
 
-msgid "Include methods texts"
-msgstr "Sluit tekste oor die metodes in"
+msgid "(this app's language if available, otherwise English)"
+msgstr "(taal van hierdie toep indien beskikbaar, anders Engels)"
 
-msgid "Report language"
-msgstr "Verslagtaal"
+msgid "..."
+msgstr "..."
 
-msgid "Leave blank to use your DHIS2 interface language if the report is available in it, and English otherwise."
-msgstr "As u niks kies nie, is die verslag in die taal van u DHIS2-koppelvlak as dit in daardie taal beskikbaar is, en anders in Engels."
+msgid "A label for administrators. The reports apply the stored list without showing its name."
+msgstr "’n Naam vir administrateurs. Die verslae pas die gestoorde lys toe sonder om die naam te wys."
 
-msgid "(interface language if available, otherwise English)"
-msgstr "(taal van die koppelvlak indien beskikbaar, anders Engels)"
+msgid "A preset fills the content options below. Choose \"Custom\" to edit each one yourself."
+msgstr "’n Voorinstelling vul die inhoudsopsies hieronder in. Kies “Pasgemaak” om elkeen self te verander."
 
-msgid "Upload partner data file (JSON)"
-msgstr "Laai lêer met vennootdata op (JSON)"
+msgid "A saved reference dataset and live-fetch filters cannot be combined — clear one of them."
+msgstr "’n Gestoorde verwysingsdatastel en filters vir huidige data kan nie saam gebruik word nie – verwyder een van die twee."
 
-msgid "Output format"
-msgstr "Uitvoerformaat"
+msgid "A validation rule you selected is no longer available. Reload the page to see the current rules."
+msgstr "’n Valideringsreël wat u gekies het, is nie meer beskikbaar nie. Herlaai die bladsy om die huidige reëls te sien."
 
-msgid "View as HTML"
-msgstr "Bekyk as HTML"
+msgid "Action failed"
+msgstr "Aksie het misluk"
+
+msgid "Actions"
+msgstr "Aksies"
+
+msgid "Add an appendix of unused validation exceptions"
+msgstr "Voeg ’n bylaag met ongebruikte valideringsuitsonderings by"
+
+msgid "Advanced (admins only)"
+msgstr "Gevorderd (slegs vir administrateurs)"
+
+msgid "Agent per infection rate table"
+msgstr "Tabel met die aantal infeksieverwekkers per infeksie"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "All countries"
+msgstr "Alle lande"
+
+msgid "All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data."
+msgstr "Al die afdelings waartoe u toegang het, is toetsafdelings, en dié word nie in verslae ingesluit nie. Vra ’n administrateur om toetsdata in te sluit."
+
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under Advanced to select them."
+msgstr "Al die afdelings waartoe u toegang het, is toetsafdelings. Skakel “Sluit toetsdata in” onder “Gevorderd” aan om hulle te kies."
+
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
+msgstr "Al die afdelings waartoe u toegang het, is toetsafdelings. Skakel “Sluit toetsdata in” onder “Meer opsies” aan om hulle te kies."
+
+msgid "All periods"
+msgstr "Alle tydperke"
+
+msgid "An uploaded file already is this data."
+msgstr "’n Opgelaaide lêer bevat reeds presies hierdie data."
+
+msgid "Antibiotic resistance test rate table"
+msgstr "Tabel met toetskoerse vir antibiotikaweerstandigheid"
+
+msgid "Antibiotic utilization table"
+msgstr "Tabel met antibiotikagebruik"
+
+msgid "Any"
+msgstr "Enige"
+
+msgid "Apply"
+msgstr "Pas toe"
+
+msgid "Apply the validation exceptions"
+msgstr "Pas die valideringsuitsonderings toe"
+
+msgid "Approximate match"
+msgstr "Stem nie presies ooreen nie"
+
+msgid "Automatic — best match for these settings"
+msgstr "Outomaties – die datastel wat die beste by hierdie instellings pas"
+
+msgid "BW {{range}}"
+msgstr "BW {{range}}"
+
+msgid "Backend default if unset."
+msgstr "As u niks kies nie, geld die bediener se verstekinstelling."
+
+msgid "Benchmark"
+msgstr "Vergelykingsdata"
+
+msgid "Benchmark dataset"
+msgstr "Vergelykingsdatastel"
+
+msgid "Birth weight"
+msgstr "Geboortemassa"
+
+msgid "Birth weight (g)"
+msgstr "Geboortemassa (g)"
+
+msgid "Birth weight figure"
+msgstr "Figuur oor geboortemassa"
+
+msgid "Choose a data file to upload."
+msgstr "Kies ’n datalêer om op te laai."
+
+msgid "Choose a dataset manually"
+msgstr "Kies self ’n datastel"
+
+msgid "Choose file"
+msgstr "Kies lêer"
+
+msgid "Clear"
+msgstr "Wis keuse"
+
+msgid "Clear all"
+msgstr "Wis alle keuses"
+
+msgid "Cohort"
+msgstr "Kohort"
+
+msgid "Confidence intervals"
+msgstr "Vertrouensintervalle"
+
+msgid "Content"
+msgstr "Inhoud"
+
+msgid "Content preset"
+msgstr "Voorinstelling vir die inhoud"
+
+msgid "Countries"
+msgstr "Lande"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Current file"
+msgstr "Huidige lêer"
+
+msgid "Custom"
+msgstr "Pasgemaak"
+
+msgid "Data source"
+msgstr "Databron"
+
+msgid "Data validation summary table"
+msgstr "Opsommingstabel van die datavalidering"
+
+msgid "Default"
+msgstr "Verstek"
+
+msgid "Default patient filter"
+msgstr "Verstekfilter vir pasiënte"
+
+msgid "Delete"
+msgstr "Skrap"
+
+msgid "Department"
+msgstr "Afdeling"
+
+msgid "Departments"
+msgstr "Afdelings"
+
+msgid "Device-associated incidence density table"
+msgstr "Tabel met invalsdigtheid van toestelgeassosieerde infeksies"
+
+msgid "Disabled — a saved dataset is selected above."
+msgstr "Gedeaktiveer – ’n gestoorde datastel is hierbo gekies."
+
+msgid "Display name"
+msgstr "Vertoonnaam"
 
 msgid "Download as PDF"
 msgstr "Laai as PDF af"
@@ -342,107 +195,359 @@ msgstr "Laai as PDF af"
 msgid "Download report data as JSON"
 msgstr "Laai verslagdata as JSON af"
 
-msgid "Data source"
-msgstr "Databron"
+msgid "Failed to load"
+msgstr "Kon nie laai nie"
 
-msgid "Online — pull current DHIS2 data"
-msgstr "Aanlyn – haal die huidige data uit DHIS2"
+msgid "Failed to load NeoIPC app data"
+msgstr "Kon nie die data van die NeoIPC-toep laai nie"
 
-msgid "An uploaded file already is this data."
-msgstr "’n Opgelaaide lêer bevat reeds presies hierdie data."
+msgid "Failed to load list"
+msgstr "Kon nie die lys laai nie"
 
-msgid "Departments"
-msgstr "Afdelings"
+msgid "Failed to load organisation units —"
+msgstr "Kon nie die organisasie-eenhede laai nie –"
 
-msgid "No selectable departments"
-msgstr "Geen afdelings om van te kies nie"
-
-msgid "All departments in your scope are test units. Turn on \"Include test data\" under Advanced to select them."
-msgstr "Al die afdelings waartoe u toegang het, is toetsafdelings. Skakel “Sluit toetsdata in” onder “Gevorderd” aan om hulle te kies."
-
-msgid "All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data."
-msgstr "Al die afdelings waartoe u toegang het, is toetsafdelings, en dié word nie in verslae ingesluit nie. Vra ’n administrateur om toetsdata in te sluit."
-
-msgid "Department"
-msgstr "Afdeling"
-
-msgid "More options"
-msgstr "Meer opsies"
-
-msgid "Benchmark"
-msgstr "Vergelykingsdata"
-
-msgid "Content"
-msgstr "Inhoud"
-
-msgid "Language"
-msgstr "Taal"
-
-msgid "Advanced (admins only)"
-msgstr "Gevorderd (slegs vir administrateurs)"
-
-msgid "Include test data"
-msgstr "Sluit toetsdata in"
-
-msgid "Include outlier interpretation"
-msgstr "Sluit vertolking van uitskieters in"
-
-msgid "Please correct the highlighted fields"
-msgstr "Maak asseblief die gemerkte velde reg"
-
-msgid "Generate"
-msgstr "Skep verslag"
-
-msgid "Default"
-msgstr "Verstek"
-
-msgid "Minimal"
-msgstr "Minimaal"
+msgid "From"
+msgstr "Van"
 
 msgid "Full"
 msgstr "Volledig"
 
-msgid "Custom"
-msgstr "Pasgemaak"
+msgid "GA {{range}}"
+msgstr "GA {{range}}"
 
-msgid "Content preset"
-msgstr "Voorinstelling vir die inhoud"
-
-msgid "A preset fills the content options below. Choose \"Custom\" to edit each one yourself."
-msgstr "’n Voorinstelling vul die inhoudsopsies hieronder in. Kies “Pasgemaak” om elkeen self te verander."
-
-msgid "The content presets could not be loaded; each content option below can be set by hand."
-msgstr "Die voorinstellings vir die inhoud kon nie gelaai word nie; u kan elke inhoudsopsie hieronder self stel."
-
-msgid "Period"
-msgstr "Tydperk"
-
-msgid "Birth weight"
-msgstr "Geboortemassa"
-
-msgid "g"
-msgstr "g"
-
-msgid "Any"
-msgstr "Enige"
+msgid "Generate"
+msgstr "Skep verslag"
 
 msgid "Gestational age"
 msgstr "Gestasie-ouderdom"
 
-msgid "w"
-msgstr "wk."
+msgid "Gestational age (weeks)"
+msgstr "Gestasie-ouderdom (weke)"
 
-msgid "Cohort"
-msgstr "Kohort"
+msgid "Gestational age figure"
+msgstr "Figuur oor gestasie-ouderdom"
 
-msgid "from {{from}}"
-msgstr "vanaf {{from}}"
+msgid "ID"
+msgstr "ID"
 
-msgid "until {{to}}"
-msgstr "tot {{to}}"
+msgid "Incidence density table"
+msgstr "Tabel met invalsdigtheid"
 
-msgid "All periods"
-msgstr "Alle tydperke"
+msgid "Include introduction texts"
+msgstr "Sluit inleidende tekste in"
+
+msgid "Include methods texts"
+msgstr "Sluit tekste oor die metodes in"
+
+msgid "Include non-core patients"
+msgstr "Sluit pasiënte buite die kernkohort in"
+
+msgid "Include outlier interpretation"
+msgstr "Sluit vertolking van uitskieters in"
+
+msgid "Include test data"
+msgstr "Sluit toetsdata in"
+
+msgid "Infectious agent detection rate table"
+msgstr "Tabel met aantoonkoerse van infeksieverwekkers"
+
+msgid "Language"
+msgstr "Taal"
+
+msgid "Leave blank to use this app's language if the report is available in it, and English otherwise."
+msgstr "As u niks kies nie, is die verslag in die taal van hierdie toep as dit in daardie taal beskikbaar is, en anders in Engels."
+
+msgid "Leave empty to validate every department you can see."
+msgstr "Laat leeg om elke afdeling wat u kan sien, te valideer."
+
+msgid "Live-fetch filters (admins only)"
+msgstr "Filters vir huidige data (slegs vir administrateurs)"
+
+msgid "Loading the validation rules"
+msgstr "Valideringsreëls word gelaai"
+
+msgid "Minimal"
+msgstr "Minimaal"
+
+msgid "More options"
+msgstr "Meer opsies"
+
+msgid "No NeoIPC access"
+msgstr "Geen toegang tot NeoIPC nie"
+
+msgid "No benchmark"
+msgstr "Geen vergelykingsdata nie"
+
+msgid "No benchmark selected"
+msgstr "Geen vergelykingsdata gekies nie"
+
+msgid "No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override."
+msgstr "Geen datastel het presies met u kohort en land ooreengestem nie; die beskikbare een wat die naaste kom, is gekies. Gebruik “Kies self ’n datastel” as u ’n ander een wil hê."
+
+msgid "No department is selected now, so the report covers all of them."
+msgstr "Geen afdeling is nou gekies nie, en daarom dek die verslag al die afdelings."
+
+msgid "No items."
+msgstr "Geen items nie."
+
+msgid "No longer selected, because no longer available: {{departments}}"
+msgstr "Afdelings wat nie meer gekies is nie, omdat hulle nie meer beskikbaar is nie: {{departments}}"
+
+msgid "No longer selected, because test data are not included: {{departments}}"
+msgstr "Afdelings wat nie meer gekies is nie, omdat toetsdata nie ingesluit word nie: {{departments}}"
+
+msgid "No match"
+msgstr "Niks gevind nie"
+
+msgid "No reference datasets"
+msgstr "Geen verwysingsdatastelle nie"
+
+msgid "No saved reference datasets are available yet."
+msgstr "Daar is nog geen gestoorde verwysingsdatastelle beskikbaar nie."
+
+msgid "No selectable departments"
+msgstr "Geen afdelings om van te kies nie"
+
+msgid "No {{singular}} uploaded."
+msgstr "Geen {{singular}} opgelaai nie."
+
+msgid "None"
+msgstr "Geen"
+
+msgid "None — show only your data"
+msgstr "Geen – wys slegs u eie data"
+
+msgid "One of the values contains characters that are not allowed."
+msgstr "Een van die waardes bevat karakters wat nie toegelaat word nie."
+
+msgid "Online — pull current DHIS2 data"
+msgstr "Aanlyn – haal die huidige data uit DHIS2"
+
+msgid "Open navigation menu"
+msgstr "Maak navigasiekieslys oop"
+
+msgid "Operator-facing label that appears in the picker on the Reference Report form."
+msgstr "Die naam wat gebruikers in die keuselys op die vorm vir die Verwysingsverslag sien."
+
+msgid "Optional; blank uses a timestamp-based default."
+msgstr "Opsioneel; as u niks invul nie, word ’n versteknaam met datum en tyd gebruik."
+
+msgid "Organism resistance rate table"
+msgstr "Tabel met weerstandigheidskoerse per infeksieverwekker"
+
+msgid "Output format"
+msgstr "Uitvoerformaat"
+
+msgid "Partner Report"
+msgstr "Vennootverslag"
+
+msgid "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
+msgstr "Die pasiëntskakels in die verslag wys na {{address}}, die DHIS2-adres waarvandaan die verslagdiens lees, omdat geen openbare DHIS2-adres opgestel is nie."
+
+msgid "Patient links in the report point to {{address}}."
+msgstr "Die pasiëntskakels in die verslag wys na {{address}}."
+
+msgid "Patient population filters"
+msgstr "Filters vir die pasiëntpopulasie"
+
+msgid "Period"
+msgstr "Tydperk"
+
+msgid "Pick a pre-computed reference dataset to render."
+msgstr "Kies ’n vooraf berekende verwysingsdatastel waaruit die verslag geskep moet word."
+
+msgid "Please correct the highlighted fields"
+msgstr "Maak asseblief die gemerkte velde reg"
+
+msgid "Please select a data file before submitting."
+msgstr "Kies asseblief ’n datalêer voordat u die vorm indien."
+
+msgid "Rate"
+msgstr "Slegs by die koers"
+
+msgid "Reference Report"
+msgstr "Verwysingsverslag"
+
+msgid "Reference data"
+msgstr "Verwysingsdata"
+
+msgid "Reference dataset"
+msgstr "Verwysingsdatastel"
+
+msgid "Reference dataset to compare against"
+msgstr "Verwysingsdatastel om mee te vergelyk"
+
+msgid "Reference datasets"
+msgstr "Verwysingsdatastelle"
+
+msgid "Remove"
+msgstr "Verwyder"
+
+msgid "Rendering report…"
+msgstr "Verslag word geskep…"
+
+msgid "Replace"
+msgstr "Vervang"
+
+msgid "Report language"
+msgstr "Verslagtaal"
+
+msgid "Report rendering failed"
+msgstr "Kon nie die verslag skep nie"
+
+msgid "Reporting period"
+msgstr "Verslagtydperk"
+
+msgid "Resistant pathogen infection rate table"
+msgstr "Tabel met koerse van infeksies met weerstandige infeksieverwekkers"
+
+msgid "Risk density rate table"
+msgstr "Tabel met blootstelling aan risiko- en beskermende faktore"
+
+msgid "Rule {{id}}"
+msgstr "Reël {{id}}"
+
+msgid "Search"
+msgstr "Soek"
+
+msgid "Secondary BSI rate table"
+msgstr "Tabel met koerse van sekondêre BSI"
+
+msgid "Select all"
+msgstr "Kies alles"
+
+msgid "Select at least one department."
+msgstr "Kies minstens een afdeling."
+
+msgid "Select at least one validation rule."
+msgstr "Kies minstens een valideringsreël."
+
+msgid "Size"
+msgstr "Grootte"
+
+msgid "Skip"
+msgstr "Moenie toepas nie"
+
+msgid "Something went wrong while generating the report. Please try again."
+msgstr "Iets het verkeerd geloop terwyl die verslag geskep is. Probeer asseblief weer."
+
+msgid "Surgical procedure rate table"
+msgstr "Tabel met koerse van chirurgiese prosedures"
+
+msgid "The \"from\" value must not exceed the \"to\" value."
+msgstr "Die waarde by “Van” mag nie groter wees as die waarde by “Tot” nie."
+
+msgid "The address the patient links point to could not be loaded."
+msgstr "Die adres waarna die pasiëntskakels wys, kon nie gelaai word nie."
+
+msgid "The content presets could not be loaded; each content option below can be set by hand."
+msgstr "Die voorinstellings vir die inhoud kon nie gelaai word nie; u kan elke inhoudsopsie hieronder self stel."
+
+msgid "The download has started."
+msgstr "Die aflaai het begin."
+
+msgid "The entry has been deleted."
+msgstr "Die item is geskrap."
+
+msgid "The file has been removed."
+msgstr "Die lêer is verwyder."
+
+msgid "The file has been uploaded."
+msgstr "Die lêer is opgelaai."
+
+msgid "The report applies every rule."
+msgstr "Die verslag pas elke reël toe."
+
+msgid "The report is not available in the requested format or language."
+msgstr "Die verslag is nie in die gevraagde formaat of taal beskikbaar nie."
+
+msgid "The report is ready."
+msgstr "Die verslag is gereed."
+
+msgid "The request could not be completed."
+msgstr "Die versoek kon nie uitgevoer word nie."
+
+msgid "The request was not valid."
+msgstr "Die versoek was nie geldig nie."
+
+msgid "The requested item no longer exists."
+msgstr "Die item wat u aangevra het, bestaan nie meer nie."
+
+msgid "The rule list could not be loaded"
+msgstr "Kon nie die lys van reëls laai nie"
+
+msgid "The selected benchmark dataset is no longer available — choose another."
+msgstr "Die gekose vergelykingsdatastel is nie meer beskikbaar nie – kies ’n ander een."
+
+msgid "The selected confidence-interval option is not valid."
+msgstr "Die gekose opsie vir vertrouensintervalle is nie geldig nie."
+
+msgid "The selected report language is not available."
+msgstr "Die gekose verslagtaal is nie beskikbaar nie."
+
+msgid "The start date must not be after the end date."
+msgstr "Die begindatum mag nie ná die einddatum wees nie."
+
+msgid "The uploaded data file already determines the department, so a department cannot be chosen as well."
+msgstr "Die opgelaaide datalêer bepaal reeds die afdeling; daarom kan u nie ook ’n afdeling kies nie."
+
+msgid "The uploaded file is not a valid reference dataset."
+msgstr "Die opgelaaide lêer is nie ’n geldige verwysingsdatastel nie."
+
+msgid "The uploaded file type is not supported."
+msgstr "Die opgelaaide lêer se tipe word nie ondersteun nie."
+
+msgid "The validation exception list was not stored —"
+msgstr "Die lys valideringsuitsonderings is nie gestoor nie –"
+
+msgid "The validation exception list was not stored, because it is not valid."
+msgstr "Die lys valideringsuitsonderings is nie gestoor nie, omdat dit nie geldig is nie."
+
+msgid "These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports."
+msgstr "Hierdie organisasie-eenhede kan nie gekies word nie, omdat hulle geen `code` in die DHIS2-metadata het nie. Vra die span wat die NeoIPC-metadata onderhou om ’n kode by te voeg, sodat die eenhede in verslae ingesluit kan word."
+
+msgid "To"
+msgstr "Tot"
+
+msgid "Unknown error"
+msgstr "Onbekende fout"
+
+msgid "Upload"
+msgstr "Laai op"
+
+msgid "Upload partner data file (JSON)"
+msgstr "Laai lêer met vennootdata op (JSON)"
+
+msgid "Uploaded"
+msgstr "Opgelaai op"
+
+msgid "Used when no saved reference dataset is selected."
+msgstr "Word gebruik wanneer geen gestoorde verwysingsdatastel gekies is nie."
+
+msgid "Validation Report"
+msgstr "Valideringsverslag"
+
+msgid "Validation exception files"
+msgstr "Lêers met valideringsuitsonderings"
+
+msgid "Validation exceptions"
+msgstr "Valideringsuitsonderings"
+
+msgid "Validation rules"
+msgstr "Valideringsreëls"
+
+msgid "View as HTML"
+msgstr "Bekyk as HTML"
+
+msgid "You do not have permission to perform this action."
+msgstr "U het nie toestemming om hierdie aksie uit te voer nie."
+
+msgid "Your DHIS2 session has ended. Reload the page to sign in again."
+msgstr "U DHIS2-sessie is verby. Herlaai die bladsy om weer aan te meld."
+
+msgid "Your account has no organisation unit assigned, so there is nothing to choose from. Please ask the NeoIPC Surveillance support team to assign one."
+msgstr "Geen organisasie-eenheid is aan u rekening toegewys nie, en daarom is daar niks om van te kies nie. Vra asseblief die ondersteuningspan van die NeoIPC Surveillance om een toe te wys."
 
 msgid "all patients"
 msgstr "alle pasiënte"
@@ -450,136 +555,46 @@ msgstr "alle pasiënte"
 msgid "core only"
 msgstr "slegs kernkohort"
 
+msgid "elapsed {{seconds}}s"
+msgstr "{{seconds}} s verstreke"
+
+msgid "from {{from}}"
+msgstr "vanaf {{from}}"
+
+msgid "g"
+msgstr "g"
+
 msgid "incl. test units"
 msgstr "insl. toetsafdelings"
 
 msgid "no test units"
 msgstr "sonder toetsafdelings"
 
-msgid "BW {{range}}"
-msgstr "BW {{range}}"
+msgid "reference dataset"
+msgstr "verwysingsdatastel"
 
-msgid "GA {{range}}"
-msgstr "GA {{range}}"
+msgid "until {{to}}"
+msgstr "tot {{to}}"
 
-msgid "All countries"
-msgstr "Alle lande"
+msgid "uploaded {{when}}"
+msgstr "opgelaai op {{when}}"
 
-msgid "Country"
-msgstr "Land"
+msgid "validation exception file"
+msgstr "lêer met valideringsuitsonderings"
 
-msgid "Reference dataset"
-msgstr "Verwysingsdatastel"
+msgid "w"
+msgstr "wk."
 
-msgid "(none)"
-msgstr "(geen)"
-
-msgid "Pick a pre-computed reference dataset to render."
-msgstr "Kies ’n vooraf berekende verwysingsdatastel waaruit die verslag geskep moet word."
-
-msgid "Live-fetch filters (admins only)"
-msgstr "Filters vir huidige data (slegs vir administrateurs)"
-
-msgid "Disabled — a saved dataset is selected above."
-msgstr "Gedeaktiveer – ’n gestoorde datastel is hierbo gekies."
-
-msgid "Used when no saved reference dataset is selected."
-msgstr "Word gebruik wanneer geen gestoorde verwysingsdatastel gekies is nie."
-
-msgid "Default patient filter"
-msgstr "Verstekfilter vir pasiënte"
-
-msgid "Apply"
-msgstr "Pas toe"
-
-msgid "Skip"
-msgstr "Moenie toepas nie"
-
-msgid "The \"from\" value must not exceed the \"to\" value."
-msgstr "Die waarde by “Van” mag nie groter wees as die waarde by “Tot” nie."
-
-msgid "The start date must not be after the end date."
-msgstr "Die begindatum mag nie ná die einddatum wees nie."
-
-msgid "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
-msgstr "Al die afdelings waartoe u toegang het, is toetsafdelings. Skakel “Sluit toetsdata in” onder “Meer opsies” aan om hulle te kies."
-
-msgid "Leave empty to validate every department you can see."
-msgstr "Laat leeg om elke afdeling wat u kan sien, te valideer."
-
-msgid "Validation rules"
-msgstr "Valideringsreëls"
-
-msgid "The rule list could not be loaded"
-msgstr "Kon nie die lys van reëls laai nie"
-
-msgid "The report applies every rule."
-msgstr "Die verslag pas elke reël toe."
-
-msgid "Loading the validation rules"
-msgstr "Valideringsreëls word gelaai"
-
-msgid "Select all"
-msgstr "Kies alles"
-
-msgid "Clear all"
-msgstr "Wis alle keuses"
-
-msgid "Rule {{id}}"
-msgstr "Reël {{id}}"
-
-msgid "Apply the validation exceptions"
-msgstr "Pas die valideringsuitsonderings toe"
-
-msgid "Add an appendix of unused validation exceptions"
-msgstr "Voeg ’n bylaag met ongebruikte valideringsuitsonderings by"
-
-msgid "The address the patient links point to could not be loaded."
-msgstr "Die adres waarna die pasiëntskakels wys, kon nie gelaai word nie."
-
-msgid "Patient links in the report point to {{address}}."
-msgstr "Die pasiëntskakels in die verslag wys na {{address}}."
-
-msgid "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
-msgstr "Die pasiëntskakels in die verslag wys na {{address}}, die DHIS2-adres waarvandaan die verslagdiens lees, omdat geen openbare DHIS2-adres opgestel is nie."
-
-msgid "Partner Report"
-msgstr "Vennootverslag"
-
-msgid "Reference Report"
-msgstr "Verwysingsverslag"
-
-msgid "Validation Report"
-msgstr "Valideringsverslag"
-
-msgid "Rendering report…"
-msgstr "Verslag word geskep…"
-
-msgid "The report is ready."
-msgstr "Die verslag is gereed."
-
-msgid "The download has started."
-msgstr "Die aflaai het begin."
-
-msgid "Report rendering failed"
-msgstr "Kon nie die verslag skep nie"
-
-msgid "elapsed {{seconds}}s"
-msgstr "{{seconds}} s verstreke"
-
-msgid "No NeoIPC access"
-msgstr "Geen toegang tot NeoIPC nie"
-
-msgid "Open navigation menu"
-msgstr "Maak navigasiekieslys oop"
-
-msgctxt "Application title"
-msgid "__MANIFEST_APP_TITLE"
-msgstr "NeoIPC"
+msgid "{{number}} organisation unit(s) missing a code and not selectable"
+msgstr "Organisasie-eenhede sonder ’n kode, wat nie gekies kan word nie: {{number}}"
 
 msgctxt "Application description"
 msgid "__MANIFEST_APP_DESCRIPTION"
 msgstr "Skep NeoIPC-verslae en voer administratiewe take uit"
+
+msgctxt "Application title"
+msgid "__MANIFEST_APP_TITLE"
+msgstr "NeoIPC"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Partner Report"
@@ -590,12 +605,12 @@ msgid "__MANIFEST_SHORTCUT_Reference Report"
 msgstr "Verwysingsverslag"
 
 msgctxt "Title for shortcut used by command palette"
-msgid "__MANIFEST_SHORTCUT_Validation Report"
-msgstr "Valideringsverslag"
-
-msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Reference data"
 msgstr "Verwysingsdata"
+
+msgctxt "Title for shortcut used by command palette"
+msgid "__MANIFEST_SHORTCUT_Validation Report"
+msgstr "Valideringsverslag"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Validation exceptions"

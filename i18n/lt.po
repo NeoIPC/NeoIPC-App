@@ -1,354 +1,190 @@
-# Brar Piening <brar@users.noreply.hosted.weblate.org>, 2026.
+# Brar Piening <brar@users.noreply.hosted.weblate.org>, 2026, 2027.
 msgid ""
 msgstr ""
 "Project-Id-Version: i18next-conv\n"
+"Report-Msgid-Bugs-To: NeoIPC-Support@charite.de\n"
+"POT-Creation-Date: 2027-01-01T11:51:43.791Z\n"
+"PO-Revision-Date: 2027-01-02 09:37+0000\n"
+"Language-Team: Lithuanian <https://hosted.weblate.org/projects/neoipc/neoipc-app/lt/>\n"
+"Language: lt\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"POT-Creation-Date: 2026-12-26T09:53:29.334Z\n"
-"PO-Revision-Date: 2026-12-29 14:54+0000\n"
-"Language: lt\n"
-"Language-Team: Lithuanian <https://hosted.weblate.org/projects/neoipc/neoipc-app/lt/>\n"
-"Report-Msgid-Bugs-To: NeoIPC-Support@charite.de\n"
-
-msgid "Upload"
-msgstr "Įkelti"
-
-msgid "Action failed"
-msgstr "Veiksmas nepavyko"
-
-msgid "The file has been uploaded."
-msgstr "Failas įkeltas."
-
-msgid "Display name"
-msgstr "Rodomas pavadinimas"
-
-msgid "Optional; blank uses a timestamp-based default."
-msgstr "Neprivaloma; jei paliksite tuščią, pavadinimas bus sudarytas pagal datą ir laiką."
-
-msgid "Choose file"
-msgstr "Pasirinkti failą"
-
-msgid "Failed to load list"
-msgstr "Nepavyko gauti sąrašo"
-
-msgid "The entry has been deleted."
-msgstr "Įrašas ištrintas."
-
-msgid "No items."
-msgstr "Įrašų nėra."
-
-msgid "ID"
-msgstr "ID"
-
-msgid "Size"
-msgstr "Dydis"
-
-msgid "Uploaded"
-msgstr "Įkelta"
-
-msgid "Actions"
-msgstr "Veiksmai"
-
-msgid "Delete"
-msgstr "Ištrinti"
-
-msgid "..."
-msgstr "..."
-
-msgid "Current file"
-msgstr "Dabartinis failas"
-
-msgid "Failed to load"
-msgstr "Nepavyko gauti duomenų"
-
-msgid "The file has been removed."
-msgstr "Failas pašalintas."
-
-msgid "No {{singular}} uploaded."
-msgstr "Neįkelta: {{singular}}."
-
-msgid "uploaded {{when}}"
-msgstr "įkelta {{when}}"
-
-msgid "Remove"
-msgstr "Pašalinti"
-
-msgid "Replace"
-msgstr "Pakeisti"
-
-msgid "Reference data"
-msgstr "Referenciniai duomenys"
-
-msgid "reference dataset"
-msgstr "referencinių duomenų rinkinys"
-
-msgid "Reference datasets"
-msgstr "Referencinių duomenų rinkiniai"
-
-msgid ""
-"Operator-facing label that appears in the picker on the Reference Report "
-"form."
-msgstr "Naudotojams skirtas pavadinimas, rodomas formos „Referencinių duomenų ataskaita“ pasirinkimo sąraše."
-
-msgid "Reporting period"
-msgstr "Ataskaitinis laikotarpis"
-
-msgid "Countries"
-msgstr "Šalys"
 
 msgid "(any)"
 msgstr "(visos)"
 
-msgid "Validation exceptions"
-msgstr "Patikros išimtys"
+msgid "(backend default)"
+msgstr "(numatytoji serverio nuostata)"
 
-msgid "validation exception file"
-msgstr "patikros išimčių failas"
+msgid "(none)"
+msgstr "(nepasirinktas)"
 
-msgid "Validation exception files"
-msgstr "Patikros išimčių failai"
+msgid "(this app's language if available, otherwise English)"
+msgstr "(šios programos kalba, jei ataskaita ja prieinama, kitu atveju – anglų)"
 
-msgid ""
-"A label for administrators. The reports apply the stored list without "
-"showing its name."
+msgid "..."
+msgstr "..."
+
+msgid "A label for administrators. The reports apply the stored list without showing its name."
 msgstr "Administratoriams skirtas pavadinimas. Išsaugotas sąrašas ataskaitose taikomas, bet jo pavadinimas nerodomas."
 
-msgid "The validation exception list was not stored —"
-msgstr "Patikros išimčių sąrašas neišsaugotas –"
+msgid "A preset fills the content options below. Choose \"Custom\" to edit each one yourself."
+msgstr "Šablonas nustato toliau pateiktas turinio parinktis. Jei norite kiekvieną keisti patys, pasirinkite „Pasirinktinis“."
 
-msgid "The validation exception list was not stored, because it is not valid."
-msgstr "Patikros išimčių sąrašas neišsaugotas, nes jis netinkamas."
-
-msgid "Your DHIS2 session has ended. Reload the page to sign in again."
-msgstr "Jūsų DHIS2 seansas baigėsi. Atnaujinkite puslapį ir prisijunkite iš naujo."
-
-msgid "Select at least one department."
-msgstr "Pasirinkite bent vieną skyrių."
-
-msgid "Choose a data file to upload."
-msgstr "Pasirinkite duomenų failą, kurį norite įkelti."
-
-msgid "The selected confidence-interval option is not valid."
-msgstr "Pasirinkta pasikliautinųjų intervalų parinktis netinkama."
-
-msgid "The selected benchmark dataset is no longer available — choose another."
-msgstr "Pasirinkto palyginimo duomenų rinkinio nebėra – pasirinkite kitą."
-
-msgid "The selected report language is not available."
-msgstr "Pasirinkta ataskaitos kalba neprieinama."
-
-msgid ""
-"A saved reference dataset and live-fetch filters cannot be combined — clear "
-"one of them."
+msgid "A saved reference dataset and live-fetch filters cannot be combined — clear one of them."
 msgstr "Išsaugoto referencinių duomenų rinkinio negalima naudoti kartu su dabartinių duomenų filtrais – atsisakykite vieno iš jų."
 
-msgid ""
-"The uploaded data file already determines the department, so a department "
-"cannot be chosen as well."
-msgstr "Skyrių jau nurodo įkeltas duomenų failas, todėl jo pasirinkti papildomai negalima."
-
-msgid "One of the values contains characters that are not allowed."
-msgstr "Vienoje iš reikšmių yra neleidžiamų ženklų."
-
-msgid ""
-"A validation rule you selected is no longer available. Reload the page to "
-"see the current rules."
+msgid "A validation rule you selected is no longer available. Reload the page to see the current rules."
 msgstr "Jūsų pasirinktos patikros taisyklės nebėra. Atnaujinkite puslapį, kad matytumėte dabartines taisykles."
 
-msgid "The uploaded file is not a valid reference dataset."
-msgstr "Įkeltas failas nėra tinkamas referencinių duomenų rinkinys."
+msgid "Action failed"
+msgstr "Veiksmas nepavyko"
 
-msgid "The uploaded file type is not supported."
-msgstr "Įkelto failo tipas nepalaikomas."
+msgid "Actions"
+msgstr "Veiksmai"
 
-msgid "The requested item no longer exists."
-msgstr "Prašomo įrašo nebėra."
+msgid "Add an appendix of unused validation exceptions"
+msgstr "Pridėti nepanaudotų patikros išimčių priedą"
 
-msgid "You do not have permission to perform this action."
-msgstr "Neturite teisės atlikti šio veiksmo."
-
-msgid "The request was not valid."
-msgstr "Užklausa netinkama."
-
-msgid "Something went wrong while generating the report. Please try again."
-msgstr "Rengiant ataskaitą įvyko klaida. Bandykite dar kartą."
-
-msgid "The report is not available in the requested format or language."
-msgstr "Ataskaita prašomu formatu arba prašoma kalba neprieinama."
-
-msgid "The request could not be completed."
-msgstr "Užklausos įvykdyti nepavyko."
-
-msgid "Select at least one validation rule."
-msgstr "Pasirinkite bent vieną patikros taisyklę."
-
-msgid "Please select a data file before submitting."
-msgstr "Prieš pateikdami užklausą pasirinkite duomenų failą."
-
-msgid "Failed to load NeoIPC app data"
-msgstr "Nepavyko gauti NeoIPC programos duomenų"
-
-msgid "Unknown error"
-msgstr "Nežinoma klaida"
-
-msgid "All"
-msgstr "Visi"
-
-msgid "Rate"
-msgstr "Tik prie dažnio"
-
-msgid "None"
-msgstr "Nerodyti"
-
-msgid "Data validation summary table"
-msgstr "Duomenų patikros suvestinė lentelė"
-
-msgid "Birth weight figure"
-msgstr "Gimimo svorio diagrama"
-
-msgid "Gestational age figure"
-msgstr "Gestacinio amžiaus diagrama"
-
-msgid "Incidence density table"
-msgstr "Sergamumo tankio lentelė"
-
-msgid "Device-associated incidence density table"
-msgstr "Su prietaisu susijusių infekcijų sergamumo tankio lentelė"
+msgid "Advanced (admins only)"
+msgstr "Išplėstinės parinktys (tik administratoriams)"
 
 msgid "Agent per infection rate table"
 msgstr "Sukėlėjų skaičiaus, tenkančio 100 infekcijų, lentelė"
 
-msgid "Infectious agent detection rate table"
-msgstr "Infekcijos sukėlėjų nustatymo dažnio lentelė"
+msgid "All"
+msgstr "Visi"
 
-msgid "Risk density rate table"
-msgstr "Rizikos ir apsauginių veiksnių lentelė"
+msgid "All countries"
+msgstr "Visos šalys"
 
-msgid "Antibiotic utilization table"
-msgstr "Antibiotikų vartojimo lentelė"
+msgid "All departments in your scope are test units, which are excluded from reports. Ask an administrator to include test data."
+msgstr "Visi jums prieinami skyriai yra testiniai, o tokie skyriai į ataskaitas neįtraukiami. Paprašykite administratoriaus įtraukti testinius duomenis."
 
-msgid "Surgical procedure rate table"
-msgstr "Chirurginių procedūrų dažnio lentelė"
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under Advanced to select them."
+msgstr "Visi jums prieinami skyriai yra testiniai. Kad galėtumėte juos pasirinkti, dalyje „Išplėstinės parinktys“ įjunkite „Įtraukti testinius duomenis“."
 
-msgid "Resistant pathogen infection rate table"
-msgstr "Atsparių sukėlėjų sukeltų infekcijų dažnio lentelė"
+msgid "All departments in your scope are test units. Turn on \"Include test data\" under More options to select them."
+msgstr "Visi jums prieinami skyriai yra testiniai. Kad galėtumėte juos pasirinkti, dalyje „Daugiau parinkčių“ įjunkite „Įtraukti testinius duomenis“."
 
-msgid "Organism resistance rate table"
-msgstr "Atsparumo dažnio pagal infekcijos sukėlėją lentelė"
+msgid "All periods"
+msgstr "Visi laikotarpiai"
+
+msgid "An uploaded file already is this data."
+msgstr "Įkeltame faile jau yra būtent šie duomenys."
 
 msgid "Antibiotic resistance test rate table"
 msgstr "Atsparumo antibiotikams tyrimų dažnio lentelė"
 
-msgid "Secondary BSI rate table"
-msgstr "Antrinės kraujo infekcijos dalies lentelė"
+msgid "Antibiotic utilization table"
+msgstr "Antibiotikų vartojimo lentelė"
 
-msgid "From"
-msgstr "Nuo"
+msgid "Any"
+msgstr "Be apribojimų"
 
-msgid "To"
-msgstr "Iki"
+msgid "Apply"
+msgstr "Taikyti"
 
-msgid ""
-"These org units cannot be picked because they have no `code` set in DHIS2 "
-"metadata. Ask the NeoIPC metadata maintainers to add a code so they can be "
-"included in reports."
-msgstr "Šių organizacinių vienetų pasirinkti negalima, nes DHIS2 metaduomenyse nenurodytas jų `code`. Paprašykite NeoIPC metaduomenų prižiūrėtojų pridėti kodą, kad šiuos vienetus būtų galima įtraukti į ataskaitas."
-
-msgid "Failed to load organisation units —"
-msgstr "Nepavyko gauti organizacinių vienetų –"
-
-msgid "Clear"
-msgstr "Išvalyti"
-
-msgid "Search"
-msgstr "Ieškoti"
-
-msgid "No match"
-msgstr "Atitikmenų nėra"
-
-msgid "Patient population filters"
-msgstr "Pacientų populiacijos filtrai"
-
-msgid "Birth weight (g)"
-msgstr "Gimimo svoris (g)"
-
-msgid "Gestational age (weeks)"
-msgstr "Gestacinis amžius (savaitėmis)"
-
-msgid "Include non-core patients"
-msgstr "Į ataskaitą įtraukti ir pagrindinei kohortai nepriklausančius pacientus"
-
-msgid "Benchmark dataset"
-msgstr "Palyginimo duomenų rinkinys"
-
-msgid "Reference dataset to compare against"
-msgstr "Referencinių duomenų rinkinys, su kuriuo lyginama"
-
-msgid "Automatic — best match for these settings"
-msgstr "Automatiškai – geriausiai šias nuostatas atitinkantis rinkinys"
-
-msgid "Choose a dataset manually"
-msgstr "Pasirinkti duomenų rinkinį rankiniu būdu"
-
-msgid "None — show only your data"
-msgstr "Nelyginti – rodyti tik jūsų duomenis"
-
-msgid "No benchmark"
-msgstr "Be palyginimo"
-
-msgid "No benchmark selected"
-msgstr "Palyginimo duomenų rinkinys nepasirinktas"
+msgid "Apply the validation exceptions"
+msgstr "Taikyti patikros išimtis"
 
 msgid "Approximate match"
 msgstr "Apytikris atitikmuo"
 
-msgid ""
-"No dataset matched your cohort and country exactly; the closest available "
-"was chosen. Switch to manual selection to override."
-msgstr "Nė vienas duomenų rinkinys tiksliai neatitiko jūsų kohortos ir šalies, todėl parinktas artimiausias iš esamų. Jei norite kito, spustelėkite „Pasirinkti duomenų rinkinį rankiniu būdu“."
+msgid "Automatic — best match for these settings"
+msgstr "Automatiškai – geriausiai šias nuostatas atitinkantis rinkinys"
 
-msgid "No reference datasets"
-msgstr "Referencinių duomenų rinkinių nėra"
-
-msgid "No saved reference datasets are available yet."
-msgstr "Išsaugotų referencinių duomenų rinkinių dar nėra."
-
-msgid "Confidence intervals"
-msgstr "Pasikliautinieji intervalai"
+msgid "BW {{range}}"
+msgstr "GS {{range}}"
 
 msgid "Backend default if unset."
 msgstr "Nepasirinkus taikoma numatytoji serverio nuostata."
 
-msgid "(backend default)"
-msgstr "(numatytoji serverio nuostata)"
+msgid "Benchmark"
+msgstr "Palyginimas"
 
-msgid "Include introduction texts"
-msgstr "Įtraukti įvadinius tekstus"
+msgid "Benchmark dataset"
+msgstr "Palyginimo duomenų rinkinys"
 
-msgid "Include methods texts"
-msgstr "Įtraukti metodų aprašymus"
+msgid "Birth weight"
+msgstr "Gimimo svoris"
 
-msgid "Report language"
-msgstr "Ataskaitos kalba"
+msgid "Birth weight (g)"
+msgstr "Gimimo svoris (g)"
 
-msgid ""
-"Leave blank to use your DHIS2 interface language if the report is available "
-"in it, and English otherwise."
-msgstr "Jei kalbos nepasirinksite, ataskaita bus parengta jūsų DHIS2 sąsajos kalba, o jei ta kalba ataskaitos nėra – anglų kalba."
+msgid "Birth weight figure"
+msgstr "Gimimo svorio diagrama"
 
-msgid "(interface language if available, otherwise English)"
-msgstr "(sąsajos kalba, jei ataskaita ja prieinama, kitu atveju – anglų)"
+msgid "Choose a data file to upload."
+msgstr "Pasirinkite duomenų failą, kurį norite įkelti."
 
-msgid "Upload partner data file (JSON)"
-msgstr "Įkelti partnerio duomenų failą (JSON)"
+msgid "Choose a dataset manually"
+msgstr "Pasirinkti duomenų rinkinį rankiniu būdu"
 
-msgid "Output format"
-msgstr "Išvesties formatas"
+msgid "Choose file"
+msgstr "Pasirinkti failą"
 
-msgid "View as HTML"
-msgstr "Peržiūrėti HTML formatu"
+msgid "Clear"
+msgstr "Išvalyti"
+
+msgid "Clear all"
+msgstr "Atšaukti visų pasirinkimą"
+
+msgid "Cohort"
+msgstr "Kohorta"
+
+msgid "Confidence intervals"
+msgstr "Pasikliautinieji intervalai"
+
+msgid "Content"
+msgstr "Turinys"
+
+msgid "Content preset"
+msgstr "Turinio šablonas"
+
+msgid "Countries"
+msgstr "Šalys"
+
+msgid "Country"
+msgstr "Šalis"
+
+msgid "Current file"
+msgstr "Dabartinis failas"
+
+msgid "Custom"
+msgstr "Pasirinktinis"
+
+msgid "Data source"
+msgstr "Duomenų šaltinis"
+
+msgid "Data validation summary table"
+msgstr "Duomenų patikros suvestinė lentelė"
+
+msgid "Default"
+msgstr "Numatytasis"
+
+msgid "Default patient filter"
+msgstr "Numatytasis pacientų filtras"
+
+msgid "Delete"
+msgstr "Ištrinti"
+
+msgid "Department"
+msgstr "Skyrius"
+
+msgid "Departments"
+msgstr "Skyriai"
+
+msgid "Device-associated incidence density table"
+msgstr "Su prietaisu susijusių infekcijų sergamumo tankio lentelė"
+
+msgid "Disabled — a saved dataset is selected above."
+msgstr "Išjungta – viršuje pasirinktas išsaugotas duomenų rinkinys."
+
+msgid "Display name"
+msgstr "Rodomas pavadinimas"
 
 msgid "Download as PDF"
 msgstr "Atsisiųsti PDF formatu"
@@ -356,115 +192,359 @@ msgstr "Atsisiųsti PDF formatu"
 msgid "Download report data as JSON"
 msgstr "Atsisiųsti ataskaitos duomenis JSON formatu"
 
-msgid "Data source"
-msgstr "Duomenų šaltinis"
+msgid "Failed to load"
+msgstr "Nepavyko gauti duomenų"
 
-msgid "Online — pull current DHIS2 data"
-msgstr "Tiesiogiai – gauti dabartinius DHIS2 duomenis"
+msgid "Failed to load NeoIPC app data"
+msgstr "Nepavyko gauti NeoIPC programos duomenų"
 
-msgid "An uploaded file already is this data."
-msgstr "Įkeltame faile jau yra būtent šie duomenys."
+msgid "Failed to load list"
+msgstr "Nepavyko gauti sąrašo"
 
-msgid "Departments"
-msgstr "Skyriai"
+msgid "Failed to load organisation units —"
+msgstr "Nepavyko gauti organizacinių vienetų –"
 
-msgid "No selectable departments"
-msgstr "Skyrių, kuriuos būtų galima pasirinkti, nėra"
-
-msgid ""
-"All departments in your scope are test units. Turn on \"Include test data\" "
-"under Advanced to select them."
-msgstr "Visi jums prieinami skyriai yra testiniai. Kad galėtumėte juos pasirinkti, dalyje „Išplėstinės parinktys“ įjunkite „Įtraukti testinius duomenis“."
-
-msgid ""
-"All departments in your scope are test units, which are excluded from "
-"reports. Ask an administrator to include test data."
-msgstr "Visi jums prieinami skyriai yra testiniai, o tokie skyriai į ataskaitas neįtraukiami. Paprašykite administratoriaus įtraukti testinius duomenis."
-
-msgid "Department"
-msgstr "Skyrius"
-
-msgid "More options"
-msgstr "Daugiau parinkčių"
-
-msgid "Benchmark"
-msgstr "Palyginimas"
-
-msgid "Content"
-msgstr "Turinys"
-
-msgid "Language"
-msgstr "Kalba"
-
-msgid "Advanced (admins only)"
-msgstr "Išplėstinės parinktys (tik administratoriams)"
-
-msgid "Include test data"
-msgstr "Įtraukti testinius duomenis"
-
-msgid "Include outlier interpretation"
-msgstr "Įtraukti išsiskiriančių reikšmių aiškinimą"
-
-msgid "Please correct the highlighted fields"
-msgstr "Pataisykite pažymėtus laukus"
-
-msgid "Generate"
-msgstr "Parengti"
-
-msgid "Default"
-msgstr "Numatytasis"
-
-msgid "Minimal"
-msgstr "Minimalus"
+msgid "From"
+msgstr "Nuo"
 
 msgid "Full"
 msgstr "Išsamus"
 
-msgid "Custom"
-msgstr "Pasirinktinis"
+msgid "GA {{range}}"
+msgstr "GA {{range}}"
 
-msgid "Content preset"
-msgstr "Turinio šablonas"
-
-msgid ""
-"A preset fills the content options below. Choose \"Custom\" to edit each "
-"one yourself."
-msgstr "Šablonas nustato toliau pateiktas turinio parinktis. Jei norite kiekvieną keisti patys, pasirinkite „Pasirinktinis“."
-
-msgid ""
-"The content presets could not be loaded; each content option below can be "
-"set by hand."
-msgstr "Nepavyko gauti turinio šablonų; kiekvieną toliau pateiktą turinio parinktį galima nustatyti rankiniu būdu."
-
-msgid "Period"
-msgstr "Laikotarpis"
-
-msgid "Birth weight"
-msgstr "Gimimo svoris"
-
-msgid "g"
-msgstr "g"
-
-msgid "Any"
-msgstr "Be apribojimų"
+msgid "Generate"
+msgstr "Parengti"
 
 msgid "Gestational age"
 msgstr "Gestacinis amžius"
 
-msgid "w"
-msgstr "sav."
+msgid "Gestational age (weeks)"
+msgstr "Gestacinis amžius (savaitėmis)"
 
-msgid "Cohort"
-msgstr "Kohorta"
+msgid "Gestational age figure"
+msgstr "Gestacinio amžiaus diagrama"
 
-msgid "from {{from}}"
-msgstr "nuo {{from}}"
+msgid "ID"
+msgstr "ID"
 
-msgid "until {{to}}"
-msgstr "iki {{to}}"
+msgid "Incidence density table"
+msgstr "Sergamumo tankio lentelė"
 
-msgid "All periods"
-msgstr "Visi laikotarpiai"
+msgid "Include introduction texts"
+msgstr "Įtraukti įvadinius tekstus"
+
+msgid "Include methods texts"
+msgstr "Įtraukti metodų aprašymus"
+
+msgid "Include non-core patients"
+msgstr "Į ataskaitą įtraukti ir pagrindinei kohortai nepriklausančius pacientus"
+
+msgid "Include outlier interpretation"
+msgstr "Įtraukti išsiskiriančių reikšmių aiškinimą"
+
+msgid "Include test data"
+msgstr "Įtraukti testinius duomenis"
+
+msgid "Infectious agent detection rate table"
+msgstr "Infekcijos sukėlėjų nustatymo dažnio lentelė"
+
+msgid "Language"
+msgstr "Kalba"
+
+msgid "Leave blank to use this app's language if the report is available in it, and English otherwise."
+msgstr "Jei kalbos nepasirinksite, ataskaita bus parengta šios programos kalba, o jei ta kalba ataskaitos nėra – anglų kalba."
+
+msgid "Leave empty to validate every department you can see."
+msgstr "Palikite lauką tuščią, jei norite tikrinti visų jums matomų skyrių duomenis."
+
+msgid "Live-fetch filters (admins only)"
+msgstr "Dabartinių duomenų filtrai (tik administratoriams)"
+
+msgid "Loading the validation rules"
+msgstr "Gaunamos patikros taisyklės"
+
+msgid "Minimal"
+msgstr "Minimalus"
+
+msgid "More options"
+msgstr "Daugiau parinkčių"
+
+msgid "No NeoIPC access"
+msgstr "Nėra prieigos prie NeoIPC"
+
+msgid "No benchmark"
+msgstr "Be palyginimo"
+
+msgid "No benchmark selected"
+msgstr "Palyginimo duomenų rinkinys nepasirinktas"
+
+msgid "No dataset matched your cohort and country exactly; the closest available was chosen. Switch to manual selection to override."
+msgstr "Nė vienas duomenų rinkinys tiksliai neatitiko jūsų kohortos ir šalies, todėl parinktas artimiausias iš esamų. Jei norite kito, spustelėkite „Pasirinkti duomenų rinkinį rankiniu būdu“."
+
+msgid "No department is selected now, so the report covers all of them."
+msgstr "Dabar nepasirinktas joks skyrius, todėl ataskaita apima visus skyrius."
+
+msgid "No items."
+msgstr "Įrašų nėra."
+
+msgid "No longer selected, because no longer available: {{departments}}"
+msgstr "Skyriai, kurie nebėra pasirinkti, nes nebėra prieinami: {{departments}}"
+
+msgid "No longer selected, because test data are not included: {{departments}}"
+msgstr "Skyriai, kurie nebėra pasirinkti, nes testiniai duomenys neįtraukiami: {{departments}}"
+
+msgid "No match"
+msgstr "Atitikmenų nėra"
+
+msgid "No reference datasets"
+msgstr "Referencinių duomenų rinkinių nėra"
+
+msgid "No saved reference datasets are available yet."
+msgstr "Išsaugotų referencinių duomenų rinkinių dar nėra."
+
+msgid "No selectable departments"
+msgstr "Skyrių, kuriuos būtų galima pasirinkti, nėra"
+
+msgid "No {{singular}} uploaded."
+msgstr "Neįkelta: {{singular}}."
+
+msgid "None"
+msgstr "Nerodyti"
+
+msgid "None — show only your data"
+msgstr "Nelyginti – rodyti tik jūsų duomenis"
+
+msgid "One of the values contains characters that are not allowed."
+msgstr "Vienoje iš reikšmių yra neleidžiamų ženklų."
+
+msgid "Online — pull current DHIS2 data"
+msgstr "Tiesiogiai – gauti dabartinius DHIS2 duomenis"
+
+msgid "Open navigation menu"
+msgstr "Atidaryti naršymo meniu"
+
+msgid "Operator-facing label that appears in the picker on the Reference Report form."
+msgstr "Naudotojams skirtas pavadinimas, rodomas formos „Referencinių duomenų ataskaita“ pasirinkimo sąraše."
+
+msgid "Optional; blank uses a timestamp-based default."
+msgstr "Neprivaloma; jei paliksite tuščią, pavadinimas bus sudarytas pagal datą ir laiką."
+
+msgid "Organism resistance rate table"
+msgstr "Atsparumo dažnio pagal infekcijos sukėlėją lentelė"
+
+msgid "Output format"
+msgstr "Išvesties formatas"
+
+msgid "Partner Report"
+msgstr "Partnerio ataskaita"
+
+msgid "Patient links in the report point to {{address}}, the DHIS2 address the reporting service reads from, because no public DHIS2 address is configured."
+msgstr "Viešas DHIS2 adresas nesukonfigūruotas, todėl ataskaitos nuorodos į pacientų įrašus veda į {{address}} – DHIS2 adresą, iš kurio duomenis skaito ataskaitų paslauga."
+
+msgid "Patient links in the report point to {{address}}."
+msgstr "Ataskaitos nuorodos į pacientų įrašus veda į {{address}}."
+
+msgid "Patient population filters"
+msgstr "Pacientų populiacijos filtrai"
+
+msgid "Period"
+msgstr "Laikotarpis"
+
+msgid "Pick a pre-computed reference dataset to render."
+msgstr "Pasirinkite iš anksto apskaičiuotą referencinių duomenų rinkinį, pagal kurį bus parengta ataskaita."
+
+msgid "Please correct the highlighted fields"
+msgstr "Pataisykite pažymėtus laukus"
+
+msgid "Please select a data file before submitting."
+msgstr "Prieš pateikdami užklausą pasirinkite duomenų failą."
+
+msgid "Rate"
+msgstr "Tik prie dažnio"
+
+msgid "Reference Report"
+msgstr "Referencinių duomenų ataskaita"
+
+msgid "Reference data"
+msgstr "Referenciniai duomenys"
+
+msgid "Reference dataset"
+msgstr "Referencinių duomenų rinkinys"
+
+msgid "Reference dataset to compare against"
+msgstr "Referencinių duomenų rinkinys, su kuriuo lyginama"
+
+msgid "Reference datasets"
+msgstr "Referencinių duomenų rinkiniai"
+
+msgid "Remove"
+msgstr "Pašalinti"
+
+msgid "Rendering report…"
+msgstr "Rengiama ataskaita…"
+
+msgid "Replace"
+msgstr "Pakeisti"
+
+msgid "Report language"
+msgstr "Ataskaitos kalba"
+
+msgid "Report rendering failed"
+msgstr "Nepavyko parengti ataskaitos"
+
+msgid "Reporting period"
+msgstr "Ataskaitinis laikotarpis"
+
+msgid "Resistant pathogen infection rate table"
+msgstr "Atsparių sukėlėjų sukeltų infekcijų dažnio lentelė"
+
+msgid "Risk density rate table"
+msgstr "Rizikos ir apsauginių veiksnių lentelė"
+
+msgid "Rule {{id}}"
+msgstr "Taisyklė {{id}}"
+
+msgid "Search"
+msgstr "Ieškoti"
+
+msgid "Secondary BSI rate table"
+msgstr "Antrinės kraujo infekcijos dalies lentelė"
+
+msgid "Select all"
+msgstr "Pasirinkti visas"
+
+msgid "Select at least one department."
+msgstr "Pasirinkite bent vieną skyrių."
+
+msgid "Select at least one validation rule."
+msgstr "Pasirinkite bent vieną patikros taisyklę."
+
+msgid "Size"
+msgstr "Dydis"
+
+msgid "Skip"
+msgstr "Netaikyti"
+
+msgid "Something went wrong while generating the report. Please try again."
+msgstr "Rengiant ataskaitą įvyko klaida. Bandykite dar kartą."
+
+msgid "Surgical procedure rate table"
+msgstr "Chirurginių procedūrų dažnio lentelė"
+
+msgid "The \"from\" value must not exceed the \"to\" value."
+msgstr "Reikšmė „Nuo“ negali būti didesnė už reikšmę „Iki“."
+
+msgid "The address the patient links point to could not be loaded."
+msgstr "Nepavyko gauti adreso, į kurį veda nuorodos į pacientų įrašus."
+
+msgid "The content presets could not be loaded; each content option below can be set by hand."
+msgstr "Nepavyko gauti turinio šablonų; kiekvieną toliau pateiktą turinio parinktį galima nustatyti rankiniu būdu."
+
+msgid "The download has started."
+msgstr "Atsisiuntimas prasidėjo."
+
+msgid "The entry has been deleted."
+msgstr "Įrašas ištrintas."
+
+msgid "The file has been removed."
+msgstr "Failas pašalintas."
+
+msgid "The file has been uploaded."
+msgstr "Failas įkeltas."
+
+msgid "The report applies every rule."
+msgstr "Ataskaitoje taikomos visos taisyklės."
+
+msgid "The report is not available in the requested format or language."
+msgstr "Ataskaita prašomu formatu arba prašoma kalba neprieinama."
+
+msgid "The report is ready."
+msgstr "Ataskaita parengta."
+
+msgid "The request could not be completed."
+msgstr "Užklausos įvykdyti nepavyko."
+
+msgid "The request was not valid."
+msgstr "Užklausa netinkama."
+
+msgid "The requested item no longer exists."
+msgstr "Prašomo įrašo nebėra."
+
+msgid "The rule list could not be loaded"
+msgstr "Nepavyko gauti taisyklių sąrašo"
+
+msgid "The selected benchmark dataset is no longer available — choose another."
+msgstr "Pasirinkto palyginimo duomenų rinkinio nebėra – pasirinkite kitą."
+
+msgid "The selected confidence-interval option is not valid."
+msgstr "Pasirinkta pasikliautinųjų intervalų parinktis netinkama."
+
+msgid "The selected report language is not available."
+msgstr "Pasirinkta ataskaitos kalba neprieinama."
+
+msgid "The start date must not be after the end date."
+msgstr "Pradžios data negali būti vėlesnė už pabaigos datą."
+
+msgid "The uploaded data file already determines the department, so a department cannot be chosen as well."
+msgstr "Skyrių jau nurodo įkeltas duomenų failas, todėl jo pasirinkti papildomai negalima."
+
+msgid "The uploaded file is not a valid reference dataset."
+msgstr "Įkeltas failas nėra tinkamas referencinių duomenų rinkinys."
+
+msgid "The uploaded file type is not supported."
+msgstr "Įkelto failo tipas nepalaikomas."
+
+msgid "The validation exception list was not stored —"
+msgstr "Patikros išimčių sąrašas neišsaugotas –"
+
+msgid "The validation exception list was not stored, because it is not valid."
+msgstr "Patikros išimčių sąrašas neišsaugotas, nes jis netinkamas."
+
+msgid "These org units cannot be picked because they have no `code` set in DHIS2 metadata. Ask the NeoIPC metadata maintainers to add a code so they can be included in reports."
+msgstr "Šių organizacinių vienetų pasirinkti negalima, nes DHIS2 metaduomenyse nenurodytas jų `code`. Paprašykite NeoIPC metaduomenų prižiūrėtojų pridėti kodą, kad šiuos vienetus būtų galima įtraukti į ataskaitas."
+
+msgid "To"
+msgstr "Iki"
+
+msgid "Unknown error"
+msgstr "Nežinoma klaida"
+
+msgid "Upload"
+msgstr "Įkelti"
+
+msgid "Upload partner data file (JSON)"
+msgstr "Įkelti partnerio duomenų failą (JSON)"
+
+msgid "Uploaded"
+msgstr "Įkelta"
+
+msgid "Used when no saved reference dataset is selected."
+msgstr "Taikoma, kai nepasirinktas joks išsaugotas referencinių duomenų rinkinys."
+
+msgid "Validation Report"
+msgstr "Duomenų patikros ataskaita"
+
+msgid "Validation exception files"
+msgstr "Patikros išimčių failai"
+
+msgid "Validation exceptions"
+msgstr "Patikros išimtys"
+
+msgid "Validation rules"
+msgstr "Patikros taisyklės"
+
+msgid "View as HTML"
+msgstr "Peržiūrėti HTML formatu"
+
+msgid "You do not have permission to perform this action."
+msgstr "Neturite teisės atlikti šio veiksmo."
+
+msgid "Your DHIS2 session has ended. Reload the page to sign in again."
+msgstr "Jūsų DHIS2 seansas baigėsi. Atnaujinkite puslapį ir prisijunkite iš naujo."
+
+msgid "Your account has no organisation unit assigned, so there is nothing to choose from. Please ask the NeoIPC Surveillance support team to assign one."
+msgstr "Jūsų paskyrai nepriskirtas joks organizacinis vienetas, todėl nėra iš ko rinktis. Paprašykite NeoIPC Surveillance pagalbos komandos jį priskirti."
 
 msgid "all patients"
 msgstr "visi pacientai"
@@ -472,140 +552,46 @@ msgstr "visi pacientai"
 msgid "core only"
 msgstr "tik pagrindinė kohorta"
 
+msgid "elapsed {{seconds}}s"
+msgstr "praėjo {{seconds}} s"
+
+msgid "from {{from}}"
+msgstr "nuo {{from}}"
+
+msgid "g"
+msgstr "g"
+
 msgid "incl. test units"
 msgstr "su testiniais skyriais"
 
 msgid "no test units"
 msgstr "be testinių skyrių"
 
-msgid "BW {{range}}"
-msgstr "GS {{range}}"
+msgid "reference dataset"
+msgstr "referencinių duomenų rinkinys"
 
-msgid "GA {{range}}"
-msgstr "GA {{range}}"
+msgid "until {{to}}"
+msgstr "iki {{to}}"
 
-msgid "All countries"
-msgstr "Visos šalys"
+msgid "uploaded {{when}}"
+msgstr "įkelta {{when}}"
 
-msgid "Country"
-msgstr "Šalis"
+msgid "validation exception file"
+msgstr "patikros išimčių failas"
 
-msgid "Reference dataset"
-msgstr "Referencinių duomenų rinkinys"
+msgid "w"
+msgstr "sav."
 
-msgid "(none)"
-msgstr "(nepasirinktas)"
-
-msgid "Pick a pre-computed reference dataset to render."
-msgstr "Pasirinkite iš anksto apskaičiuotą referencinių duomenų rinkinį, pagal kurį bus parengta ataskaita."
-
-msgid "Live-fetch filters (admins only)"
-msgstr "Dabartinių duomenų filtrai (tik administratoriams)"
-
-msgid "Disabled — a saved dataset is selected above."
-msgstr "Išjungta – viršuje pasirinktas išsaugotas duomenų rinkinys."
-
-msgid "Used when no saved reference dataset is selected."
-msgstr "Taikoma, kai nepasirinktas joks išsaugotas referencinių duomenų rinkinys."
-
-msgid "Default patient filter"
-msgstr "Numatytasis pacientų filtras"
-
-msgid "Apply"
-msgstr "Taikyti"
-
-msgid "Skip"
-msgstr "Netaikyti"
-
-msgid "The \"from\" value must not exceed the \"to\" value."
-msgstr "Reikšmė „Nuo“ negali būti didesnė už reikšmę „Iki“."
-
-msgid "The start date must not be after the end date."
-msgstr "Pradžios data negali būti vėlesnė už pabaigos datą."
-
-msgid ""
-"All departments in your scope are test units. Turn on \"Include test data\" "
-"under More options to select them."
-msgstr "Visi jums prieinami skyriai yra testiniai. Kad galėtumėte juos pasirinkti, dalyje „Daugiau parinkčių“ įjunkite „Įtraukti testinius duomenis“."
-
-msgid "Leave empty to validate every department you can see."
-msgstr "Palikite lauką tuščią, jei norite tikrinti visų jums matomų skyrių duomenis."
-
-msgid "Validation rules"
-msgstr "Patikros taisyklės"
-
-msgid "The rule list could not be loaded"
-msgstr "Nepavyko gauti taisyklių sąrašo"
-
-msgid "The report applies every rule."
-msgstr "Ataskaitoje taikomos visos taisyklės."
-
-msgid "Loading the validation rules"
-msgstr "Gaunamos patikros taisyklės"
-
-msgid "Select all"
-msgstr "Pasirinkti visas"
-
-msgid "Clear all"
-msgstr "Atšaukti visų pasirinkimą"
-
-msgid "Rule {{id}}"
-msgstr "Taisyklė {{id}}"
-
-msgid "Apply the validation exceptions"
-msgstr "Taikyti patikros išimtis"
-
-msgid "Add an appendix of unused validation exceptions"
-msgstr "Pridėti nepanaudotų patikros išimčių priedą"
-
-msgid "The address the patient links point to could not be loaded."
-msgstr "Nepavyko gauti adreso, į kurį veda nuorodos į pacientų įrašus."
-
-msgid "Patient links in the report point to {{address}}."
-msgstr "Ataskaitos nuorodos į pacientų įrašus veda į {{address}}."
-
-msgid ""
-"Patient links in the report point to {{address}}, the DHIS2 address the "
-"reporting service reads from, because no public DHIS2 address is configured."
-msgstr "Viešas DHIS2 adresas nesukonfigūruotas, todėl ataskaitos nuorodos į pacientų įrašus veda į {{address}} – DHIS2 adresą, iš kurio duomenis skaito ataskaitų paslauga."
-
-msgid "Partner Report"
-msgstr "Partnerio ataskaita"
-
-msgid "Reference Report"
-msgstr "Referencinių duomenų ataskaita"
-
-msgid "Validation Report"
-msgstr "Duomenų patikros ataskaita"
-
-msgid "Rendering report…"
-msgstr "Rengiama ataskaita…"
-
-msgid "The report is ready."
-msgstr "Ataskaita parengta."
-
-msgid "The download has started."
-msgstr "Atsisiuntimas prasidėjo."
-
-msgid "Report rendering failed"
-msgstr "Nepavyko parengti ataskaitos"
-
-msgid "elapsed {{seconds}}s"
-msgstr "praėjo {{seconds}} s"
-
-msgid "No NeoIPC access"
-msgstr "Nėra prieigos prie NeoIPC"
-
-msgid "Open navigation menu"
-msgstr "Atidaryti naršymo meniu"
-
-msgctxt "Application title"
-msgid "__MANIFEST_APP_TITLE"
-msgstr "NeoIPC"
+msgid "{{number}} organisation unit(s) missing a code and not selectable"
+msgstr "Organizaciniai vienetai, kurie neturi kodo ir kurių negalima pasirinkti: {{number}}"
 
 msgctxt "Application description"
 msgid "__MANIFEST_APP_DESCRIPTION"
 msgstr "NeoIPC ataskaitų rengimas ir administravimas"
+
+msgctxt "Application title"
+msgid "__MANIFEST_APP_TITLE"
+msgstr "NeoIPC"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Partner Report"
@@ -616,12 +602,12 @@ msgid "__MANIFEST_SHORTCUT_Reference Report"
 msgstr "Referencinių duomenų ataskaita"
 
 msgctxt "Title for shortcut used by command palette"
-msgid "__MANIFEST_SHORTCUT_Validation Report"
-msgstr "Duomenų patikros ataskaita"
-
-msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Reference data"
 msgstr "Referenciniai duomenys"
+
+msgctxt "Title for shortcut used by command palette"
+msgid "__MANIFEST_SHORTCUT_Validation Report"
+msgstr "Duomenų patikros ataskaita"
 
 msgctxt "Title for shortcut used by command palette"
 msgid "__MANIFEST_SHORTCUT_Validation exceptions"
