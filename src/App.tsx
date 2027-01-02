@@ -28,6 +28,7 @@ import {
     keepAppLanguage,
     releaseAppLanguage,
 } from './language/appLanguage'
+import { forgetAll } from './render/reportMemory'
 import './render/report-theme.css'
 import './shell/headerBar.css'
 import AppShell from './shell/AppShell'
@@ -76,6 +77,9 @@ const App: FC = () => {
                 (err.response.status === 401 || err.response.status === 403)
             ) {
                 setReferenceDataSets([])
+                // The app does not reload on a lost session, so nothing else
+                // would empty the report store before the next reader signs in.
+                forgetAll()
                 return
             }
             throw err

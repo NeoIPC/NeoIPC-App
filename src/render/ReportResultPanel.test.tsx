@@ -1,5 +1,6 @@
 import React, { act } from 'react'
 import { createRoot, Root } from 'react-dom/client'
+import { HashRouter } from 'react-router-dom'
 import ReportResultPanel from './ReportResultPanel'
 
 // Jest 27 ignores the `exports` map through which KaTeX publishes its
@@ -24,7 +25,15 @@ describe('ReportResultPanel', () => {
     }
 
     const renderPanel = (props: Partial<typeof idle> = {}): void => {
-        act(() => root.render(<ReportResultPanel {...idle} {...props} />))
+        // The panel renders InlineHtmlReport, whose back and forward handling
+        // reads the router; the app mounts the panel inside its HashRouter.
+        act(() =>
+            root.render(
+                <HashRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+                    <ReportResultPanel {...idle} {...props} />
+                </HashRouter>
+            )
+        )
     }
 
     const region = (role: 'status' | 'alert'): HTMLElement => {

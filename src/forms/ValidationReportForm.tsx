@@ -11,7 +11,7 @@ import {
     SingleSelectField,
     SingleSelectOption,
 } from '@dhis2/ui'
-import React, { FC, useId, useMemo, useState } from 'react'
+import React, { FC, useEffect, useId, useMemo, useState } from 'react'
 import { useAuthorities } from '../authority/useAuthorities'
 import LiveRegion from '../components/LiveRegion'
 import { DEPARTMENT_GROUP_CODE, TEST_UNITS_GROUP_CODE } from '../config/dhis2Constants'
@@ -67,11 +67,17 @@ interface ValidationReportFormProps {
     onSubmit?: (values: ValidationReportFormValues) => void
     /** Disable the submit button and show a loading spinner on it. */
     submitting?: boolean
+    /** Values the returning reader left behind, in place of the defaults. */
+    initialValues?: ValidationReportFormValues
+    /** Called with the values whenever they change, to be remembered. */
+    onValuesChange?: (values: ValidationReportFormValues) => void
 }
 
 const ValidationReportForm: FC<ValidationReportFormProps> = ({
     onSubmit,
     submitting = false,
+    initialValues,
+    onValuesChange,
 }) => {
     const { locales, localesError } = useReportConfig('validation-report', {
         presets: false,
@@ -80,7 +86,12 @@ const ValidationReportForm: FC<ValidationReportFormProps> = ({
     const { isAdmin } = useAuthorities()
     const publicBaseUrl = useDhis2PublicBaseUrl(isAdmin)
     const rulesErrorId = useId()
-    const [values, setValues] = useState<ValidationReportFormValues>(defaultValues)
+    const [values, setValues] = useState<ValidationReportFormValues>(
+        initialValues ?? defaultValues
+    )
+    useEffect(() => {
+        onValuesChange?.(values)
+    }, [values, onValuesChange])
     const [deptRows, setDeptRows] = useState<OrgUnitRow[]>([])
     // Client-side preconditions are only surfaced after the first Generate
     // attempt, then re-evaluated live as the user fixes each field. The

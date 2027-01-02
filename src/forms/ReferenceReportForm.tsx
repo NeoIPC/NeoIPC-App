@@ -8,7 +8,7 @@ import {
     SingleSelectField,
     SingleSelectOption,
 } from '@dhis2/ui'
-import React, { FC, useEffect, useMemo, useState } from 'react'
+import React, { FC, useEffect, useMemo, useRef, useState } from 'react'
 import { useAppContext } from '../AppContext'
 import { useAuthorities } from '../authority/useAuthorities'
 import LiveRegion from '../components/LiveRegion'
@@ -126,20 +126,56 @@ interface ReferenceReportFormProps {
     onSubmit?: (values: ReferenceReportFormValues) => void
     /** Disable the submit button and show a loading spinner on it. */
     submitting?: boolean
+    /** Values the returning reader left behind, in place of the defaults. */
+    initialValues?: ReferenceReportFormValues
+    /** Called with the values whenever they change, to be remembered. */
+    onValuesChange?: (values: ReferenceReportFormValues) => void
+    /** The content preset the returning reader had chosen, by name —
+     * handed back unapplied, since applying it would write its defaults
+     * over the values the reader left. */
+    initialPreset?: string
+    /** Called with the content preset whenever it changes, to be
+     * remembered. */
+    onPresetChange?: (preset: string) => void
 }
 
 const ReferenceReportForm: FC<ReferenceReportFormProps> = ({
     onSubmit,
     submitting = false,
+    initialValues,
+    onValuesChange,
+    initialPreset,
+    onPresetChange,
 }) => {
     const { referenceDataSets } = useAppContext()
     const { presets, presetsError, locales, localesError } = useReportConfig('reference-report')
     const { isAdmin } = useAuthorities()
     const countryNames = useOrgUnitNames(COUNTRY_GROUP_CODE)
     const [values, setValues] = useState<ReferenceReportFormValues>(
-        defaultValues
+        initialValues ?? defaultValues
     )
-    const [preset, setPreset] = useState<string>('default')
+    useEffect(() => {
+        onValuesChange?.(values)
+    }, [values, onValuesChange])
+    const [preset, setPreset] = useState<string>(initialPreset ?? 'default')
+    useEffect(() => {
+        onPresetChange?.(preset)
+    }, [preset, onPresetChange])
+    // A remembered preset the service no longer offers is no preset: the
+    // reader's values stay as they are and the content controls unlock,
+    // as they do under Custom. Only the remembered preset is checked; the
+    // form's own default always stands, so a listing still loading or an
+    // empty map never demotes it.
+    const rememberedPreset = useRef<string | undefined>(initialPreset)
+    useEffect(() => {
+        const remembered = rememberedPreset.current
+        if (remembered === undefined) return
+        if (presets === null || presetsError !== null) return
+        rememberedPreset.current = undefined
+        if (remembered !== CUSTOM_PRESET && !(remembered in presets)) {
+            setPreset(CUSTOM_PRESET)
+        }
+    }, [presets, presetsError])
     // Client-side preconditions are only surfaced after the first Generate
     // attempt, then re-evaluated live as the user fixes each field. The
     // count, not a flag, lets a repeated press re-insert the notice as new
@@ -154,8 +190,13 @@ const ReferenceReportForm: FC<ReferenceReportFormProps> = ({
     // A report cannot render against "(none)", so preselect the first available
     // saved dataset once the listing has loaded — leaving the user free to change
     // it, or (as an admin) clear it for live-fetch. Guarded so it runs once and
-    // never overrides a later choice.
-    const [datasetPreselected, setDatasetPreselected] = useState(false)
+    // never overrides a later choice. The preselect is the default offered on
+    // the form's first opening: remembered values are the store's record that
+    // a form stood here before, and among them a cleared dataset is a choice
+    // the default must not step over.
+    const [datasetPreselected, setDatasetPreselected] = useState(
+        initialValues !== undefined
+    )
     useEffect(() => {
         if (datasetPreselected || referenceDataSets.length === 0) return
         setDatasetPreselected(true)

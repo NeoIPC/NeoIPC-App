@@ -10,6 +10,17 @@ Unreleased until it is versioned.
 
 ## [Unreleased]
 
+### Added
+
+- Whoever leaves a report's page and comes back, by the browser's Back or Forward or by the
+  menu, finds the report, the form, and the place in the report as they left them. After a link
+  inside a report, Back returns to where it was followed. The place is kept as the reader's
+  distance into the report, so it stands when the form above the report grows or shrinks in
+  the meantime.
+- When the login session is lost, a report's form comes back as on a first visit: nothing
+  of the lost session carries into the next one. The message of the run that the loss
+  interrupted stays on the page.
+
 ## [0.4.0-alpha] - 2027-01-02
 
 ### Added

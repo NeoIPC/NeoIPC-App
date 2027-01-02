@@ -4,7 +4,10 @@ import { createRoot, Root } from 'react-dom/client'
 import { useAppContext } from '../AppContext'
 import { useAuthorities } from '../authority/useAuthorities'
 import OrganisationUnitMultiSelect from './fields/OrganisationUnitMultiSelect'
-import PartnerReportForm, { PartnerReportFormValues } from './PartnerReportForm'
+import PartnerReportForm, {
+    defaultValues,
+    PartnerReportFormValues,
+} from './PartnerReportForm'
 import { useReportConfig } from './useReportConfig'
 
 // The form's data comes through these hooks and the pickers; what is under
@@ -473,5 +476,183 @@ describe('PartnerReportForm', () => {
         )
         expect(presetLabel).toBeDefined()
         expect(presetLabel?.closest('[role="status"]')).toBeNull()
+    })
+
+    // The trip through the report store hands the form its values back;
+    // the form must not treat them as freshly typed defaults. A manually
+    // picked dataset stands untouched: only Auto mode derives the
+    // benchmark, and deriving is what the reader asked for there.
+    it('leaves the dataset of the returning reader as it was left', () => {
+        oneDataSet()
+        act(() =>
+            root.render(
+                <PartnerReportForm
+                    onSubmit={onSubmit}
+                    initialValues={{
+                        ...defaultValues,
+                        unitCodes: ['AT_TEST_TEST'],
+                        referenceDataFile: 'ds-remembered',
+                    }}
+                    initialBenchmarkMode="manual"
+                />
+            )
+        )
+
+        submit()
+
+        expect(onSubmit).toHaveBeenCalledTimes(1)
+        expect(onSubmit.mock.calls[0][0].referenceDataFile).toBe(
+            'ds-remembered'
+        )
+    })
+
+    it('hands back the benchmark mode the returning reader had chosen', () => {
+        oneDataSet()
+        act(() =>
+            root.render(
+                <PartnerReportForm
+                    onSubmit={onSubmit}
+                    initialValues={{
+                        ...defaultValues,
+                        unitCodes: ['AT_TEST_TEST'],
+                        referenceDataFile: 'ds1',
+                    }}
+                    initialBenchmarkMode="manual"
+                />
+            )
+        )
+        openMoreOptions()
+
+        const manualRadio = host.querySelector<HTMLInputElement>(
+            'input[name="benchmarkMode"][value="manual"]'
+        )
+        expect(manualRadio?.checked).toBe(true)
+        expect(benchmarkPickerLabel()).toBeDefined()
+    })
+
+    it('hands a benchmark-mode change to the page that remembers it', () => {
+        const onBenchmarkModeChange = jest.fn()
+        act(() =>
+            root.render(
+                <PartnerReportForm
+                    onSubmit={onSubmit}
+                    onBenchmarkModeChange={onBenchmarkModeChange}
+                />
+            )
+        )
+        openMoreOptions()
+        act(() =>
+            host
+                .querySelector<HTMLInputElement>(
+                    'input[name="benchmarkMode"][value="manual"]'
+                )
+                ?.click()
+        )
+
+        expect(onBenchmarkModeChange).toHaveBeenCalledWith('manual')
+    })
+
+    /** The closed content-preset selector, by its field's own label. */
+    const presetToggle = (): HTMLElement => {
+        const label = Array.from(host.querySelectorAll('label')).find((one) =>
+            one.textContent?.includes('Content preset')
+        )
+        if (!label) throw new Error('no Content preset field on the page')
+        const toggle =
+            label.parentElement?.querySelector<HTMLElement>(
+                '[data-test="dhis2-uicore-select-input"]'
+            ) ?? undefined
+        if (!toggle) throw new Error('no content-preset selector')
+        return toggle
+    }
+
+    // The preset the reader chose belongs to the remembered form as much
+    // as the values do; a selector that says "Default" over the values of
+    // another choice misleads whoever presses "Generate report" again. It
+    // is handed back as a name: applying it would write its defaults over
+    // what the reader left.
+    it('hands back the preset the returning reader had chosen, with the values the reader left', () => {
+        mockedUseReportConfig.mockReturnValue({
+            presets: {
+                default: {},
+                minimal: { includeBirthWeightFigure: false },
+            },
+            locales: ['en'],
+            presetsError: null,
+            localesError: null,
+        })
+        act(() =>
+            root.render(
+                <PartnerReportForm
+                    onSubmit={onSubmit}
+                    initialValues={{
+                        ...defaultValues,
+                        includeBirthWeightFigure: true,
+                    }}
+                    initialPreset="minimal"
+                />
+            )
+        )
+        openMoreOptions()
+
+        expect(presetToggle().textContent).toContain('Minimal')
+        expect(governedCheckbox().checked).toBe(true)
+        expect(governedCheckbox().disabled).toBe(true)
+    })
+
+    it('falls back to Custom for a remembered preset the service no longer offers', () => {
+        mockedUseReportConfig.mockReturnValue({
+            presets: { default: {} },
+            locales: ['en'],
+            presetsError: null,
+            localesError: null,
+        })
+        act(() =>
+            root.render(
+                <PartnerReportForm
+                    onSubmit={onSubmit}
+                    initialValues={{
+                        ...defaultValues,
+                        includeBirthWeightFigure: true,
+                    }}
+                    initialPreset="full"
+                />
+            )
+        )
+        openMoreOptions()
+
+        expect(presetToggle().textContent).toContain('Custom')
+        expect(governedCheckbox().checked).toBe(true)
+        expect(governedCheckbox().disabled).toBe(false)
+    })
+
+    it('hands a preset change to the page that remembers it', () => {
+        const onPresetChange = jest.fn()
+        mockedUseReportConfig.mockReturnValue({
+            presets: { default: {}, minimal: {} },
+            locales: ['en'],
+            presetsError: null,
+            localesError: null,
+        })
+        act(() =>
+            root.render(
+                <PartnerReportForm
+                    onSubmit={onSubmit}
+                    onPresetChange={onPresetChange}
+                />
+            )
+        )
+        openMoreOptions()
+
+        act(() => presetToggle().click())
+        const option = Array.from(
+            document.body.querySelectorAll<HTMLElement>(
+                '[data-test="dhis2-uicore-singleselectoption"]'
+            )
+        ).find((candidate) => candidate.textContent?.includes('Minimal'))
+        if (!option) throw new Error('no Minimal preset in the opened selector')
+        act(() => option.click())
+
+        expect(onPresetChange).toHaveBeenCalledWith('minimal')
     })
 })

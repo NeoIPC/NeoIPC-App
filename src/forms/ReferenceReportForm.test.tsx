@@ -5,6 +5,7 @@ import { useAppContext } from '../AppContext'
 import { useAuthorities } from '../authority/useAuthorities'
 import OrganisationUnitMultiSelect from './fields/OrganisationUnitMultiSelect'
 import ReferenceReportForm, {
+    defaultValues,
     ReferenceReportFormValues,
 } from './ReferenceReportForm'
 import { useReportConfig } from './useReportConfig'
@@ -375,6 +376,148 @@ describe('ReferenceReportForm', () => {
         expect(onSubmit).toHaveBeenCalledTimes(2)
         expect(onSubmit.mock.calls[1][0].referenceDataId).toBe('')
     })
+
+    // The preselection is a default offered on the form's first opening.
+    // A returning reader is handed their values — a cleared dataset among
+    // them is a choice, and a fresh default must not step over it.
+    it('keeps a dataset the returning reader cleared, cleared', () => {
+        mockedUseAppContext.mockReturnValue({
+            me: { id: 'u1', authorities: ['ALL'] },
+            referenceDataSets: [
+                {
+                    id: 'ds1',
+                    displayName: 'Stored set',
+                    reportingPeriodFrom: '2025-01-01',
+                    reportingPeriodTo: '2025-06-30',
+                    birthWeightFrom: null,
+                    birthWeightTo: null,
+                    gestationalAgeFrom: null,
+                    gestationalAgeTo: null,
+                    countries: [],
+                    includeTestUnits: false,
+                    includeNonCorePatients: false,
+                    createdAt: '2025-07-01T00:00:00Z',
+                },
+            ],
+            reloadReferenceDataSets: jest.fn().mockResolvedValue(undefined),
+        })
+        act(() =>
+            root.render(
+                <ReferenceReportForm
+                    onSubmit={onSubmit}
+                    initialValues={{ ...defaultValues }}
+                />
+            )
+        )
+        submit()
+
+        expect(onSubmit).toHaveBeenCalledTimes(1)
+        expect(onSubmit.mock.calls[0][0].referenceDataId).toBe('')
+    })
+
+    // The preset the reader chose belongs to the remembered form as much
+    // as the values do; a selector that says "Default" over the values of
+    // another choice misleads whoever presses "Generate report" again. It
+    // is handed back as a name: applying it would write its defaults over
+    // what the reader left.
+    it('hands back the preset the returning reader had chosen, with the values the reader left', () => {
+        mockedUseReportConfig.mockReturnValue({
+            presets: {
+                default: {},
+                minimal: { includeBirthWeightFigure: false },
+            },
+            locales: ['en'],
+            presetsError: null,
+            localesError: null,
+        })
+        act(() =>
+            root.render(
+                <ReferenceReportForm
+                    onSubmit={onSubmit}
+                    initialValues={{
+                        ...defaultValues,
+                        includeBirthWeightFigure: true,
+                    }}
+                    initialPreset="minimal"
+                />
+            )
+        )
+        openSection('More options')
+
+        expect(presetToggle().textContent).toContain('Minimal')
+        expect(governedCheckbox().checked).toBe(true)
+        expect(governedCheckbox().disabled).toBe(true)
+    })
+
+    it('falls back to Custom for a remembered preset the service no longer offers', () => {
+        mockedUseReportConfig.mockReturnValue({
+            presets: { default: {} },
+            locales: ['en'],
+            presetsError: null,
+            localesError: null,
+        })
+        act(() =>
+            root.render(
+                <ReferenceReportForm
+                    onSubmit={onSubmit}
+                    initialValues={{
+                        ...defaultValues,
+                        includeBirthWeightFigure: true,
+                    }}
+                    initialPreset="full"
+                />
+            )
+        )
+        openSection('More options')
+
+        expect(presetToggle().textContent).toContain('Custom')
+        expect(governedCheckbox().checked).toBe(true)
+        expect(governedCheckbox().disabled).toBe(false)
+    })
+
+    it('hands a preset change to the page that remembers it', () => {
+        const onPresetChange = jest.fn()
+        mockedUseReportConfig.mockReturnValue({
+            presets: { default: {}, minimal: {} },
+            locales: ['en'],
+            presetsError: null,
+            localesError: null,
+        })
+        act(() =>
+            root.render(
+                <ReferenceReportForm
+                    onSubmit={onSubmit}
+                    onPresetChange={onPresetChange}
+                />
+            )
+        )
+        openSection('More options')
+
+        act(() => presetToggle().click())
+        const option = Array.from(
+            document.body.querySelectorAll<HTMLElement>(
+                '[data-test="dhis2-uicore-singleselectoption"]'
+            )
+        ).find((candidate) => candidate.textContent?.includes('Minimal'))
+        if (!option) throw new Error('no Minimal preset in the opened selector')
+        act(() => option.click())
+
+        expect(onPresetChange).toHaveBeenCalledWith('minimal')
+    })
+
+    /** The closed content-preset selector, by its field's own label. */
+    const presetToggle = (): HTMLElement => {
+        const label = Array.from(host.querySelectorAll('label')).find((one) =>
+            one.textContent?.includes('Content preset')
+        )
+        if (!label) throw new Error('no Content preset field on the page')
+        const toggle =
+            label.parentElement?.querySelector<HTMLElement>(
+                '[data-test="dhis2-uicore-select-input"]'
+            ) ?? undefined
+        if (!toggle) throw new Error('no content-preset selector')
+        return toggle
+    }
 
     it('keeps an alert region standing empty before a refused generate', () => {
         render()
